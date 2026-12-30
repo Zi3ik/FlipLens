@@ -316,5 +316,338 @@
    }
   ],
   "shops": {}
+ },
+ {
+  "time": "2026-12-30T03:28:07.367241+00:00",
+  "lots": [
+   {
+    "sku": "CS104",
+    "price": 212.04,
+    "rrp": 499.0,
+    "auction": "01a2c4f4-c89a-7d13-9769-4acb867f26f3"
+   },
+   {
+    "sku": "AR11193",
+    "price": 72.21,
+    "rrp": 179.0,
+    "auction": "01a2c4f5-21e7-7703-84a4-e8abb457cdf6"
+   },
+   {
+    "sku": "TW1101",
+    "price": 307.05,
+    "rrp": 599.0,
+    "auction": "01a2c4f5-706e-7412-990f-e8eede763369"
+   },
+   {
+    "sku": "AR11706",
+    "price": 119.02,
+    "rrp": 259.0,
+    "auction": "01a2c4f5-811a-7e01-9d1d-ba7197421c9e"
+   },
+   {
+    "sku": "FS5453",
+    "price": 72.93,
+    "rrp": 169.0,
+    "auction": "01a2c4f5-ba02-74a1-ae5b-95574ef4e6dd"
+   },
+   {
+    "sku": "261838-SA-T-9-FNB",
+    "price": 247.69,
+    "rrp": 500.0,
+    "auction": "01a2c4f5-d385-7a93-8aab-bce252aeadb1"
+   },
+   {
+    "sku": "98B421",
+    "price": 292.25,
+    "rrp": 599.0,
+    "auction": "01a2c4f5-e530-72f1-a649-a181f7c4602f"
+   },
+   {
+    "sku": "RA-AA0C06E39B",
+    "price": 147.44,
+    "rrp": 249.0,
+    "auction": "01a2c4f6-00a9-7733-aac4-189eec4a5210"
+   },
+   {
+    "sku": "FS5512",
+    "price": 82.15,
+    "rrp": 169.0,
+    "auction": "01a2c4f6-0c70-7660-88be-6849ff0b4c62"
+   },
+   {
+    "sku": "CS102",
+    "price": 207.52,
+    "rrp": 349.0,
+    "auction": "01a2c4f6-0d6b-7f32-96c6-0214bf2efbeb"
+   },
+   {
+    "sku": "H-89192863",
+    "price": 26.03,
+    "rrp": 70.0,
+    "auction": "01a2c4f6-1f15-79d1-adcd-ea549c9dd6ef"
+   },
+   {
+    "sku": "025620",
+    "price": 91.33,
+    "rrp": 169.0,
+    "auction": "01a2c4f6-26ed-72e0-bbc9-67a3bb697e45"
+   },
+   {
+    "sku": "AI2008-2992Z-000-0",
+    "price": 305.24,
+    "rrp": 800.0,
+    "auction": "01a2c4f6-2adc-79e3-b536-f0541ec83698"
+   },
+   {
+    "sku": "H-88875362",
+    "price": 66.52,
+    "rrp": 170.0,
+    "auction": "01a2c4f6-36a2-7302-af57-538b677ad1bc"
+   },
+   {
+    "sku": "C031-210-11-116-00",
+    "price": 380.6,
+    "rrp": 700.0,
+    "auction": "01a2c4f6-3a91-7022-904b-5b30ab450825"
+   },
+   {
+    "sku": "FS6101",
+    "price": 93.52,
+    "rrp": 179.0,
+    "auction": "01a2c4f6-4375-70f1-9e64-b46e0795a6f3"
+   },
+   {
+    "sku": "25100002",
+    "price": 103.58,
+    "rrp": 189.0,
+    "auction": "01a2c4f6-4a53-78a1-b85a-76f3c4549155"
+   },
+   {
+    "sku": "025621",
+    "price": 97.13,
+    "rrp": 169.0,
+    "auction": "01a2c4f6-5eef-7c53-a152-4fa63d76b3fb"
+   },
+   {
+    "sku": "18936-710",
+    "price": 134.65,
+    "rrp": 249.0,
+    "auction": "01a2c4f6-60e5-7ca3-8189-740b23761faf"
+   },
+   {
+    "sku": "AI2008-CCCC1-3A0-0",
+    "price": 385.88,
+    "rrp": 900.0,
+    "auction": "01a2c4f6-63d6-7f62-a89e-7287829fda24"
+   },
+   {
+    "sku": "VE8G00424",
+    "price": 830.47,
+    "rrp": 1550.0,
+    "auction": "01a2c4f6-69b9-73e2-a677-1045e233b1a7"
+   },
+   {
+    "sku": "5673022",
+    "price": 177.87,
+    "rrp": 310.0,
+    "auction": "01a2c4f6-6ab4-7a30-8bce-82d93aff1e52"
+   },
+   {
+    "sku": "EW2318-90E",
+    "price": 136.95,
+    "rrp": 199.0,
+    "auction": "01a2c4f6-6da7-7c31-a00b-3784e7056996"
+   },
+   {
+    "sku": "SF-P1C-05",
+    "price": 877.17,
+    "rrp": 1409.0,
+    "auction": "01a2c4f6-767c-7572-b384-9f8755653f69"
+   },
+   {
+    "sku": "M024-207-11-031-00",
+    "price": 511.78,
+    "rrp": 910.0,
+    "auction": "01a2c4f6-833b-78a3-ae19-6e6909fbbef1"
+   },
+   {
+    "sku": "022535",
+    "price": 41.23,
+    "rrp": 69.0,
+    "auction": "01a2c4f6-8437-7a82-9823-8561bc04e228"
+   },
+   {
+    "sku": "98A314",
+    "price": 247.34,
+    "rrp": 420.0,
+    "auction": "01a2c4f6-862e-78a0-986d-fa42608374a1"
+   },
+   {
+    "sku": "CS101",
+    "price": 229.54,
+    "rrp": 349.0,
+    "auction": "01a2c4f6-862e-78a0-986d-fa31b461c586"
+   },
+   {
+    "sku": "AI2008-50050-300-0",
+    "price": 354.48,
+    "rrp": 750.0,
+    "auction": "01a2c4f6-98d2-7e00-91e3-cbd4533e004c"
+   },
+   {
+    "sku": "1-1540D",
+    "price": 87.81,
+    "rrp": 159.0,
+    "auction": "01a2c4f6-9fb3-7053-8c54-9d1905c6a5c5"
+   },
+   {
+    "sku": "AR11688",
+    "price": 184.34,
+    "rrp": 289.0,
+    "auction": "01a2c4f6-af65-75b0-90f9-1270cbd573b3"
+   },
+   {
+    "sku": "LA-20WHS-7A",
+    "price": 18.79,
+    "rrp": 30.0,
+    "auction": "01a2c4f6-b060-7ea3-bdd2-b2f5d4eb2c88"
+   },
+   {
+    "sku": "JC1L350M0055",
+    "price": 175.77,
+    "rrp": 274.0,
+    "auction": "01a2c4f6-bb37-7c83-b01a-f6dea63265b8"
+   },
+   {
+    "sku": "97D132",
+    "price": 323.54,
+    "rrp": 520.0,
+    "auction": "01a2c4f6-bb37-7c83-b01a-f6efd9a97ec2"
+   },
+   {
+    "sku": "25200365",
+    "price": 118.82,
+    "rrp": 189.0,
+    "auction": "01a2c4f6-c9ef-7351-9839-af3054ff4a8e"
+   },
+   {
+    "sku": "DZ7487",
+    "price": 269.85,
+    "rrp": 449.0,
+    "auction": "01a2c4f6-cce1-7e42-9275-99d9b0422588"
+   },
+   {
+    "sku": "10118-3M-VIN",
+    "price": 512.54,
+    "rrp": 875.0,
+    "auction": "01a2c4f6-ced7-7270-86f9-6eb99dcd7177"
+   },
+   {
+    "sku": "80137-3NR-CANN",
+    "price": 967.66,
+    "rrp": 1650.0,
+    "auction": "01a2c4f6-cfd1-7d63-ad24-31c17a2b7cfe"
+   },
+   {
+    "sku": "14539-363",
+    "price": 122.51,
+    "rrp": 199.0,
+    "auction": "01a2c4f6-d1c7-7e00-8f3c-b0c63148eddf"
+   },
+   {
+    "sku": "BVB-01",
+    "price": 87.8,
+    "rrp": 149.0,
+    "auction": "01a2c4f6-d3be-7763-bdbe-a0567af53200"
+   },
+   {
+    "sku": "261936-SA-T-10-SB",
+    "price": 596.77,
+    "rrp": 915.0,
+    "auction": "01a2c4f6-d6af-7da3-955d-0fc1a4b1def8"
+   },
+   {
+    "sku": "M016-207-36-116-80",
+    "price": 798.61,
+    "rrp": 1279.0,
+    "auction": "01a2c4f6-e07f-7022-b8c0-bb7c60e009e4"
+   },
+   {
+    "sku": "AR11310",
+    "price": 153.1,
+    "rrp": 229.0,
+    "auction": "01a2c4f6-e370-76c3-ae6e-f6522d4f6133"
+   },
+   {
+    "sku": "25639-PS-L-15-LANV",
+    "price": 378.87,
+    "rrp": 570.0,
+    "auction": "01a2c4f6-eb4b-7661-9ccd-0efd76ba77f7"
+   },
+   {
+    "sku": "V1051010",
+    "price": 449.42,
+    "rrp": 689.0,
+    "auction": "01a2c4f6-f616-7f73-b42b-993f1a84a0f1"
+   },
+   {
+    "sku": "AI2008-FFFF1-3A0-0",
+    "price": 502.93,
+    "rrp": 900.0,
+    "auction": "01a2c4f7-00e2-76b0-b76c-37cdd5b475c7"
+   },
+   {
+    "sku": "D-14B",
+    "price": 277.11,
+    "rrp": 445.0,
+    "auction": "01a2c4f7-02d9-7800-ab89-0a57753980d0"
+   },
+   {
+    "sku": "DZ4627",
+    "price": 193.91,
+    "rrp": 299.0,
+    "auction": "01a2c4f7-128c-7552-a7e8-d91765f2149e"
+   },
+   {
+    "sku": "DW00100872",
+    "price": 179.48,
+    "rrp": 279.0,
+    "auction": "01a2c4f7-1773-7bf0-a085-078e76c09c55"
+   },
+   {
+    "sku": "241639-PS-L-1-SB",
+    "price": 477.86,
+    "rrp": 690.0,
+    "auction": "01a2c4f7-1969-7943-991c-faa68ec82ddd"
+   },
+   {
+    "sku": "TW1016",
+    "price": 736.42,
+    "rrp": 999.0,
+    "auction": "01a2c4f7-1e52-74d2-be95-982302bb6ee8"
+   },
+   {
+    "sku": "01129-TNGOCA-ONB",
+    "price": 2170.21,
+    "rrp": 3350.0,
+    "auction": "01a2c4f7-262a-7883-97cf-0115d5015c0d"
+   }
+  ],
+  "shops": {
+   "FS6108": 151.2,
+   "ES5443": 108.6,
+   "FS5512": 118.83,
+   "CA4660-61A": 399.0,
+   "FS6032": 126.5,
+   "ES4502": 71.69
+  },
+  "links": {
+   "FS6108": "https://www.valmano.at/product/89205897/fossil-chronograph-everett-fs6108/index.html",
+   "ES5443": "https://www.valmano.at/product/89222185/fossil-damenuhr-holiday-2025-es5443/index.html",
+   "FS5512": "https://www.christ.at/product/87636763/fossil-chronograph-neutra-fs5512/index.html",
+   "CA4660-61A": "https://www.christ.at/product/89215722/citizen-chronograph-ca4660-61a/index.html",
+   "FS6032": "https://www.christ.at/product/88856295/fossil-herrenuhr-fossil-blue-dive-fs6032/index.html",
+   "ES4502": "https://www.valmano.at/product/87636691/fossil-damenuhr-carlie-mini-es4502/index.html"
+  }
  }
 ]
