@@ -92,18 +92,21 @@ export function evidence(data,clock){
   if(!data?.lots)return map
   for(const [sku,entries] of Object.entries(data.lots)){
     const prices=[]
+    let condition=0,kit=0
     for(const e of entries){
       const age=clock-Date.parse(e.checked??data.checked)
       if(!(age>=0&&age<30*86400000))continue
-      const id=e.url.match(/^https:\/\/www\.catawiki\.com\/en\/l\/(\d+)/)?.[1]
+      const id=e.url.match(/^https:\/\/www\.catawiki\.com\/(?:en|de|it|fr|nl|es|ja)\/l\/(\d+)(?:-[a-z0-9-]+)?$/)?.[1]
       if(!id||used.has(id)||!Number.isFinite(e.eur)||e.eur<=0)continue
       used.add(id);prices.push(e.eur)
+      if(e.condition)condition++
+      if(e.kit)kit++
     }
     const n=prices.length
     if(n<3)continue
     prices.sort((a,b)=>a-b)
     const median=(prices[Math.floor(n/2)]+prices[Math.floor((n-1)/2)])/2
-    map.set(sku,{n,median,limit:Math.round(median*86-1800)/100})
+    map.set(sku,{n,median,condition,kit,low:prices[0],high:prices[n-1],limit:Math.round(median*86-1800)/100})
   }
   return map
 }

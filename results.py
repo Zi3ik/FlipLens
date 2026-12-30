@@ -1,6 +1,7 @@
 """Small curated sample of exact-reference auction outcomes, separate from retail."""
 from datetime import date
 import json
+from bid_search import LINK, reference
 from pathlib import Path
 import re
 from statistics import median
@@ -16,7 +17,7 @@ def load(now, path=Path("comparables.json")):
         fresh = []
         for item in entries:
             age = (now.date() - date.fromisoformat(item.get("checked",data["checked"]))).days
-            match = re.fullmatch(r"https://www\.catawiki\.com/en/l/(\d+)(?:-[a-z0-9-]+)?",item["url"])
+            match = LINK.fullmatch(item["url"])
             if not match or match[1] in used or not 0 < item["eur"] < 100000:
                 raise ValueError("Invalid or repeated Catawiki lot")
             used.add(match[1])
@@ -31,9 +32,11 @@ def load(now, path=Path("comparables.json")):
 def publish(history, now, best, quotes, surplus):
     listings, typical, checked = load(now)
     discovery(history,now,best)
+    path = Path("comparables.json")
+    metadata = {e["url"]:e for rows in json.loads(path.read_text())["lots"].values() for e in rows} if path.exists() else {}
     count = sum(map(len,listings.values()))
     lines = ["# Auction results · Catawiki", "",
-             f"{count} reported final bids · {len(listings)} exact references · Last update {checked}", "",
+             f"{count} reported final bids · {len(listings)} exact references · Last review {checked} UTC", "",
              "The linked lots were marked sold. Dates of sale, condition, box, papers and delivery were not standardized. "
              "The check date is when this sample was reviewed. It is not a sale date. "
              "Bids exclude buyer fees and do not establish settlement or seller payout.", "",
@@ -53,9 +56,14 @@ def publish(history, now, best, quotes, surplus):
         price,mid = actual.get(sku),typical.get(sku)
         net = surplus(mid,price,100)/100 if mid and price else None
         lines.append(f"| {sku} | {len(entries)} | {fmt(mid)} | {fmt(quotes.get(sku))} | {fmt(price)} | {fmt(net)} |")
-    lines += ["","## Individual final bids",""]
+    lines += ["","## Individual final bids","",
+              "Condition and accessories are seller descriptions where available. Missing details are unknown. Shipping is excluded. Separate lots can share a seller.",""]
+    def describe(value,url):
+        e = metadata.get(url,{})
+        notes = ", ".join(e[k] for k in ("condition","kit") if e.get(k))
+        return f"[€{value:g}]({url})" + (f" ({notes})" if notes else "")
     for sku,entries in sorted(listings.items()):
-        lines.append("- **"+sku+"** · "+" · ".join(f"[€{value:g}]({url})" for value,url in sorted(entries)))
+        lines.append("- **"+sku+"** · "+" · ".join(describe(value,url) for value,url in sorted(entries)))
     (history/"RESULTS.md").write_text("\n".join(lines)+"\n")
     checked_lots = [(price,typical[sku]) for price,stamp,sku in best.values() if sku in typical]
     positive = sum(surplus(mid,price,100)>0 for price,mid in checked_lots)
@@ -84,6 +92,9 @@ def discovery(history, now, best, path=Path("comparables.json")):
     top = sorted(pool,key=lambda s:(-recent[s],-volume[s],s))[:10]
     others = sorted(set(pool)-set(top),key=lambda s:sha256((week+s).encode()).hexdigest())
     models = top+others[:12]+sorted((s for s in volume if recent[s]>=3),key=lambda s:-volume[s])[:3]
-    rows = [{"sku":s,"auctions":volume[s],"bids_valid_next_week":recent[s],
-             "query":f'site:catawiki.com/en/l/ "{s}" "Final bid" "Sold"'} for s in models]
+    languages = ["en","de","fr","it","es","nl"]
+    page = languages[int(now.strftime("%V"))%len(languages)]
+    rows = [{"sku":s,"reference":reference(s),"auctions":volume[s],"bids_valid_next_week":recent[s],
+             "query":f'site:catawiki.com/en/l/ "{reference(s)}"',
+             "alternative":f'site:catawiki.com/{page if page!="en" else "de"}/l/ "{reference(s)}"'} for s in models]
     (history/"SEARCH.json").write_text(json.dumps(rows,indent=2)+"\n")

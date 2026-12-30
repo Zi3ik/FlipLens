@@ -51,3 +51,12 @@ class BidsTest(unittest.TestCase):
         bad = [dict(row,text=row["text"].replace(a,b)) for a,b in
                [("Sold","Unsold"),("SKU101","SKU101-A"),("Final","Current"),("€","$"),("777","778")]]
         self.assertEqual([x["eur"] for x in screen(bad+[row,row],{"lots":{}})],[1299])
+
+    def test_locales_and_reference_boundaries(self):
+        from bid_search import screen
+        row = dict(sku="M001-431-22-036-92",url="https://www.catawiki.com/de/l/123",
+                   text="Nr. 123\nVerkauft\nImage: Mido - M001.431.22.036.92 - Herren\nHöchstgebot\n€ 1.240\n")
+        bad = [dict(row,text=row["text"].replace(a,b)) for a,b in
+               [("Verkauft","Unverkauft"),("036.92","036.920"),("1.240","1.24"),("Höchstgebot","Final bid")]]
+        mirror = dict(row,url=row["url"].replace("/de/","/en/"))
+        self.assertEqual([x["eur"] for x in screen(bad+[row,mirror],{"lots":{}})],[1240])
