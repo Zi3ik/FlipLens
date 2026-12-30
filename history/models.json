@@ -6062,7 +6062,15 @@
    "https://cdn.sweetspot.auction/p/EM1200-55A/8bd974a1.webp"
   ]
  },
- "ES4301": null,
+ "ES4301": {
+  "brand": "Fossil",
+  "name": "Carlie 35mm Three-Hand Roségold-Edelstahl",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/ES4301/9f3fe24a.webp",
+   "https://cdn.sweetspot.auction/p/ES4301/749593e3.webp",
+   "https://cdn.sweetspot.auction/p/ES4301/22a05db0.webp"
+  ]
+ },
  "ES4317": {
   "brand": "Fossil",
   "name": "Scarlette 33mm Three-Hand Date Stainless Steel",
@@ -6187,7 +6195,15 @@
    "https://cdn.sweetspot.auction/p/ES5305/71024bc4.webp"
   ]
  },
- "ES5307": null,
+ "ES5307": {
+  "brand": "Fossil",
+  "name": "Raquel Dreizeiger-Datum Mittelbraunes Leder",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/ES5307/94d23602.webp",
+   "https://cdn.sweetspot.auction/p/ES5307/2036b65d.webp",
+   "https://cdn.sweetspot.auction/p/ES5307/d6f9586a.webp"
+  ]
+ },
  "ES5330": {
   "brand": "Fossil",
   "name": "Carlie Mini 28-mm-Dreizeiger-Roségoldton-Edelstahl",
@@ -6578,7 +6594,14 @@
    "https://cdn.sweetspot.auction/p/FS6154/e3e05771.webp"
   ]
  },
- "FS6155": null,
+ "FS6155": {
+  "brand": "Fossil",
+  "name": "Machine Big Tic 41mm Edelstahl",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/FS6155/1a4673f8.webp",
+   "https://cdn.sweetspot.auction/p/FS6155/fddceb85.webp"
+  ]
+ },
  "FS6156": {
   "brand": "Fossil",
   "name": "Machine Big Tic 41-mm Schwarzer Edelstahl",
@@ -8757,7 +8780,17 @@
    "https://cdn.sweetspot.auction/p/R9153102501/8bd94f23.webp"
   ]
  },
- "R9153102502": null,
+ "R9153102502": {
+  "brand": "Esprit",
+  "name": "Square Uhr 25.2x33.6mm Blau Armband",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/R9153102502/31beaab3.webp",
+   "https://cdn.sweetspot.auction/p/R9153102502/eb9a108e.webp",
+   "https://cdn.sweetspot.auction/p/R9153102502/a597a198.webp",
+   "https://cdn.sweetspot.auction/p/R9153102502/4f2cb7b5.webp",
+   "https://cdn.sweetspot.auction/p/R9153102502/41f2d753.webp"
+  ]
+ },
  "R9153105503": {
   "brand": "Esprit",
   "name": "Moon Uhr 34mm Blaues Zifferblatt",
