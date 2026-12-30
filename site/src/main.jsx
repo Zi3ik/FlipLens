@@ -136,13 +136,43 @@ function App(){
  const csv=['Reference,Ask EUR,Shop EUR,Observed UTC,Auction',...now.lots.map(l=>[/^[=+@-]/.test(l.sku)?"'"+l.sku:l.sku,l.price,now.shops[l.sku]??'',now.time,url(l)].join(','))].join('\r\n')
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='FlipLens-'+now.time.slice(0,10)+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
  }
+ const calcOrigin=useRef(null)
+ useEffect(()=>{
+   function restore(event){
+     const origin=calcOrigin.current
+     if(!origin)return
+     if(event.state?.flipCalc===origin.id){
+       setView('calc');pick(origin.lot)
+     }else{
+       setView('detail');pick(origin.lot)
+     }
+     requestAnimationFrame(()=>box.current?.scrollIntoView({block:'center'}))
+   }
+   window.addEventListener('popstate',restore)
+   return()=>window.removeEventListener('popstate',restore)
+ },[])
  function go(page='main',target=null,scroll=false){
  toggle(false)
  if(page==='report'){window.open(report,'_blank','noopener');return}
+ calcOrigin.current=null
+ if(page==='calc'&&target?.auction){
+   const id=target.auction+'-'+Date.now()
+   try{
+     window.history.pushState({flipCalc:id},'')
+     calcOrigin.current={id,lot:target}
+   }catch{}
+ }
  choose('All');setView(page);pick(target);select(0);query('')
  requestAnimationFrame(()=>{if(scroll||page==='detail')box.current.scrollIntoView({block:'center'});if(matchMedia('(pointer:fine)').matches)input.current?.focus({preventScroll:true});if(list.current)list.current.scrollTop=0})
  }
- function back(){go(view==='snapshot'?'history':view==='detail'?'scan':view==='main'?'scan':'main')}
+ function back(){
+   if(view==='calc'&&chosen?.auction){
+     if(calcOrigin.current&&window.history.state?.flipCalc===calcOrigin.current.id){
+       window.history.back()
+     }else go('detail',chosen)
+     return
+   }
+   go(view==='snapshot'?'history':view==='detail'?'scan':view==='main'?'scan':'main')}
  const isSaved=l=>saved.some(s=>s.auction===l.auction)
  function star(l){const {bid,margin,approx,...observed}=l;const next=isSaved(l)?saved.filter(s=>s.auction!==l.auction):[...saved,{...observed,time:l.time||now.time}];save(next);try{localStorage.fliplens=JSON.stringify(next)}catch{}}
  const term=q.trim().toLowerCase()
