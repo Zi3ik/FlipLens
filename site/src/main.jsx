@@ -28,7 +28,17 @@ function Calc({lot}){
  {['Purchase (€)','Expected sale (€)','Fees (%)','Other costs (€)'].map((name,i)=><label key={name}>{name}<input type="number" value={v[i]} min="0" max={i===2?100:undefined} step="any" onChange={e=>set(v.map((a,j)=>i===j?e.target.value:a))}/></label>)}
  <div className="col-span-2">Estimated margin before tax and labour<strong className="block text-2xl mt-2">{v.some(n=>n===''||n<0)||v[2]>100||!Number(v[1])?'Enter a valid sale and costs':money(net)}</strong></div></div>
 }
+function Viewer({src,close}){
+ const ref=useRef()
+ useEffect(()=>{const d=ref.current;d.showModal();return()=>d.close()},[])
+ return <dialog ref={ref} className="viewer" onCancel={close} aria-label="Sweetspot live view">
+  <div><strong>Sweetspot</strong><a href={src} target="_blank" rel="noreferrer">Open site <ArrowUpRight size={15}/></a><button aria-label="Close live view" onClick={close}><X size={20}/></button></div>
+  <p>Official page · Check availability here. For checkout or if the page is blank, use Open site.</p>
+  <iframe title="Sweetspot live auctions" referrerPolicy="no-referrer" sandbox="allow-scripts allow-same-origin" src={src}/>
+ </dialog>
+}
 function App(){
+ const [viewer,show]=useState(null)
  const [history,setHistory]=useState([sample]),[connected,connect]=useState(false),[menu,toggle]=useState(false)
  const [view,setView]=useState('scan'),[q,query]=useState(''),[active,select]=useState(0),[chosen,pick]=useState(null)
  const [saved,save]=useState(()=>{try{return JSON.parse(localStorage.fliplens||'[]')}catch{return []}})
@@ -94,7 +104,7 @@ function App(){
  choose('All');setView(page);pick(target);select(0);query('')
  requestAnimationFrame(()=>{if(scroll)box.current.scrollIntoView({block:'center'});input.current?.focus({preventScroll:true});if(list.current)list.current.scrollTop=0})
  }
- function back(){go(view==='detail'?'scan':view==='main'?'scan':'main')}
+ function back(){go(view==='snapshot'?'history':view==='detail'?'scan':view==='main'?'scan':'main')}
  const isSaved=l=>saved.some(s=>s.auction===l.auction)
  function star(l){const next=isSaved(l)?saved.filter(s=>s.auction!==l.auction):[...saved,{...l,time:l.time||now.time}];save(next);try{localStorage.fliplens=JSON.stringify(next)}catch{}}
  const term=q.trim().toLowerCase()
@@ -109,6 +119,7 @@ function App(){
  function run(row){if(row?.[6]){go('snapshot',row[6])}else row?.[4]()}
  useEffect(()=>{
  function handle(e){
+ if(viewer)return
  if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();go('main',null,true);return}
  if(e.key==='Escape'){toggle(false);if(view==='main'&&!q)input.current?.blur();else back();return}
  if(document.activeElement!==input.current||!filtered.length)return
@@ -122,25 +133,30 @@ function App(){
  <div className="scene" aria-hidden="true"><div className="glow"/><div className="rays"/><div className="strands"/><div className="mist"/></div>
  <header className="glass flex items-center justify-between"><Logo/><nav className="hidden md:flex gap-7">{links}</nav><div className="flex gap-3 items-center"><button className="white small" onClick={download}>Download <Download size={14}/></button><button className="md:hidden" aria-label="Menu" aria-expanded={menu} onClick={()=>toggle(!menu)}>{menu?<X/>:<Menu/>}</button></div>{menu&&<nav className="mobile glass md:hidden">{links}</nav>}</header>
  <main>
+ {viewer&&<Viewer src={viewer} close={()=>show(null)}/>}
  <section className="hero text-center">
  <h1>Your edge at auction<span>.</span></h1>
- <p>Open a watch to check its last price and estimated time left.<br className="hidden sm:block"/> Tap the bookmark to keep it at the top while tracked.</p>
- <div className="flex justify-center gap-3 flex-wrap items-center"><button onClick={()=>go('scan',null,true)} className="white primary"><Radar size={18}/>Browse auctions</button><a href="#features" className="secondary glass">Explore features <ArrowDown size={16}/></a></div>
+ <p>Watch prices change on Sweetspot or browse our minute scans.<br className="hidden sm:block"/> Tap the bookmark to keep it at the top while tracked.</p>
+ <div className="flex justify-center gap-3 flex-wrap items-center"><button onClick={()=>go('scan',null,true)} className="white primary"><Radar size={18}/>Browse auctions</button><button className="secondary glass" onClick={()=>show('https://sweetspot.auction/de/categories/watches')}><span className="signal"/>Live view</button></div>
  </section>
  <div className="frame" ref={box} id="palette"><section className="glass palette">
+ {['scan','history','snapshot'].includes(view)&&<div className="modes">
+ <button aria-pressed={view==='scan'} onClick={()=>go('scan')}>Minute scans</button>
+ <button aria-pressed={view!=='scan'} onClick={()=>go('history')}>History</button>
+ <a href={repo+'/tree/main/history'} target="_blank" rel="noreferrer">Archive <ArrowUpRight size={13}/></a></div>}
  <div className="search flex gap-3 items-center">
  {view!=='main'&&view!=='scan'?<button onClick={back} aria-label="Back"><ChevronLeft/></button>:<Search size={22}/>}
  {inList&&view!=='snapshot'?<input aria-label="Search watches and commands" ref={input} placeholder={view==='scan'?'Search by watch reference...':view==='main'?'Search watches and commands...':title+'...'} value={q} onChange={e=>{query(e.target.value);select(0);list.current.scrollTop=0}}/>:<strong className="flex-1">{view==='snapshot'?date(lot.time):title||lot.sku}</strong>}
  <button onClick={()=>go(view==='main'?'scan':'main')} className="text-xs">{view==='main'?'Auctions':'Tools'}</button></div>
  {!inList?view==='calc'?<Calc lot={lot}/>:<div className="details"><Watch size={44} color="#ff6363"/><h2>{lot.sku}</h2><p>Observed ask {money(lot.price)} · Shop {now.shops[lot.sku]?money(now.shops[lot.sku]):'unavailable'}</p><small>Last seen {date(lot.time||now.time)}</small><strong className={'status s'+lot.order}>{lot.status} {countdown(lot)}</strong><small>{lot.tracked?'Estimated time left. This auction can close early.':lot.status==='Time up'?'Scheduled end passed. Sale not confirmed.':lot.status==='Ended'?'Sweetspot reported a close.':'No recent confirmation. Check Sweetspot directly.'}</small>
- <div className="flex flex-wrap gap-3 justify-center mt-6"><a className="white small" href={url(lot)} target="_blank" rel="noreferrer">Sweetspot <ArrowUpRight size={14}/></a><button className="glass small" onClick={()=>star(lot)}>{isSaved(lot)?<Check size={16}/>:<Bookmark size={16}/>}{isSaved(lot)?'Remove':'Save'}</button><button className="glass small" onClick={()=>go('calc',lot)}>Calculate</button></div></div>:
- <><div className="caption">{view==='scan'?<div className="filters">{['All','Tracked','Saved','Finished','Unknown'].map(k=><button key={k} aria-pressed={filter===k} onClick={()=>{choose(k);query('');select(0);list.current.scrollTop=0}}>{k}{k==='Tracked'?' '+tracked:''}</button>)}</div>:view==='main'?(q?'Results':'Suggested commands'):view==='compare'?'Reference · Ask / shop':view==='snapshot'?'Historical asking prices':title}</div>
+ <div className="flex flex-wrap gap-3 justify-center mt-6"><button className="white small" onClick={()=>show(url(lot))}><span className="signal"/>Live view</button><a className="glass small" href={url(lot)} target="_blank" rel="noreferrer">Sweetspot <ArrowUpRight size={14}/></a><button className="glass small" onClick={()=>star(lot)}>{isSaved(lot)?<Check size={16}/>:<Bookmark size={16}/>}{isSaved(lot)?'Remove':'Save'}</button><button className="glass small" onClick={()=>go('calc',lot)}>Calculate</button></div></div>:
+ <><div className="caption">{view==='scan'?<div className="filters">{['All','Tracked','Saved','Finished','Unknown'].map(k=><button key={k} aria-pressed={filter===k} onClick={()=>{choose(k);query('');select(0);list.current.scrollTop=0}}>{k}{k==='Tracked'?' '+tracked:''}</button>)}</div>:view==='main'?(q?'Results':'Suggested commands'):view==='compare'?'Reference · Ask / shop':view==='snapshot'?'Historical prices · links open Sweetspot today':view==='history'?(scans.length?'Last 15 scans · Vienna time':'GitHub snapshots · Vienna time'):title}</div>
  <div ref={list} className="rows">{view==='snapshot'?lot.lots.map(l=><a className="row" key={l.auction} href={url(l)} target="_blank" rel="noreferrer">{l.sku}<span className="ml-auto">{money(l.price)}</span></a>):filtered.length?filtered.map((r,i)=>r[1]===Watch?<div key={r[5].auction} className={'row watchrow '+(active===i?'active':'')} onMouseMove={()=>select(i)}>
  <button aria-pressed={r[5].pinned} className="pin" aria-label={(r[5].pinned?'Unsave ':'Save ')+r[0]} onClick={()=>star(r[5])}><Bookmark size={18} fill={r[5].pinned?'currentColor':'none'}/></button>
  <button onClick={r[4]} className="lot"><span className="truncate">{r[0]}<small>{r[5].pinned?'Saved · ':''}Seen {new Date(r[5].time).toLocaleTimeString('en-GB',{timeZone:'Europe/Vienna'})}</small></span><span className={'status s'+r[5].order}>{r[5].status} {countdown(r[5])}</span><span className="amt">{r[3]}</span></button></div>:<button key={i} className={'row '+(active===i?'active':'')} onMouseMove={()=>select(i)} onClick={()=>run(r)}><Tile icon={r[1]} color={r[2]}/><span className="truncate">{r[0]}</span><span className="badge ml-auto">{r[3]}</span>{active===i&&<CornerDownLeft className="enter" size={15}/>}</button>):<p className="text-center p-8 text-gray-400">{(view==='saved'||filter==='Saved')&&!q?'Tap a bookmark in Auctions to save a watch.':'No matches in this view.'}</p>}</div></>}
- <div className="bar flex items-center"><span className={'dot '+(fresh?'fresh':'')}/><span title={date(latest?.time||now.time)}>{latest?'Scan '+(age<120?age+'s':Math.floor(age/60)+'m')+' ago':loading?'Checking…':'Minute feed offline'}</span><div className="flex items-center gap-2 ml-auto">{inList&&view!=='snapshot'&&<button className="open" onClick={()=>run(filtered[active])}>Open <kbd><CornerDownLeft size={13}/></kbd></button>}<button onClick={()=>go("main",null,true)}>Actions <kbd><Command size={12}/></kbd><kbd>K</kbd></button></div></div>
+ <div className="bar flex items-center"><span className={'dot '+(fresh?'fresh':'')}/><span title={date(latest?.time||now.time)}>{view==='snapshot'?'Historical prices':latest?'Scan '+(age<120?age+'s':Math.floor(age/60)+'m')+' ago':loading?'Checking…':'Minute feed offline'}</span><div className="flex items-center gap-2 ml-auto">{inList&&view!=='snapshot'&&<button className="open" onClick={()=>run(filtered[active])}>Open <kbd><CornerDownLeft size={13}/></kbd></button>}<button onClick={()=>go("main",null,true)}>Actions <kbd><Command size={12}/></kbd><kbd>K</kbd></button></div></div>
  </section></div>
- <p className="guide">{view==='scan'||view==='saved'?'Tracked = seen on the latest first-page scan. Timers are estimates. Lots can close early.':'Prices are observations. Confirm availability on Sweetspot.'}<br/>Time up = scheduled end passed. Unconfirmed = no recent sighting. Times in Vienna.</p>
+ <p className="guide">{view==='scan'||view==='saved'?'Tracked = seen on the last first-page scan. Open a watch → Live view for the current price.':'Prices are observations. Confirm availability on Sweetspot.'}<br/>Time up = scheduled end passed. Unconfirmed = no recent sighting. Times in Vienna.</p>
  <section id="features"><h2>From asking price to resale.</h2><p>Research each watch before you bid.</p>
  <div className="bento grid md:grid-cols-5 gap-4">{[0,3,2,1].map((id,i)=>{const [name,I,c,,page]=commands[id];return <button key={id} onClick={()=>go(page,null,true)} className={'card glass '+([0,3].includes(i)?'md:col-span-3':'md:col-span-2')}><Tile icon={I} color={c}/><ArrowRight className="absolute right-7 top-8" size={18}/><h3>{name}</h3><p>{['Search by reference across the latest Sweetspot snapshot.','Save lots on this device for a closer look.','Adjust the sale price, fees and other costs.','Check matched shop offers alongside auction asks.'][i]}</p>
  <div className="illustration">{i===0?<><div className="radar"/><b>{now.lots.length} watches</b></>:i===1?<><Bookmark size={32} color={c}/>{saved.length} saved</>:i===2?<><SlidersHorizontal size={27} color={c}/> Fees · 14% <span>€18 costs</span></>:<div className="w-full">{now.lots.filter(l=>now.shops[l.sku]).slice(0,3).map(l=><div key={l.auction} className="flex justify-between py-1"><span>{l.sku}</span>{money(l.price)} / {money(now.shops[l.sku])}</div>)}</div>}</div></button>})}</div>
