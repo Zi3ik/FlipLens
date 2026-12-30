@@ -95,6 +95,8 @@ def summarize(lots, saved, now):
         times = sorted(duration[sku])
         stats = dict(count=len(rows),n=len(lows),repeat=sum(r[2] for r in rows),
                      closes=len(times),seconds=round(median(times)) if times else None)
+        # [seconds before report at first sighting, observed low in cents or pending].
+        stats["series"] = [[epoch-start,price] for start,price,_ in rows]
         if len(rows)>=3:
             stats["gap"]=round(median(b[0]-a[0] for a,b in zip(rows,rows[1:])))
         if lows:

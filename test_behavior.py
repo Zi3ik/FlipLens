@@ -41,3 +41,11 @@ class Patterns(unittest.TestCase):
             saved,n=behavior.sample(Path(tmp),now,lots,lambda _:page)
             self.assertEqual((n,len(saved)),(1,1))
             self.assertEqual(behavior.sample(Path(tmp),now,lots,lambda _:page)[1],0)
+
+    def test_chart_series_keeps_pending_out_of_prices(self):
+        epoch = int(now.timestamp())
+        lots = {"a":dict(sku="X",first=epoch-50,last=epoch,low=1100,end=epoch+90),
+                "b":dict(sku="X",first=epoch-3600,last=epoch-3540,low=997,end=epoch-3300)}
+        stats = behavior.summarize(lots,{},now)["X"]
+        self.assertEqual(stats["series"],[[3600,997],[50,None]])
+        self.assertEqual((stats["n"],stats["count"],stats["mean"]),(1,2,9.97))
