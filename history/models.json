@@ -348,7 +348,16 @@
    "https://cdn.sweetspot.auction/p/024766/a1c939bb.webp"
   ]
  },
- "024767": null,
+ "024767": {
+  "brand": "Ice-Watch",
+  "name": "Power White Glitter Gold",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/024767/bf5a88e6.webp",
+   "https://cdn.sweetspot.auction/p/024767/cb7eda86.webp",
+   "https://cdn.sweetspot.auction/p/024767/3858ac35.webp",
+   "https://cdn.sweetspot.auction/p/024767/689ee993.webp"
+  ]
+ },
  "024769": {
   "brand": "Ice-Watch",
   "name": "ICE Power Golden Black",
@@ -411,7 +420,16 @@
   ]
  },
  "025115": null,
- "025233": null,
+ "025233": {
+  "brand": "Ice-Watch",
+  "name": "Ice Smart SQ 2.0 Roségold Milanese",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/025233/04cd834e.webp",
+   "https://cdn.sweetspot.auction/p/025233/4abf9287.webp",
+   "https://cdn.sweetspot.auction/p/025233/70f0e81e.webp",
+   "https://cdn.sweetspot.auction/p/025233/39fcb635.webp"
+  ]
+ },
  "025234": {
   "brand": "Ice-Watch",
   "name": "Smart SQ 2.0 Gold Milanese",
@@ -657,7 +675,17 @@
    "https://cdn.sweetspot.auction/p/025383/4ce55e67.webp"
   ]
  },
- "025384": null,
+ "025384": {
+  "brand": "Ice-Watch",
+  "name": "ICE smart TKS 2.0 rechteckig 1,41 Roségold",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/025384/b50e0459.webp",
+   "https://cdn.sweetspot.auction/p/025384/5065d912.webp",
+   "https://cdn.sweetspot.auction/p/025384/c9891fad.webp",
+   "https://cdn.sweetspot.auction/p/025384/466908e2.webp",
+   "https://cdn.sweetspot.auction/p/025384/78e46d8a.webp"
+  ]
+ },
  "025618": {
   "brand": "Ice-Watch",
   "name": "ICE Smart TKS 2.0 rechteckig 1,41 Gold Schokolade",
@@ -6090,7 +6118,15 @@
    "https://cdn.sweetspot.auction/p/FS6106/6499fb71.webp"
   ]
  },
- "FS6107": null,
+ "FS6107": {
+  "brand": "Fossil",
+  "name": "Everett 44mm Chronograph rauchfarbener Edelstahl",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/FS6107/140aac4d.webp",
+   "https://cdn.sweetspot.auction/p/FS6107/13450b11.webp",
+   "https://cdn.sweetspot.auction/p/FS6107/38f05a52.webp"
+  ]
+ },
  "FS6108": {
   "brand": "Fossil",
   "name": "Everett 44mm Chronograph Braunes Leder",
@@ -6102,7 +6138,14 @@
  },
  "FS6154": null,
  "FS6155": null,
- "FS6156": null,
+ "FS6156": {
+  "brand": "Fossil",
+  "name": "Machine Big Tic 41-mm Schwarzer Edelstahl",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/FS6156/01c7d0f1.webp",
+   "https://cdn.sweetspot.auction/p/FS6156/0eaee91c.webp"
+  ]
+ },
  "FS6159": {
   "brand": "Fossil",
   "name": "Machine 44mm Chronograph Two-Tone Stainless Steel Watch",
@@ -6232,7 +6275,17 @@
  "H-88664361": null,
  "H-88664434": null,
  "H-88664507": null,
- "H-88664582": null,
+ "H-88664582": {
+  "brand": "Esprit",
+  "name": "Splendor Uhr 34mm Roségold Zifferblatt",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-88664582/d97f0516.webp",
+   "https://cdn.sweetspot.auction/p/H-88664582/10641886.webp",
+   "https://cdn.sweetspot.auction/p/H-88664582/a7a002bf.webp",
+   "https://cdn.sweetspot.auction/p/H-88664582/5db803aa.webp",
+   "https://cdn.sweetspot.auction/p/H-88664582/964e381b.webp"
+  ]
+ },
  "H-88664639": {
   "brand": "Esprit",
   "name": "Brisk Uhr 40mm Weißes Armband Silbergehäuse",
@@ -6256,7 +6309,17 @@
   ]
  },
  "H-88664884": null,
- "H-88664914": null,
+ "H-88664914": {
+  "brand": "Esprit",
+  "name": "Color Uhr Schwarzes Zifferblatt",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-88664914/b5b031f5.webp",
+   "https://cdn.sweetspot.auction/p/H-88664914/07ff20ac.webp",
+   "https://cdn.sweetspot.auction/p/H-88664914/0fcce8bd.webp",
+   "https://cdn.sweetspot.auction/p/H-88664914/9d68f5da.webp",
+   "https://cdn.sweetspot.auction/p/H-88664914/ac2199fb.webp"
+  ]
+ },
  "H-88664931": {
   "brand": "Esprit",
   "name": "Spruce Uhr 44mm Grau Zifferblatt",
@@ -6294,7 +6357,17 @@
    "https://cdn.sweetspot.auction/p/H-88769465/c45fcfbb.webp"
   ]
  },
- "H-88769481": null,
+ "H-88769481": {
+  "brand": "Esprit",
+  "name": "Color Patch Uhr Schwarz Zifferblatt",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-88769481/dea942eb.webp",
+   "https://cdn.sweetspot.auction/p/H-88769481/a633fa77.webp",
+   "https://cdn.sweetspot.auction/p/H-88769481/fc0dad62.webp",
+   "https://cdn.sweetspot.auction/p/H-88769481/28b550c7.webp",
+   "https://cdn.sweetspot.auction/p/H-88769481/3442ad7c.webp"
+  ]
+ },
  "H-88769619": null,
  "H-88867661": {
   "brand": "Esprit",
@@ -7431,7 +7504,17 @@
    "https://cdn.sweetspot.auction/p/MK4920/b54aecde.webp"
   ]
  },
- "MK4924": null,
+ "MK4924": {
+  "brand": "Michael Kors",
+  "name": "Mini Lexington Pavé Goldton",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/MK4924/22c12229.webp",
+   "https://cdn.sweetspot.auction/p/MK4924/dd07481b.webp",
+   "https://cdn.sweetspot.auction/p/MK4924/966edbd0.webp",
+   "https://cdn.sweetspot.auction/p/MK4924/09a90be0.webp",
+   "https://cdn.sweetspot.auction/p/MK4924/722f15d3.webp"
+  ]
+ },
  "MK4925": {
   "brand": "Michael Kors",
   "name": "Mini Lexington Pavé Zweifarbig",
@@ -7680,7 +7763,16 @@
    "https://cdn.sweetspot.auction/p/MK7540/5d812715.webp"
   ]
  },
- "MK7541": null,
+ "MK7541": {
+  "brand": "Michael Kors",
+  "name": "Mini Bryant Pavé Logo Roségoldton",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/MK7541/b7d2683b.webp",
+   "https://cdn.sweetspot.auction/p/MK7541/e2a12b82.webp",
+   "https://cdn.sweetspot.auction/p/MK7541/5b346c04.webp",
+   "https://cdn.sweetspot.auction/p/MK7541/92bdd560.webp"
+  ]
+ },
  "MK7583": {
   "brand": "Michael Kors",
   "name": "Bryant Chronograph aus Edelstahl",
