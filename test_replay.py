@@ -22,3 +22,13 @@ class ReplayTest(unittest.TestCase):
             self.assertEqual(matches[0][0][1],2080)
             self.assertIn("1 positive", replay.publish(now,{"F":100},root))
             self.assertIn("GitHub + Google", (root/"REVIEW.md").read_text())
+
+    def test_lower_quote_sensitivity_without_stale_or_unmatched_models(self):
+        now = datetime.now(timezone.utc)
+        offers = [{"time":(now-timedelta(days=days)).isoformat(), "shops":{"ES5443":price, "X":2}}
+                  for days, price in [(1,108.60),(8,60),(-1,20)]]
+        quotes = {"ES5443":159, "FS":10}
+        lows = replay.low_quotes(now,quotes,offers)
+        self.assertEqual(lows,{"ES5443":108.60,"FS":10})
+        self.assertEqual(replay.surplus(quotes["ES5443"],74.65,80),1674)
+        self.assertEqual(replay.surplus(lows["ES5443"],74.65,80),-1793)

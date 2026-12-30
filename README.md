@@ -14,7 +14,7 @@ Each pass checks the first public watch page plus selected brand catalogues. It 
 
 ## Interpreting the report
 
-The 24-hour review joins the main and Google archives by auction ID. It uses the lowest sampled price of each lot and current available retail quotes. It shows how estimates change at 70%, 80% and 90% of retail. This is a retrospective screen with hindsight. Positive scenarios are neither verified profits nor necessarily achievable trades.
+The 24-hour review joins the main and Google archives by auction ID. It uses the lowest sampled price of each lot and current available retail quotes. It shows how estimates change at 70%, 80% and 90% of retail. The lower-price check also tests 80% of the lowest quote recorded within seven days, including the initial German reference while it remains in range. It never revives a model without a valid current comparison. This is a retrospective screen with hindsight. Positive scenarios are neither verified profits nor necessarily achievable trades.
 
 - New and missing refer to the difference between two snapshots by auction ID. A listing may have moved off the first page. Disappearance cannot establish a closing price or a sale. Short auctions may go entirely unseen.
 - Change compares the same auction across two consecutive samples. The previous median needs at least three other auctions for that SKU, using one last observed ask per auction.

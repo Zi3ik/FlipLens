@@ -368,7 +368,7 @@ def collect():
     snapshot = {**meta, "attempted": attempted, "feeds": tags, "time": now.isoformat(), "lots": rows, "shops": shops,
                 "closed": closed, "retail_checked": check_retail, "links": {k: links[k] for k in shops}}
     archive(snapshot)
-    md[5:5] = ["", replay.publish(now, candidates)]
+    md[5:5] = ["", replay.publish(now, candidates, records=[base] + records)]
     # One bounded follow-up after a missed slot or the first reading. Never self-dispatch.
     if meta["sample"] == 1 and (gap is None or gap > 420):
         if os.environ.get("GITHUB_OUTPUT"):

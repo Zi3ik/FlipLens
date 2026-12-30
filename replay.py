@@ -5,6 +5,21 @@ from statistics import median
 import json
 
 
+def low_quotes(now, quotes, records):
+    lows = quotes.copy()
+    for r in records:
+        if now - timedelta(days=7) <= datetime.fromisoformat(r["time"]) <= now:
+            for sku, amount in r["shops"].items():
+                if sku in lows:
+                    lows[sku] = min(lows[sku], amount)
+    return lows
+
+
+def surplus(shop, price, pct):
+    # Work in cents and round hypothetical net sale proceeds half up.
+    return (round(shop * 100) * pct * 86 + 5000) // 10000 - 1800 - round(price * 100)
+
+
 def totals(history, now, quotes):
     best, origins = {}, {}
     for folder in ("", "google-"):
@@ -28,14 +43,13 @@ def totals(history, now, quotes):
         if sku not in quotes:
             continue
         shop = quotes[sku]
-        # All values in cents, half up when rounding hypothetical proceeds.
-        margins = [(round(shop * 100) * pct * 86 + 5000) // 10000 - 1800 - round(price * 100)
-                   for pct in (70,80,90)]
+        margins = [surplus(shop, price, pct) for pct in (70,80,90)]
         rows.append((margins, uid, sku, stamp, price, shop, " + ".join(sorted(origins[uid]))))
     return len(best), sum(v == {"Google"} for v in origins.values()), sorted(rows, reverse=True)
 
 
-def publish(now, quotes, history=Path("history")):
+def publish(now, quotes, history=Path("history"), records=()):
+    lows = low_quotes(now, quotes, records)
     count, extra, rows = totals(history, now, quotes)
     lines = ["# FlipLens · 24-hour price review", "",
              f"Through {now:%d %b %Y %H:%M UTC} · [Current report](../MARKET.md)", "",
@@ -50,11 +64,17 @@ def publish(now, quotes, history=Path("history")):
         for i, pct in enumerate((70,80,90)):
             values = [r[0][i] for r in rows]
             lines.append(f"| {pct}% | {sum(v>0 for v in values)} of {len(rows)} | {median(values)/100:.2f} | {max(values)/100:.2f} |")
+        stressed = [surplus(lows[r[2]], r[4], 80) for r in rows]
+        lines += ["", "## Lower-price check", "",
+                  f"**{sum(v>0 for v in stressed)} of {len(rows)}** remain positive at 80% of the lowest retail quote observed in the last seven days. "
+                  f"Median surplus **€{median(stressed)/100:.2f}**.", "",
+                  "This sensitivity check includes older offers and the dated [German reference snapshot](../reference.json) while in range. "
+                  "Those prices may no longer be available. A single observed price gives no independent confirmation."]
         lines += ["", "## Top 50 by estimated surplus at 80% of retail", "",
-                  "| Model | Lowest ask € | Latest shop € | Surplus € | Seen UTC | Source |",
-                  "|---|---:|---:|---:|---|---|"]
+                  "| Model | Lowest ask € | Latest shop € | Surplus € | Low quote € | At low € | Seen UTC | Source |",
+                  "|---|---:|---:|---:|---:|---:|---|---|"]
         for m, uid, sku, stamp, price, shop, source in sorted(rows,key=lambda x:-x[0][1])[:50]:
-            lines.append(f"| [{sku}](https://sweetspot.auction/de/auctions/{uid}) | {price:.2f} | {shop:.2f} | {m[1]/100:.2f} | {stamp:%d %b %H:%M} | {source} |")
+            lines.append(f"| [{sku}](https://sweetspot.auction/de/auctions/{uid}) | {price:.2f} | {shop:.2f} | {m[1]/100:.2f} | {lows[sku]:.2f} | {surplus(lows[sku],price,80)/100:.2f} | {stamp:%d %b %H:%M} | {source} |")
     else:
         lines.append("No matched offers in this window.")
     history.joinpath("REVIEW.md").write_text("\n".join(lines)+"\n")
