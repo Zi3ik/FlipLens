@@ -1,6 +1,6 @@
 # FlipLens
 
-[Latest report](MARKET.md) · [Recent samples](observations.json) · [Daily archive](history/) · [GitHub Actions](https://github.com/Zi3ik/FlipLens/actions/workflows/flip.yml)
+[Latest report](MARKET.md) · [24-hour review](history/REVIEW.md) · [Recent samples](observations.json) · [Daily archive](history/) · [GitHub Actions](https://github.com/Zi3ik/FlipLens/actions/workflows/flip.yml)
 
 FlipLens records public asking prices for watch research. No AI, buyer account, payment details or personal computer are required.
 
@@ -14,6 +14,8 @@ Each pass checks the first public watch page plus selected brand catalogues. It 
 
 ## Interpreting the report
 
+The 24-hour review joins the main and Google archives by auction ID. It uses the lowest sampled price of each lot and current available retail quotes. It shows how estimates change at 70%, 80% and 90% of retail. This is a retrospective screen with hindsight. Positive scenarios are neither verified profits nor necessarily achievable trades.
+
 - New and missing refer to the difference between two snapshots by auction ID. A listing may have moved off the first page. Disappearance cannot establish a closing price or a sale. Short auctions may go entirely unseen.
 - Change compares the same auction across two consecutive samples. The previous median needs at least three other auctions for that SKU, using one last observed ask per auction.
 - Only a visible, unambiguous EUR closing label in the catalogue can populate the separate closed field. No individual auction pages are polled. A displayed closing price does not prove a completed purchase.
@@ -26,7 +28,7 @@ The latest 12 snapshots are in observations.json. Daily UTC files in history/ co
 
 Use Python 3.11+ with no third-party packages. Run `python3 -m unittest` for offline checks or `python3 collect.py` from the repository root to sample prices. Disable the workflow in Actions to pause. Verify source permissions before commercial use. FlipLens never bids, reserves or purchases items.
 
-## Optional independent five-minute collector
+## Independent five-minute collector
 
 The [Apps Script](google/Code.gs) samples the public watch category even when Actions is delayed. It has no GitHub credentials, payment integration or access to personal files. It keeps up to 180 compressed snapshots with a size cap. Its read-only endpoint serves only timestamps, auction IDs, references and EUR prices in cents. Repeated reads do not trigger requests to Sweetspot.
 

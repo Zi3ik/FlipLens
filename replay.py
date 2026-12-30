@@ -1,0 +1,61 @@
+"""Reprice the last day of observed asks against current reference offers."""
+from datetime import datetime, timedelta
+from pathlib import Path
+from statistics import median
+import json
+
+
+def totals(history, now, quotes):
+    best, origins = {}, {}
+    for folder in ("", "google-"):
+        for day in (now.date() - timedelta(days=1), now.date()):
+            f = history / f"{folder}{day}.jsonl"
+            if not f.exists():
+                continue
+            with f.open() as stream:
+                for line in stream:
+                    snapshot = json.loads(line)
+                    stamp = datetime.fromisoformat(snapshot["time"])
+                    if not now - timedelta(hours=24) <= stamp <= now:
+                        continue
+                    for lot in snapshot["lots"]:
+                        uid = lot["auction"]
+                        origins.setdefault(uid, set()).add("Google" if folder else "GitHub")
+                        if uid not in best or lot["price"] < best[uid][0]:
+                            best[uid] = (lot["price"], stamp, lot["sku"])
+    rows = []
+    for uid, (price, stamp, sku) in best.items():
+        if sku not in quotes:
+            continue
+        shop = quotes[sku]
+        # All values in cents, half up when rounding hypothetical proceeds.
+        margins = [(round(shop * 100) * pct * 86 + 5000) // 10000 - 1800 - round(price * 100)
+                   for pct in (70,80,90)]
+        rows.append((margins, uid, sku, stamp, price, shop, " + ".join(sorted(origins[uid]))))
+    return len(best), sum(v == {"Google"} for v in origins.values()), sorted(rows, reverse=True)
+
+
+def publish(now, quotes, history=Path("history")):
+    count, extra, rows = totals(history, now, quotes)
+    lines = ["# FlipLens · 24-hour price review", "",
+             f"Through {now:%d %b %Y %H:%M UTC} · [Current report](../MARKET.md)", "",
+             f"**{count} unique auctions** · {extra} seen only by Google · {len(rows)} with a retail reference", "",
+             "Each auction is counted once at its lowest observed ask. Prices may have changed before checkout. "
+             "These are hypothetical results using the latest available shop quotes, including cached offers up to seven days old. "
+             "The quote may postdate the auction. There is no evidence here of a purchase or resale.", "",
+             "The scenarios deduct a 14% selling fee and €18 total costs. They exclude taxes, SVS, labour and unsold inventory.", ""]
+    if rows:
+        lines += ["| Resale price as % of shop | Positive scenarios | Median surplus € | Best surplus € |",
+                  "|---|---:|---:|---:|"]
+        for i, pct in enumerate((70,80,90)):
+            values = [r[0][i] for r in rows]
+            lines.append(f"| {pct}% | {sum(v>0 for v in values)} of {len(rows)} | {median(values)/100:.2f} | {max(values)/100:.2f} |")
+        lines += ["", "## Top 50 by estimated surplus at 80% of retail", "",
+                  "| Model | Lowest ask € | Latest shop € | Surplus € | Seen UTC | Source |",
+                  "|---|---:|---:|---:|---|---|"]
+        for m, uid, sku, stamp, price, shop, source in sorted(rows,key=lambda x:-x[0][1])[:50]:
+            lines.append(f"| [{sku}](https://sweetspot.auction/de/auctions/{uid}) | {price:.2f} | {shop:.2f} | {m[1]/100:.2f} | {stamp:%d %b %H:%M} | {source} |")
+    else:
+        lines.append("No matched offers in this window.")
+    history.joinpath("REVIEW.md").write_text("\n".join(lines)+"\n")
+    return f"[24-hour review](history/REVIEW.md) · {count} unique auctions · {extra} seen only by Google · {sum(r[0][1]>0 for r in rows)} positive scenarios among {len(rows)} matches at 80% of retail"
