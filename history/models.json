@@ -1236,7 +1236,15 @@
    "https://cdn.sweetspot.auction/p/10135-0105/920d041b.webp"
   ]
  },
- "10135-334": null,
+ "10135-334": {
+  "brand": "Bering",
+  "name": "Diamond Mesh Uhr Gold",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/10135-334/40e02c69.webp",
+   "https://cdn.sweetspot.auction/p/10135-334/9ce0a734.webp",
+   "https://cdn.sweetspot.auction/p/10135-334/21e35ddf.webp"
+  ]
+ },
  "10135-4025": {
   "brand": "Bering",
   "name": "Sparkling Leder Uhr Schwarz",
@@ -1321,7 +1329,16 @@
    "https://cdn.sweetspot.auction/p/10426-397-S/4f2595bf.webp"
   ]
  },
- "10426-398-S": null,
+ "10426-398-S": {
+  "brand": "Bering",
+  "name": "Rechteckige Sparkling Mesh Uhr Blau",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/10426-398-S/c5985a2c.webp",
+   "https://cdn.sweetspot.auction/p/10426-398-S/183621d9.webp",
+   "https://cdn.sweetspot.auction/p/10426-398-S/e5df2545.webp",
+   "https://cdn.sweetspot.auction/p/10426-398-S/1ba6da2b.webp"
+  ]
+ },
  "10426-565-S": {
   "brand": "Bering",
   "name": "Classic Polished Rose Gold Watch",
@@ -1476,7 +1493,16 @@
    "https://cdn.sweetspot.auction/p/12934-909/ff5c8f27.webp"
   ]
  },
- "13426-334": null,
+ "13426-334": {
+  "brand": "Bering",
+  "name": "Mesh Minimalist 26 mm Uhr Gold",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/13426-334/5d1d2e6d.webp",
+   "https://cdn.sweetspot.auction/p/13426-334/295d659e.webp",
+   "https://cdn.sweetspot.auction/p/13426-334/de82d131.webp",
+   "https://cdn.sweetspot.auction/p/13426-334/0bf8c094.webp"
+  ]
+ },
  "13434-166": null,
  "13434-362": {
   "brand": "Bering",
@@ -1584,7 +1610,15 @@
    "https://cdn.sweetspot.auction/p/14539-102/2322e13f.webp"
   ]
  },
- "14539-307": null,
+ "14539-307": {
+  "brand": "Bering",
+  "name": "Maxi Sunray Mesh Uhr Blau IP",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/14539-307/8055915e.webp",
+   "https://cdn.sweetspot.auction/p/14539-307/b11ba67c.webp",
+   "https://cdn.sweetspot.auction/p/14539-307/64b2d893.webp"
+  ]
+ },
  "14539-308": null,
  "14539-363": {
   "brand": "Bering",
@@ -1757,7 +1791,15 @@
    "https://cdn.sweetspot.auction/p/15940-378/c556d008.webp"
   ]
  },
- "15940-393": null,
+ "15940-393": {
+  "brand": "Bering",
+  "name": "Date Sunray Mesh 40 mm Uhr Blau",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/15940-393/fd6e324e.webp",
+   "https://cdn.sweetspot.auction/p/15940-393/f1b8f367.webp",
+   "https://cdn.sweetspot.auction/p/15940-393/861c30b4.webp"
+  ]
+ },
  "16140-SA-T-2-NGA": {
   "brand": "Briston",
   "name": "Clubmaster Classic Chrono Weiß Acetat",
@@ -1951,7 +1993,16 @@
   ]
  },
  "19031-307": null,
- "19031-327": null,
+ "19031-327": {
+  "brand": "Bering",
+  "name": "Classic Watch",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/19031-327/7af4f20f.webp",
+   "https://cdn.sweetspot.auction/p/19031-327/13b75568.webp",
+   "https://cdn.sweetspot.auction/p/19031-327/cf5857d3.webp",
+   "https://cdn.sweetspot.auction/p/19031-327/84e6ce1d.webp"
+  ]
+ },
  "19435-704": null,
  "19435-CHARITY": {
   "brand": "Bering",
@@ -3729,7 +3780,14 @@
    "https://cdn.sweetspot.auction/p/AR11698/f0e5ed07.webp"
   ]
  },
- "AR11706": null,
+ "AR11706": {
+  "brand": "Armani",
+  "name": "Sinfonia Watch Silber 34mm",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/AR11706/e81161d4.webp",
+   "https://cdn.sweetspot.auction/p/AR11706/6e4e270a.webp"
+  ]
+ },
  "AR11707": {
   "brand": "Armani",
   "name": "Sinfonia Watch Gold 34mm",
@@ -4737,7 +4795,17 @@
    "https://cdn.sweetspot.auction/p/DW00100020/0541234f.webp"
   ]
  },
- "DW00100021": null,
+ "DW00100021": {
+  "brand": "Daniel Wellington",
+  "name": "Classic St Mawes Silver",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/DW00100021/5108a021.webp",
+   "https://cdn.sweetspot.auction/p/DW00100021/af8df58f.webp",
+   "https://cdn.sweetspot.auction/p/DW00100021/aba643d9.webp",
+   "https://cdn.sweetspot.auction/p/DW00100021/b560e63f.webp",
+   "https://cdn.sweetspot.auction/p/DW00100021/4f64d3cf.webp"
+  ]
+ },
  "DW00100219": {
   "brand": "Daniel Wellington",
   "name": "Petite Melrose 28mm",
