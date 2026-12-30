@@ -40,7 +40,42 @@ function Viewer({src,close}){
   <iframe title="Sweetspot live auctions" referrerPolicy="no-referrer" sandbox="allow-scripts allow-same-origin" src={src}/>
  </dialog>
 }
+function Patterns({lot,data,clock}){
+ const s=data?.models?.[lot.sku]
+ const age=clock-Date.parse(data?.time)
+ const fmt=sec=>sec>=3600?(sec/3600).toFixed(1)+' h':sec>=60?Math.round(sec/60)+' min':sec+'s'
+ const price=lot.approx??lot.price
+ const delta=s?.median?100*(price/s.median-1):null
+ const elapsed=lot.tracked&&lot.duration?lot.duration-(lot.endMs-clock)/1000:null
+ const peers=elapsed>=0&&elapsed!=null?s?.durations?.filter(t=>t>elapsed):null
+ const enough=peers?.length>=30
+ const soon=enough?peers.filter(t=>t<=elapsed+30).length:null
+ return <div className="scenario w-full">
+ <a href={repo+'/blob/main/history/BEHAVIOR.md'} target="_blank" rel="noreferrer" className="text-sm font-medium">Auction patterns · 24h ↗</a>
+ {!s||age>1800000?<small>{data?(age>1800000?'Update overdue. Check the report.':'No recent records for this watch.'):'Waiting for market data…'}</small>:<>
+ <small>{s.count} auctions seen {s.gap!=null?'· Median gap '+fmt(s.gap):''}</small>
+ {s.n>=5&&delta!=null?<><strong className={delta<0?'plus':''}>{lot.approx!=null?'Estimated price':'Last ask'} · {Math.abs(delta)<0.05?'At median':Math.abs(delta).toFixed(1)+'% '+(delta<0?'below':'above')+' typical low'}</strong>
+ <small>Median {money(s.median)} · Average {money(s.mean)} · Lowest {money(s.low)}</small>
+ <small>{s.n} observed lows · {s.repeat} auctions seen more than once. Actual prices may have fallen further.</small></>:<small>Building a baseline · {s.n}/5 observed lows</small>}
+ <small>{s.closes>=3?'Median duration '+fmt(s.seconds)+' · '+s.closes+' verified endings':'Duration sample · '+s.closes+'/3 verified endings'} (30 days)</small>
+ {lot.tracked&&<small>{enough?soon+' of '+peers.length+' past auctions still running at this age ended within 30s ('+Math.round(100*soon/peers.length)+'%).':elapsed==null?'Waiting for the start time.':'30s estimate needs 30 comparable endings.'}</small>}
+ </>}
+ </div>
+}
+
 function App(){
+ const [patterns,setPatterns]=useState(null)
+ useEffect(()=>{
+   async function load(){
+     try{
+       const r=await fetch(feed.replace('observations.json','history/behavior.json'),{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(20000)})
+       if(r.ok)setPatterns(await r.json())
+     }catch{}
+   }
+   load()
+   const timer=setInterval(load,300000)
+   return()=>clearInterval(timer)
+ },[])
  const [viewer,show]=useState(null)
  const [history,setHistory]=useState([sample]),[connected,connect]=useState(false),[menu,toggle]=useState(false)
  const [view,setView]=useState('scan'),[q,query]=useState(''),[active,select]=useState(0),[chosen,pick]=useState(null)
@@ -86,7 +121,7 @@ function App(){
    const card=direct.at(-1)?.lots.find(x=>x.auction===l.auction)
    const linked=card&&card.endMs===l.endMs&&card.rrp===l.rrp&&clock-Date.parse(direct.at(-1).time)<=22000
    const approx=linked?estimate({...l,duration:card.duration},clock):null,bid=market.get(l.sku)
-   return {...models[l.sku],...l,approx,bid,margin:bid?Math.round((bid.limit-(approx??l.price))*100)/100:null}
+   return {...models[l.sku],...l,duration:card?.duration||l.duration,approx,bid,margin:bid?Math.round((bid.limit-(approx??l.price))*100)/100:null}
  })
  const alerts=useAlerts(ranked)
  const brands=[...new Set(ranked.map(l=>l.brand).filter(Boolean))].sort()
@@ -263,6 +298,7 @@ function App(){
  {view==='scan'&&<label className="brandfilter"><SlidersHorizontal size={15}/><span>{brand==='@az'?'A–Z':brand||'Brand'}</span><select aria-label="Filter by brand" value={brand} onChange={e=>{byBrand(e.target.value);select(0);list.current.scrollTop=0}}><option value="">All brands</option><option value="@az">Brand A–Z</option>{[...new Set([...brands,brand].filter(x=>x&&x!=='@az'))].sort().map(b=><option key={b}>{b}</option>)}</select></label>}
  <button onClick={()=>go(view==='main'?'scan':'main')} className="text-xs">{view==='main'?'Auctions':'Tools'}</button></div>
  {!inList?view==='calc'?<Calc lot={lot}/>:<div className={'product '+(lot.photos?.length?'hasphoto':'')}><Gallery key={lot.auction} lot={lot}/><div className="details"><h2>{titleOf(lot)}</h2><small>{lot.sku}</small><div className="flex flex-wrap justify-center gap-2">{Object.hasOwn(models,lot.sku)&&<Follow id={'m:'+lot.sku} alerts={alerts}>This model</Follow>}{lot.brand&&<Follow id={'b:'+lot.brand} alerts={alerts}>{lot.brand}</Follow>}</div>{lot.approx!=null&&<strong className="ticker">≈{money(lot.approx)} now</strong>}<p>Last observed ask {money(lot.price)} · Shop {now.shops[lot.sku]?money(now.shops[lot.sku]):'unavailable'}</p><small>Price seen {date(lot.time||now.time)}</small><strong className={'status s'+lot.order}>{checking===lot.auction&&lot.order===3?'Checking…':lot.status} {countdown(lot)}</strong><small>{lot.tracked?'Estimated time left. This auction can close early.':lot.status==='Time up'?'Scheduled end passed. Sale not confirmed.':lot.status==='Ended'?(lot.endedAt?'Ended '+date(lot.endedAt)+'. Sale not confirmed.':'Sweetspot reported a close.'):(checking===lot.auction?'Checking the auction page…':'Status unavailable. Open Live view to verify.')}</small>
+ <Patterns lot={lot} data={patterns} clock={clock}/>
  <div className="scenario">{lot.bid?<><b className={lot.margin>0?'plus':'minus'}>{lot.margin>0?'Potential surplus':'At or below break-even'} · {money(lot.margin)}</b>
  <small>Based on {lot.approx!=null?'estimated':'last observed'} ask · Break-even buy {money(lot.bid.limit)}</small>
  <small><a target="_blank" rel="noreferrer" href={repo+'/blob/main/history/RESULTS.md'}>{lot.bid.n} Catawiki final bids ↗</a> · Median {money(lot.bid.median)}</small>

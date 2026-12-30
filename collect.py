@@ -2,6 +2,7 @@
 import os
 import math
 import backup
+import behavior
 import replay
 import results
 import catalogues
@@ -498,6 +499,11 @@ def collect():
                "", catalogues.lookup(counts, candidates, options, now,
                                  {**{k:v[2] for k,v in cached.items()}, **links})]
     md[10:10] = google_info
+    try:
+        md[5:5] = ["",behavior.publish(HISTORY,now,get)]
+    except (ValueError,TypeError,KeyError,OSError) as exc:
+        print("Auction analysis skipped",type(exc).__name__)
+        md[5:5] = ["","Auction pattern update unavailable."]
     # One bounded follow-up after a missed slot or the first reading. Never self-dispatch.
     if meta["event"] != "workflow_dispatch" and meta["sample"] == 1 and (gap is None or gap > 420):
         if os.environ.get("GITHUB_OUTPUT"):
