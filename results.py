@@ -10,31 +10,36 @@ def load(now, path=Path("comparables.json")):
     if not path.exists():
         return {}, {}, ""
     data = json.loads(path.read_text())
-    age = (now.date() - date.fromisoformat(data["checked"])).days
+
     used, listings, typical = set(), {}, {}
     for sku, entries in data["lots"].items():
+        fresh = []
         for item in entries:
+            age = (now.date() - date.fromisoformat(item.get("checked",data["checked"]))).days
             match = re.fullmatch(r"https://www\.catawiki\.com/en/l/(\d+)(?:-[a-z0-9-]+)?",item["url"])
             if not match or match[1] in used or not 0 < item["eur"] < 100000:
                 raise ValueError("Invalid or repeated Catawiki lot")
             used.add(match[1])
             listings.setdefault(sku,[]).append((item["eur"],item["url"]))
-        if len(entries)>=3 and 0 <= age < 30:
-            typical[sku] = median(x[0] for x in listings[sku])
+            if 0 <= age < 30:
+                fresh.append(item["eur"])
+        if len(fresh)>=3:
+            typical[sku] = median(fresh)
     return listings, typical, data["checked"]
 
 
 def publish(history, now, best, quotes, surplus):
     listings, typical, checked = load(now)
+    discovery(history,now,best)
     count = sum(map(len,listings.values()))
     lines = ["# Auction results · Catawiki", "",
-             f"{count} reported final bids · {len(listings)} exact references · Sources checked {checked}", "",
+             f"{count} reported final bids · {len(listings)} exact references · Last update {checked}", "",
              "The linked lots were marked sold. Dates of sale, condition, box, papers and delivery were not standardized. "
              "The check date is when this sample was reviewed. It is not a sale date. "
              "Bids exclude buyer fees and do not establish settlement or seller payout.", "",
-             "Medians require at least three different lots and disappear 30 days after review. "
+             "Counts include archived bids. Medians use only distinct lots reviewed in the last 30 days, at least three per reference. "
              "The comparison updates against the lowest Sweetspot ask seen over the past day. "
-             "The historical bid sample is curated and does not refresh automatically.", "",
+             "Per-lot review dates are in [comparables.json](../comparables.json).", "",
              "Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and labour. "
              "These are the project assumptions, not a quoted Catawiki fee.", "",
              "| Reference | Bids | Median € | Shop € | Lowest ask € | Net scenario € |",
@@ -56,3 +61,29 @@ def publish(history, now, best, quotes, surplus):
     positive = sum(surplus(mid,price,100)>0 for price,mid in checked_lots)
     return typical, (f"[Catawiki results](RESULTS.md) · {count} historical final bids · {len(typical)} models with 3+ usable results · "
                      f"{positive} positive scenarios among {len(checked_lots)} comparable auctions")
+
+
+def discovery(history, now, best, path=Path("comparables.json")):
+    """Prioritize near-threshold references and rotate the long tail each week."""
+    from collections import Counter
+    from hashlib import sha256
+    volume = Counter(sku for _, _, sku in best.values()
+                     if re.fullmatch(r"[A-Z0-9._/-]{5,48}", sku) and re.search(r"\d", sku))
+    if not volume:
+        return
+    recent = Counter()
+    if path.exists():
+        db = json.loads(path.read_text())
+        for sku, rows in db["lots"].items():
+            for row in rows:
+                age = (now.date()-date.fromisoformat(row.get("checked",db["checked"]))).days
+                if 0 <= age < 23:
+                    recent[sku] += 1
+    week = now.strftime("%G-W%V")
+    pool = [s for s in volume if recent[s]<3]
+    top = sorted(pool,key=lambda s:(-recent[s],-volume[s],s))[:10]
+    others = sorted(set(pool)-set(top),key=lambda s:sha256((week+s).encode()).hexdigest())
+    models = top+others[:12]+sorted((s for s in volume if recent[s]>=3),key=lambda s:-volume[s])[:3]
+    rows = [{"sku":s,"auctions":volume[s],"bids_valid_next_week":recent[s],
+             "query":f'site:catawiki.com/en/l/ "{s}" "Final bid" "Sold"'} for s in models]
+    (history/"SEARCH.json").write_text(json.dumps(rows,indent=2)+"\n")

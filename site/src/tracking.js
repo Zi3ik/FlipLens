@@ -73,12 +73,13 @@ export function estimate(l,clock){
   return cents>0?Math.min(l.price,cents/100):null
 }
 export function evidence(data,clock){
-  const age=clock-Date.parse(data?.checked)
   const map=new Map(),used=new Set()
-  if(!(age>=0&&age<30*86400000))return map
+  if(!data?.lots)return map
   for(const [sku,entries] of Object.entries(data.lots)){
     const prices=[]
     for(const e of entries){
+      const age=clock-Date.parse(e.checked??data.checked)
+      if(!(age>=0&&age<30*86400000))continue
       const id=e.url.match(/^https:\/\/www\.catawiki\.com\/en\/l\/(\d+)/)?.[1]
       if(!id||used.has(id)||!Number.isFinite(e.eur)||e.eur<=0)continue
       used.add(id);prices.push(e.eur)
