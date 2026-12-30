@@ -93,3 +93,10 @@ body:has(.viewer[open]){overflow:hidden}
 .viewer p{padding:0 16px 12px;color:#b8b6c0}
 .viewer button{padding:8px;background:#fff1;border-radius:50%}
 .viewer iframe{width:100%;flex:1;background:white}
+.scenario{display:grid;gap:4px;padding:12px 14px;margin-top:6px;border-radius:14px;background:#ffffff06;font-size:14px}
+.scenario a{text-decoration:underline}
+.ticker{font:20px Jet}
+.plus,.lot .plus{color:#7ee6ba}
+.minus,.lot .minus{color:#ff9797}
+.amt{white-space:nowrap}
+@media(max-width:480px){.amt{font-size:10px;max-width:96px;white-space:normal;overflow-wrap:anywhere}}

@@ -33,3 +33,61 @@ export function rank(saved,scans,archive,clock){
   }).sort((a,b)=>a.order-b.order||(a.tracked?a.endMs-b.endMs:Date.parse(b.time)-Date.parse(a.time)))
 }
 export const countdown=l=>l.tracked?Math.floor(l.ttl/60)+':'+String(l.ttl%60).padStart(2,'0'):''
+
+function parseWatches_(page) {
+  const refs = new Map(), seen = new Set(), rows = [];
+  const products = /id:"([a-f0-9-]{36})",priceAlgorithm:"decayTimeLinear",state:"active",duration:(\d+),startAt:"([^"]+)",endedAt:null,.{1,430}?sku:"([a-zA-Z0-9._/-]{3,48})"/g;
+  const cards = /<a [^>]*href="[^"]*\/auctions\/([a-f0-9-]{36})"[^>]*>([\s\S]*?)<\/a>/g;
+  let m;
+  while ((m = products.exec(page))) {
+    const end = Date.parse(m[3]) + Number(m[2])*1000;
+    if (Number.isFinite(end)) refs.set(m[1], [m[4].toUpperCase(), end, Number(m[2])]);
+  }
+  while ((m = cards.exec(page))) {
+    const id = m[1];
+    if (!refs.has(id) || seen.has(id)) continue;
+    const label = m[2].replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ')
+      .replace(/&euro;|&#8364;/g, '€').replace(/\s+/g,' ');
+    if (/beendet|beginnt|ended|starts/i.test(label)) continue;
+    const euros = (label.match(/[0-9][0-9.]*,\d\d\s*€/g) || []).map(x => Number(x.replace(/\D/g,'')));
+    if (euros.length !== 2 || !(euros[0] > 0 && euros[0] <= euros[1] && euros[1] < 100000000)) continue;
+    seen.add(id);
+    rows.push([id, refs.get(id)[0], euros[0], euros[1], refs.get(id)[1],refs.get(id)[2]]);
+  }
+  return rows;
+}
+
+export function catalogue(html,now){
+  const stamp=Number(html.match(/dehydratedAt:(\d{13})/)?.[1])
+  if(!stamp||now-stamp>22000||stamp>now+1500)throw Error('Old catalogue')
+  const lots=parseWatches_(html).map(([auction,sku,p,r,endMs,duration])=>{
+    const linear=duration>0&&Math.abs((endMs-stamp)-p/r*duration*1000)<350
+    return {auction,sku,price:p/100,rrp:r/100,endMs,duration:linear?duration:null}
+  })
+  if(!lots.length)throw Error('No matching cards')
+  return {time:new Date(stamp).toISOString(),lots}
+}
+export function estimate(l,clock){
+  if(!l.tracked||!l.duration||clock-Date.parse(l.time)>22000||l.endMs<=clock)return null
+  const cents=Math.round(l.rrp*(l.endMs-clock)/(10*l.duration))
+  return cents>0?Math.min(l.price,cents/100):null
+}
+export function evidence(data,clock){
+  const age=clock-Date.parse(data?.checked)
+  const map=new Map(),used=new Set()
+  if(!(age>=0&&age<30*86400000))return map
+  for(const [sku,entries] of Object.entries(data.lots)){
+    const prices=[]
+    for(const e of entries){
+      const id=e.url.match(/^https:\/\/www\.catawiki\.com\/en\/l\/(\d+)/)?.[1]
+      if(!id||used.has(id)||!Number.isFinite(e.eur)||e.eur<=0)continue
+      used.add(id);prices.push(e.eur)
+    }
+    const n=prices.length
+    if(n<3)continue
+    prices.sort((a,b)=>a-b)
+    const median=(prices[Math.floor(n/2)]+prices[Math.floor((n-1)/2)])/2
+    map.set(sku,{n,median,limit:Math.round(median*86-1800)/100})
+  }
+  return map
+}
