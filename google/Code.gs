@@ -39,7 +39,7 @@ function sampleWatches() {
     const store = PropertiesService.getScriptProperties();
     const data = store.getProperties();
     const keys = Object.keys(data).filter(k => /^watch_\d{13}$/.test(k)).sort();
-    if (keys.length && now - Number(keys[keys.length-1].slice(6)) < 240000) return;
+    if (keys.length && now - Number(keys[keys.length-1].slice(6)) < 60000) return;
     const response = UrlFetchApp.fetch('https://sweetspot.auction/de/categories/watches', {
       headers: {'Accept-Language':'de-AT,de;q=0.9'}, followRedirects:false, muteHttpExceptions:true
     });
