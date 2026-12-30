@@ -3,6 +3,7 @@ import os
 import math
 import backup
 import replay
+import results
 import catalogues
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
@@ -374,12 +375,14 @@ def collect():
     candidates = {k: v[0] for k, v in cached.items()}
     candidates.update(shops)
     matched = sum(r["sku"] in candidates for r in rows)
+    _, bid_medians, _ = results.load(now)
     def scenario(row):
         retail = candidates.get(row["sku"])
         return 0.8 * retail * 0.86 - 18 - row["price"] if retail else None
 
     def rank(row):
-        result = scenario(row)
+        mid = bid_medians.get(row["sku"])
+        result = replay.surplus(mid,row["price"],100)/100 if mid else scenario(row)
         return (result is None, -(result or 0), row["price"])
 
     samples.append((now, meta["event"], meta["run"]))
@@ -409,20 +412,21 @@ def collect():
 
     md.extend("> " + e for e in sorted(set(errors)))
     md.extend(["", "## Auction snapshot", "",
-               "Break-even covers the ask, €18 costs and a 14% resale fee. Scenario assumes resale at 80% of the shop quote. Both exclude tax, SVS and labour.", "",
-               "| Reference | Ask € | Change € | List € | Previous median € | Shop € | Break-even sale € | Scenario € |",
-               "|---|---:|---:|---:|---:|---:|---:|---:|"])
+               "Break-even covers the ask, €18 costs and a 14% resale fee. Retail scenario assumes resale at 80% of the shop quote. Bid scenario uses the historical median final bid when available and takes precedence in sorting. Both exclude tax, SVS and labour.", "",
+               "| Reference | Ask € | Change € | List € | Previous median € | Shop € | Break-even sale € | Retail scenario € | Bid scenario € |",
+               "|---|---:|---:|---:|---:|---:|---:|---:|---:|"])
     def fmt(x):
         return "—" if x is None else f"{x:.2f}"
     for r in sorted(rows, key=rank):
         break_even = math.ceil((round(r["price"] * 100) + 1800) * 100 / 86) / 100
         sku, uid = r["sku"], r["auction"]
+        bid = replay.surplus(bid_medians[sku],r["price"],100)/100 if sku in bid_medians else None
         prev = [v for k, v in previous.get(sku, {}).items() if k != uid]
         prior = median(prev) if len(prev) >= 3 else None
         ref = f"[{sku}](https://sweetspot.auction/de/auctions/{uid})"
         diff = f"{changes[uid]:+.2f}" if uid in changes else "new"
         shop = fmt(candidates.get(sku)) + ("†" if sku in cached else "")
-        md.append(f"| {ref} | {r['price']:.2f} | {diff} | {r['rrp']:.2f} | {fmt(prior)} | {shop} | {fmt(break_even)} | {fmt(scenario(r))} |")
+        md.append(f"| {ref} | {r['price']:.2f} | {diff} | {r['rrp']:.2f} | {fmt(prior)} | {shop} | {fmt(break_even)} | {fmt(scenario(r))} | {fmt(bid)} |")
     if closed:
         md.extend(["", "## Closing amounts shown by the catalogue", "",
                    "A displayed close is not proof of purchase.", "",

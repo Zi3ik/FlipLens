@@ -3,6 +3,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from statistics import median
 import json
+import results
 
 
 def low_quotes(now, quotes, records):
@@ -20,7 +21,7 @@ def surplus(shop, price, pct):
     return (round(shop * 100) * pct * 86 + 5000) // 10000 - 1800 - round(price * 100)
 
 
-def totals(history, now, quotes):
+def totals(history, now, quotes, all_lots=None):
     best, origins = {}, {}
     for folder in ("", "google-"):
         for day in (now.date() - timedelta(days=1), now.date()):
@@ -38,6 +39,8 @@ def totals(history, now, quotes):
                         origins.setdefault(uid, set()).add("Google" if folder else "GitHub")
                         if uid not in best or lot["price"] < best[uid][0]:
                             best[uid] = (lot["price"], stamp, lot["sku"])
+    if all_lots is not None:
+        all_lots.update(best)
     rows = []
     for uid, (price, stamp, sku) in best.items():
         if sku not in quotes:
@@ -50,10 +53,13 @@ def totals(history, now, quotes):
 
 def publish(now, quotes, history=Path("history"), records=()):
     lows = low_quotes(now, quotes, records)
-    count, extra, rows = totals(history, now, quotes)
+    all_lots = {}
+    count, extra, rows = totals(history, now, quotes, all_lots)
+    mids, outcome = results.publish(history,now,all_lots,quotes,surplus)
     lines = ["# FlipLens · 24-hour price review", "",
              f"Through {now:%d %b %Y %H:%M UTC} · [Current report](../MARKET.md)", "",
              f"**{count} unique auctions** · {extra} seen only by Google · {len(rows)} with a retail reference", "",
+             outcome, "",
              "Each auction is counted once at its lowest observed ask. Prices may have changed before checkout. "
              "These are hypothetical results using the latest available shop quotes, including cached offers up to seven days old. "
              "The quote may postdate the auction. There is no evidence here of a purchase or resale.", "",
@@ -71,11 +77,12 @@ def publish(now, quotes, history=Path("history"), records=()):
                   "This sensitivity check includes older offers and the dated [German reference snapshot](../reference.json) while in range. "
                   "Those prices may no longer be available. A single observed price gives no independent confirmation."]
         lines += ["", "## Top 50 by estimated surplus at 80% of retail", "",
-                  "| Model | Lowest ask € | Latest shop € | Surplus € | Low quote € | At low € | Seen UTC | Source |",
-                  "|---|---:|---:|---:|---:|---:|---|---|"]
+                  "| Model | Lowest ask € | Latest shop € | Retail scenario € | Low quote € | At low € | Bid median € | Bid scenario € | Seen UTC | Source |",
+                  "|---|---:|---:|---:|---:|---:|---:|---:|---|---|"]
         for m, uid, sku, stamp, price, shop, source in sorted(rows,key=lambda x:-x[0][1])[:50]:
-            lines.append(f"| [{sku}](https://sweetspot.auction/de/auctions/{uid}) | {price:.2f} | {shop:.2f} | {m[1]/100:.2f} | {lows[sku]:.2f} | {surplus(lows[sku],price,80)/100:.2f} | {stamp:%d %b %H:%M} | {source} |")
+            bid = f"{mids[sku]:.2f} | {surplus(mids[sku],price,100)/100:.2f}" if sku in mids else "— | —"
+            lines.append(f"| [{sku}](https://sweetspot.auction/de/auctions/{uid}) | {price:.2f} | {shop:.2f} | {m[1]/100:.2f} | {lows[sku]:.2f} | {surplus(lows[sku],price,80)/100:.2f} | {bid} | {stamp:%d %b %H:%M} | {source} |")
     else:
         lines.append("No matched offers in this window.")
     history.joinpath("REVIEW.md").write_text("\n".join(lines)+"\n")
-    return f"[24-hour review](history/REVIEW.md) · {count} unique auctions · {extra} seen only by Google · {sum(r[0][1]>0 for r in rows)} positive scenarios among {len(rows)} matches at 80% of retail"
+    return f"[24-hour review](history/REVIEW.md) · {count} unique auctions · {extra} seen only by Google · {sum(r[0][1]>0 for r in rows)} positive scenarios among {len(rows)} matches at 80% of retail" + "\n\n" + outcome.replace("(RESULTS.md)", "(history/RESULTS.md)")

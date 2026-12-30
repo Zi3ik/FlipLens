@@ -135,4 +135,4 @@ def lookup(models, quotes, options, now, links):
     matched = sum(v for k,v in models.items() if k in quotes)
     return (f"[Model coverage and search links](history/LOOKUP.md) · {n}/{len(models)} models priced · "
             f"{sum(k in options for k in models)} with product links · "
-            f"{matched/max(1,sum(models.values())):.1%} of lots with a retail reference · No verified resale prices")
+            f"{matched/max(1,sum(models.values())):.1%} of lots with a retail reference · Retail references only")
