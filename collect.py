@@ -71,18 +71,36 @@ def collect():
             errors.append("No identifiable EUR lots. Check currency or page layout.")
     except Exception as exc:
         errors.append("Auction source unavailable: " + type(exc).__name__)
-    for sku, path in sources.items():
-        if not re.fullmatch(r"[a-z0-9_.-]+", path):
+    retailers = json.loads(Path("retailers.json").read_text())
+    links = {sku: SHOP + path for sku, path in sources.items()}
+    quotes = {}
+    for sku, u in retailers.items():
+        if not re.fullmatch(r"https://www[.](valmano|christ)[.]at/product/[0-9]+/[a-z0-9-]+/index.html", u):
             continue
         time.sleep(2)
         try:
-            price = shop_price(get(SHOP + path), sku)
-            if price:
-                shops[sku] = price
+            page = get(u)
+            for raw in re.findall(r'<script[^>]+type="application/ld[+]json"[^>]*>(.*?)</script>', page, re.S):
+                product = json.loads(raw)
+                if not isinstance(product, dict) or sku not in product.get("name", "").upper():
+                    continue
+                offer = product.get("offers", {})
+                if offer.get("priceCurrency") != "EUR" or not offer.get("availability", "").endswith("/InStock"):
+                    continue
+                value = float(offer["price"])
+                if 0 < value < 100000:
+                    quotes[sku] = value
+                    links[sku] = u
         except Exception as exc:
             errors.append("Retail source: " + type(exc).__name__)
-            if getattr(exc, "code", 0) in (403, 429):
-                break
+    shops.update(quotes)
+    base = json.loads(Path("reference.json").read_text())
+    cached = {}
+    for h in [base] + records:
+        if now - timedelta(days=7) <= datetime.fromisoformat(h["time"]) <= now:
+            for sku, v in h["shops"].items():
+                if sku not in shops:
+                    cached[sku] = (v, h["time"][:10], h.get("links", {}).get(sku, SHOP + sources.get(sku, "")))
     if not shops:
         errors.append("No matching retail quotes.")
     if not rows and not shops:
@@ -102,17 +120,22 @@ def collect():
         prev = {v["auction"]: v["price"] for h in records for v in h["lots"]
                 if v["sku"] == sku and v["auction"] != r["auction"]}
         prior = median(prev.values()) if len(prev) >= 3 else None
-        shop = shops.get(sku)
+        shop = shops.get(sku) or cached.get(sku, (None,))[0]
         net = 0.8 * shop * 0.86 - 18 - r["price"] if shop else None
         ref = f"[{sku}](https://sweetspot.auction/de/auctions/{r['auction']})"
-        md.append("| " + ref + " | " + " | ".join(map(fmt, [r["price"], r["rrp"], prior, shop, net])) + " |")
-    md.extend(["", "## Retail watchlist", "", "| Model | Today € | Previous median € |", "|---|---:|---:|"])
-    for sku, path in sources.items():
+        md.append("| " + ref + " | " + " | ".join(map(fmt, [r["price"], r["rrp"], prior])) + " | " + fmt(shop) + ("*" if sku in cached else "") + " | " + fmt(net) + " |")
+    md.extend(["", "## Retail watchlist", "", "| Model | Quote € | Previous median € |", "|---|---:|---:|"])
+    for sku in sorted(set(sources) | set(retailers)):
         past = [h["shops"][sku] for h in records if sku in h["shops"]]
-        md.append(f"| [{sku}]({SHOP}{path}) | {fmt(shops.get(sku))} | {fmt(median(past) if past else None)} |")
-    md.extend(["", "Scenario assumes 80% of retail, 14% selling fees and €18 total costs. Before tax, SVS and time.",
+        u = links.get(sku) or retailers.get(sku)
+        display = fmt(shops.get(sku))
+        if sku in cached:
+            value, date, u = cached[sku]
+            display = fmt(value) + " (cached " + date + ")"
+        md.append(f"| [{sku}]({u}) | {display} | {fmt(median(past) if past else None)} |")
+    md.extend(["", "An asterisk marks a cached quote up to 7 days old. These are individual offers, not market minima.", "", "Scenario assumes 80% of retail, 14% selling fees and €18 total costs. Before tax, SVS and time.",
                "Auction medians use the last observed ask of at least three other auctions for that SKU."])
-    records.append({"time": now.isoformat(), "lots": rows, "shops": shops})
+    records.append({"time": now.isoformat(), "lots": rows, "shops": shops, "links": {k: links[k] for k in shops}})
     DATA.write_text(json.dumps(records, indent=1) + "\n")
     Path("MARKET.md").write_text("\n".join(md) + "\n")
     print(md[4], *errors)
