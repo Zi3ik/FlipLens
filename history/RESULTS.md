@@ -21,7 +21,7 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 | AI6057-SSL50-630-5 | 2 | — | — | 1221.12 | — |
 | AR60086 | 1 | — | — | 239.50 | — |
 | AR60088 | 1 | — | 350.22 | 255.95 | — |
-| AR60090 | 1 | — | — | 257.17 | — |
+| AR60090 | 1 | — | — | 181.78 | — |
 | AR60092 | 2 | — | — | 192.17 | — |
 
 ## Individual final bids
