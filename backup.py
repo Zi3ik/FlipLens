@@ -42,13 +42,18 @@ def decode(data, now):
         if not 0 < len(rows) <= 300:
             raise ValueError("Unexpected lot count")
         lots = {}
-        for uid, sku, ask, rrp in rows:
+        for uid, sku, ask, rrp, *extra in rows:
+            if len(extra) > 1 or (extra and (type(extra[0]) is not int or
+                    not stamp - 86400000 < extra[0] < stamp + 86400000)):
+                raise ValueError("Invalid scheduled end")
             if (not re.fullmatch(r"[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}", uid)
                     or not re.fullmatch(r"[A-Z0-9._/-]{3,48}", sku)
                     or not (type(ask) is type(rrp) is int and 0 < ask <= rrp < 100000000)
                     or uid in lots):
                 raise ValueError("Invalid catalogue row")
             lots[uid] = dict(auction=uid, sku=sku, price=ask/100, rrp=rrp/100)
+            if extra:
+                lots[uid]["endMs"] = extra[0]
         t = datetime.fromtimestamp(stamp/1000, timezone.utc).isoformat(timespec="milliseconds")
         valid[t] = dict(time=t, lots=list(lots.values()), event="apps_script")
     return valid
