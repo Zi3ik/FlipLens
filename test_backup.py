@@ -50,3 +50,11 @@ class BackupTests(unittest.TestCase):
         with TemporaryDirectory() as d, chdir(d), patch('backup.fetch') as fetch:
             self.assertEqual(backup.update(),[])
             fetch.assert_not_called()
+
+    def test_isolate_damaged_and_expired_samples(self):
+        data=feed()
+        stamp=data["samples"][0][0]
+        data["samples"] += [[stamp-60000,"bad"],[0,"broken"],[stamp-120000,"eA=="]]
+        valid,rejected=backup.import_valid(data,NOW)
+        self.assertEqual((len(valid),rejected),(1,3))
+        self.assertEqual(valid,backup.decode(feed(),NOW))

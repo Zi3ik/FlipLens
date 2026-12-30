@@ -1,10 +1,10 @@
 import {Gallery,Alerts,Follow,useModels,useAlerts,matches,titleOf} from './watches.jsx'
 import {Bell} from 'lucide-react'
-import {readStatus,catalogue,estimate,evidence,rank, readBuffer, countdown} from './tracking.js'
+import {validOffers,readStatus,catalogue,estimate,evidence,rank, readBuffer, countdown} from './tracking.js'
 import React,{useEffect,useRef,useState} from 'react'
 import {createRoot} from 'react-dom/client'
 import {ArrowDown,ArrowUpRight,Download,Search,Radar,ChartNoAxesCombined,Calculator,Bookmark,History,FileText,Watch,ChevronLeft,CornerDownLeft,Command,Menu,X,Check,ArrowRight,SlidersHorizontal} from 'lucide-react'
-import sample from './sample.json'
+const emptySnapshot={lots:[],shops:{},time:null}
 import './style.css'
 
 const repo='https://github.com/Zi3ik/FlipLens', report=repo+'/blob/main/MARKET.md'
@@ -77,13 +77,16 @@ function App(){
    return()=>clearInterval(timer)
  },[])
  const [viewer,show]=useState(null)
- const [history,setHistory]=useState([sample]),[connected,connect]=useState(false),[menu,toggle]=useState(false)
+ const [history,setHistory]=useState([]),[connected,connect]=useState(false),[menu,toggle]=useState(false)
  const [view,setView]=useState('scan'),[q,query]=useState(''),[active,select]=useState(0),[chosen,pick]=useState(null)
  const [saved,save]=useState(()=>{try{return JSON.parse(localStorage.fliplens||'[]')}catch{return []}})
  const input=useRef(),box=useRef(),list=useRef()
  const [clock,tick]=useState(Date.now),[scans,setScans]=useState([]),[loading,busy]=useState(true)
  const [filter,choose]=useState('All')
- const now=history.at(-1)
+ const [retail,setRetail]=useState(null)
+ const current=history.at(-1)||emptySnapshot
+ const offers=validOffers(current,retail,clock)
+ const now={...current,shops:Object.fromEntries(Object.entries(offers).map(([k,x])=>[k,x.eur]))}
  const [direct,setDirect]=useState([]),[bids,setBids]=useState(null)
  const market=evidence(bids,clock)
  const stream=[...scans,...direct].sort((a,b)=>Date.parse(a.time)-Date.parse(b.time))
@@ -117,7 +120,7 @@ function App(){
  const models=useModels(scans,direct,history,connected)
  const [checks,checked]=useState(()=>{try{return JSON.parse(sessionStorage.flEnded||'{}')}catch{return {}}})
  const [checking,mark]=useState(null), nextCheck=useRef(new Map()), pause=useRef(0)
- const ranked=rank(saved,stream,history,clock,checks).map(l=>{
+ const ranked=rank(saved,stream,history.length?history:[emptySnapshot],clock,checks).map(l=>{
    const card=direct.at(-1)?.lots.find(x=>x.auction===l.auction)
    const linked=card&&card.endMs===l.endMs&&card.rrp===l.rrp&&clock-Date.parse(direct.at(-1).time)<=22000
    const approx=linked?estimate({...l,duration:card.duration},clock):null,bid=market.get(l.sku)
@@ -169,10 +172,17 @@ function App(){
  if(!data.at(-1)?.lots?.length)throw Error()
  if(!stop){setHistory(data);connect(true)}
  }catch{if(!stop)connect(false)}}
- sync();const id=setInterval(sync,60000);return()=>{stop=true;clearInterval(id)}
+ async function syncRetail(){
+   try{
+     const r=await fetch(feed.replace('observations.json','history/retail.json'),{cache:'no-store',signal:AbortSignal.timeout(15000)})
+     if(r.ok){const data=await r.json();if(!stop&&data?.offers)setRetail(data)}
+   }catch{}
+ }
+ function refresh(){sync();syncRetail()}
+ refresh();const id=setInterval(refresh,60000);return()=>{stop=true;clearInterval(id)}
  },[])
  function download(){
- const csv=['Reference,Ask EUR,Shop EUR,Observed UTC,Auction',...now.lots.map(l=>[/^[=+@-]/.test(l.sku)?"'"+l.sku:l.sku,l.price,now.shops[l.sku]??'',now.time,url(l)].join(','))].join('\r\n')
+ const csv=['Reference,Ask EUR,Shop EUR,Observed UTC,Auction,Shop observed UTC',...now.lots.map(l=>[/^[=+@-]/.test(l.sku)?"'"+l.sku:l.sku,l.price,now.shops[l.sku]??'',now.time,url(l),offers[l.sku]?.time??''].join(','))].join('\r\n')
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='FlipLens-'+now.time.slice(0,10)+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
  }
  const calcOrigin=useRef(null)
@@ -278,7 +288,7 @@ function App(){
  const links=<><a href="#features" onClick={()=>toggle(false)}>Features</a><button onClick={()=>go('scan',null,true)}>Auctions</button><button onClick={()=>go('saved',null,true)}>Watchlist</button><a href={report} target="_blank" rel="noreferrer">Reports</a><a href={repo} target="_blank" rel="noreferrer">GitHub</a></>
  return <div id="top">
  <div className="scene" aria-hidden="true"><div className="glow"/><div className="rays"/><div className="strands"/><div className="mist"/></div>
- <header className="glass flex items-center justify-between"><Logo/><nav className="hidden md:flex gap-7">{links}</nav><div className="flex gap-3 items-center"><button className="white small" onClick={download}>Download <Download size={14}/></button><button className="md:hidden" aria-label="Menu" aria-expanded={menu} onClick={()=>toggle(!menu)}>{menu?<X/>:<Menu/>}</button></div>{menu&&<nav className="mobile glass md:hidden">{links}</nav>}</header>
+ <header className="glass flex items-center justify-between"><Logo/><nav className="hidden md:flex gap-7">{links}</nav><div className="flex gap-3 items-center"><button className="white small" disabled={!now.time} onClick={download}>Download <Download size={14}/></button><button className="md:hidden" aria-label="Menu" aria-expanded={menu} onClick={()=>toggle(!menu)}>{menu?<X/>:<Menu/>}</button></div>{menu&&<nav className="mobile glass md:hidden">{links}</nav>}</header>
  <main>
  <Alerts alerts={alerts} models={models} openLot={l=>go('detail',l,true)}/>
  {viewer&&<Viewer src={viewer} close={()=>show(null)}/>}
@@ -297,7 +307,7 @@ function App(){
  {inList&&view!=='snapshot'?<input aria-label="Search watches and commands" ref={input} placeholder={view==='scan'?'Find watches...':view==='main'?'Search watches and commands...':title+'...'} value={q} onChange={e=>{query(e.target.value);select(0);list.current.scrollTop=0}}/>:<strong className="flex-1">{view==='snapshot'?date(lot.time):title||lot.sku}</strong>}
  {view==='scan'&&<label className="brandfilter"><SlidersHorizontal size={15}/><span>{brand==='@az'?'A–Z':brand||'Brand'}</span><select aria-label="Filter by brand" value={brand} onChange={e=>{byBrand(e.target.value);select(0);list.current.scrollTop=0}}><option value="">All brands</option><option value="@az">Brand A–Z</option>{[...new Set([...brands,brand].filter(x=>x&&x!=='@az'))].sort().map(b=><option key={b}>{b}</option>)}</select></label>}
  <button onClick={()=>go(view==='main'?'scan':'main')} className="text-xs">{view==='main'?'Auctions':'Tools'}</button></div>
- {!inList?view==='calc'?<Calc lot={lot}/>:<div className={'product '+(lot.photos?.length?'hasphoto':'')}><Gallery key={lot.auction} lot={lot}/><div className="details"><h2>{titleOf(lot)}</h2><small>{lot.sku}</small><div className="flex flex-wrap justify-center gap-2">{Object.hasOwn(models,lot.sku)&&<Follow id={'m:'+lot.sku} alerts={alerts}>This model</Follow>}{lot.brand&&<Follow id={'b:'+lot.brand} alerts={alerts}>{lot.brand}</Follow>}</div>{lot.approx!=null&&<strong className="ticker">≈{money(lot.approx)} now</strong>}<p>Last observed ask {money(lot.price)} · Shop {now.shops[lot.sku]?money(now.shops[lot.sku]):'unavailable'}</p><small>Price seen {date(lot.time||now.time)}</small><strong className={'status s'+lot.order}>{checking===lot.auction&&lot.order===3?'Checking…':lot.status} {countdown(lot)}</strong><small>{lot.tracked?'Estimated time left. This auction can close early.':lot.status==='Time up'?'Scheduled end passed. Sale not confirmed.':lot.status==='Ended'?(lot.endedAt?'Ended '+date(lot.endedAt)+'. Sale not confirmed.':'Sweetspot reported a close.'):(checking===lot.auction?'Checking the auction page…':'Status unavailable. Open Live view to verify.')}</small>
+ {!inList?view==='calc'?<Calc lot={lot}/>:<div className={'product '+(lot.photos?.length?'hasphoto':'')}><Gallery key={lot.auction} lot={lot}/><div className="details"><h2>{titleOf(lot)}</h2><small>{lot.sku}</small><div className="flex flex-wrap justify-center gap-2">{Object.hasOwn(models,lot.sku)&&<Follow id={'m:'+lot.sku} alerts={alerts}>This model</Follow>}{lot.brand&&<Follow id={'b:'+lot.brand} alerts={alerts}>{lot.brand}</Follow>}</div>{lot.approx!=null&&<strong className="ticker">≈{money(lot.approx)} now</strong>}<p>Last observed ask {money(lot.price)} · Shop {now.shops[lot.sku]?money(now.shops[lot.sku])+' ('+date(offers[lot.sku].time)+')':'unavailable'}</p><small>Price seen {date(lot.time||now.time)}</small><strong className={'status s'+lot.order}>{checking===lot.auction&&lot.order===3?'Checking…':lot.status} {countdown(lot)}</strong><small>{lot.tracked?'Estimated time left. This auction can close early.':lot.status==='Time up'?'Scheduled end passed. Sale not confirmed.':lot.status==='Ended'?(lot.endedAt?'Ended '+date(lot.endedAt)+'. Sale not confirmed.':'Sweetspot reported a close.'):(checking===lot.auction?'Checking the auction page…':'Status unavailable. Open Live view to verify.')}</small>
  <Patterns lot={lot} data={patterns} clock={clock}/>
  <div className="scenario">{lot.bid?<><b className={lot.margin>0?'plus':'minus'}>{lot.margin>0?'Potential surplus':'At or below break-even'} · {money(lot.margin)}</b>
  <small>Based on {lot.approx!=null?'estimated':'last observed'} ask · Break-even buy {money(lot.bid.limit)}</small>
@@ -311,13 +321,13 @@ function App(){
  <div ref={list} className="rows">{view==='snapshot'?lot.lots.map(l=><a className="row" key={l.auction} href={url(l)} target="_blank" rel="noreferrer"><span className="truncate">{titleOf({...models[l.sku],sku:l.sku})}<small className="block text-gray-400">{l.sku}</small></span><span className="ml-auto">{money(l.price)}</span></a>):filtered.length?filtered.map((r,i)=>r[1]===Watch?<div key={r[5].auction} className={'row watchrow '+(active===i?'active':'')} onMouseMove={()=>select(i)}>
  <button aria-pressed={r[5].pinned} className="pin" aria-label={(r[5].pinned?'Unsave ':'Save ')+r[0]} onClick={()=>star(r[5])}><Bookmark size={18} fill={r[5].pinned?'currentColor':'none'}/></button>
  <button onClick={r[4]} className="lot"><span className="truncate" title={titleOf(r[5])}><span className="watchname">{titleOf(r[5])}</span><small>{r[5].brand?r[0]:''}<span className={r[5].brand?'timehint':''}>{r[5].brand?' · ':''}{r[5].pinned?'Saved · ':''}Seen {new Date(r[5].time).toLocaleTimeString('en-GB',{timeZone:'Europe/Vienna'})}</span></small></span><span className={'status s'+r[5].order}>{checking===r[5].auction&&r[5].order===3?'Checking…':r[5].status} {countdown(r[5])}</span><span className="amt">{r[3]}{r[5].bid&&r[5].tracked&&view!=='compare'&&<small className={r[5].margin>0?'plus':'minus'}>{r[5].margin>0?'+':''}{money(r[5].margin)} est.</small>}</span></button></div>:<button key={i} className={'row '+(active===i?'active':'')} onMouseMove={()=>select(i)} onClick={()=>run(r)}><Tile icon={r[1]} color={r[2]}/><span className="truncate">{r[0]}</span><span className="badge ml-auto">{r[3]}</span>{active===i&&<CornerDownLeft className="enter" size={15}/>}</button>):<p className="text-center p-8 text-gray-400">{(view==='saved'||filter==='Saved')&&!q?'Tap a bookmark in Auctions to save a watch.':view==='scan'&&filter==='Unknown'&&!q?'No uncertain lots in this view. Check Tracked or Finished.':'No matches in this view.'}</p>}</div></>}
- <div className="bar flex items-center"><span className={'dot '+(fresh?'fresh':'')}/><span title={date(latest?.time||now.time)}>{view==='snapshot'?'Historical prices':latest?(direct.includes(latest)?'Check ':'Scan ')+(age<120?age+'s':Math.floor(age/60)+'m')+' ago':loading?'Checking…':'Minute feed offline'}</span><div className="flex items-center gap-2 ml-auto">{inList&&view!=='snapshot'&&<button className="open" onClick={()=>run(filtered[active])}>Open <kbd><CornerDownLeft size={13}/></kbd></button>}<button onClick={()=>go("main",null,true)}>Actions <kbd><Command size={12}/></kbd><kbd>K</kbd></button></div></div>
+ <div className="bar flex items-center"><span className={'dot '+(fresh?'fresh':'')}/><span title={latest||now.time?date(latest?.time||now.time):undefined}>{view==='snapshot'?'Historical prices':latest?(direct.includes(latest)?'Check ':'Scan ')+(age<120?age+'s':Math.floor(age/60)+'m')+' ago':loading?'Checking…':'Minute feed offline'}</span><div className="flex items-center gap-2 ml-auto">{inList&&view!=='snapshot'&&<button className="open" onClick={()=>run(filtered[active])}>Open <kbd><CornerDownLeft size={13}/></kbd></button>}<button onClick={()=>go("main",null,true)}>Actions <kbd><Command size={12}/></kbd><kbd>K</kbd></button></div></div>
  </section></div>
  <p className="guide">{view==='scan'&&filter==='Unknown'?'Checking uncertain lots individually. Confirmed results move to Tracked or Finished.':view==='scan'||view==='saved'?'≈ updates every second between first-page checks. Plain prices are last observations.':'Prices are observations. Confirm availability on Sweetspot.'}<br/>Tracked lots can close early. Confirm in Live view. Times in Vienna.</p>
  <section id="features"><h2>From asking price to resale.</h2><p>Research each watch before you bid.</p>
  <div className="bento grid md:grid-cols-5 gap-4">{[0,3,2,1].map((id,i)=>{const [name,I,c,,page]=commands[id];return <button key={id} onClick={()=>go(page,null,true)} className={'card glass '+([0,3].includes(i)?'md:col-span-3':'md:col-span-2')}><Tile icon={I} color={c}/><ArrowRight className="absolute right-7 top-8" size={18}/><h3>{name}</h3><p>{['Search by reference across the latest Sweetspot snapshot.','Save lots on this device for a closer look.','Adjust the sale price, fees and other costs.','Check matched shop offers alongside auction asks.'][i]}</p>
  <div className="illustration">{i===0?<><div className="radar"/><b>{now.lots.length} watches</b></>:i===1?<><Bookmark size={32} color={c}/>{saved.length} saved</>:i===2?<><SlidersHorizontal size={27} color={c}/> Fees · 14% <span>€18 costs</span></>:<div className="w-full">{now.lots.filter(l=>now.shops[l.sku]).slice(0,3).map(l=><div key={l.auction} className="flex justify-between py-1"><span>{l.sku}</span>{money(l.price)} / {money(now.shops[l.sku])}</div>)}</div>}</div></button>})}</div>
- <footer className="flex justify-between items-center flex-wrap gap-4"><Logo/><span>{connected?"GitHub":"Offline"} snapshot · {date(now.time)}</span><a href={report}>Market report ↗</a></footer>
+ <footer className="flex justify-between items-center flex-wrap gap-4"><Logo/><span>{now.time?(connected?"GitHub":"Offline")+" snapshot · "+date(now.time):"No GitHub snapshot loaded"}</span><a href={report}>Market report ↗</a></footer>
  </section></main></div>
 }
 createRoot(document.getElementById('root')).render(<App/>)

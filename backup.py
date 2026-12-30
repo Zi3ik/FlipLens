@@ -1,6 +1,7 @@
 """Read-only import for the optional FlipLens Apps Script buffer."""
 import base64
 import gzip
+import zlib
 import io
 import json
 import re
@@ -59,6 +60,22 @@ def decode(data, now):
     return valid
 
 
+def import_valid(feed, now):
+    if not isinstance(feed,dict) or feed.get("version") != 1 or not isinstance(feed.get("samples"),list) or len(feed["samples"]) > 180:
+        raise ValueError("Unexpected feed format")
+    valid, rejected = {}, 0
+    for sample in feed["samples"]:
+        try:
+            batch = decode({"version":1,"samples":[sample]},now)
+            if not batch or any(k in valid and valid[k]!=v for k,v in batch.items()):
+                rejected += 1
+            else:
+                valid.update(batch)
+        except (OSError, EOFError, KeyError, ValueError, TypeError, OverflowError, RecursionError, zlib.error):
+            rejected += 1
+    return valid,rejected
+
+
 def save(samples, now):
     ARCHIVE.mkdir(exist_ok=True)
     by_day, added = {}, 0
@@ -90,7 +107,7 @@ def update():
     try:
         feed = fetch(FEED.read_text().strip())
         now = datetime.now(timezone.utc)
-        samples = decode(feed, now)
+        samples,rejected = import_valid(feed, now)
         if not samples:
             return ["> Google backup has no recent samples.", ""]
         added = save(samples, now)
@@ -102,8 +119,11 @@ def update():
                  f"{len(samples)} buffered · Latest at {stamps[-1]:%Y-%m-%d %H:%M:%S} UTC", ""]
         if intervals:
             lines += [f"Median interval {median(intervals):.1f} min · Largest gap {max(intervals):.1f} min", ""]
+        if rejected:
+            lines += [f"> Skipped {rejected} invalid or expired samples. Other samples preserved.", ""]
         if lag > 7:
             lines += [f"> Backup is {lag:.0f} minutes old.", ""]
         return lines
     except (OSError, EOFError, KeyError, ValueError, TypeError, OverflowError, RecursionError) as exc:
         return [f"> Google backup unavailable ({type(exc).__name__}). Previous samples preserved.", ""]
+

@@ -395,12 +395,14 @@ def collect():
     check_retail = bool(attempted)
     base = json.loads(Path("reference.json").read_text())
     cached = {}
-    for h in [base] + records:
+    observed = {}
+    for h in sorted([base] + records,key=lambda r:datetime.fromisoformat(r["time"])):
         for sku in h.get("attempted", []):
             cached.pop(sku, None)
         if now - timedelta(days=7) <= datetime.fromisoformat(h["time"]) <= now:
             for sku, v in h["shops"].items():
                 if sku not in shops:
+                    observed[sku] = h["time"]
                     cached[sku] = (v, h["time"][:16] + " UTC", h.get("links", {}).get(sku, SHOP + sources.get(sku, "")))
     for sku in attempted:
         cached.pop(sku, None)
@@ -495,6 +497,11 @@ def collect():
     snapshot = {**meta, "attempted": attempted, "checked_urls":checked, "paused":paused, "feeds": tags, "time": now.isoformat(), "lots": rows, "shops": shops,
                 "closed": closed, "retail_checked": check_retail, "links": {k: links[k] for k in shops}}
     archive(snapshot)
+    # Keep cached shop quotes separate so the archive only counts fresh observations.
+    offers = {sku:{"eur":v,"time":now.isoformat() if sku in shops else observed[sku]}
+              for sku,v in candidates.items()}
+    (HISTORY/"retail.json").write_text(json.dumps({"time":now.isoformat(),"offers":offers},
+                                                 sort_keys=True,allow_nan=False)+"\n")
     md[5:5] = ["", replay.publish(now, candidates, records=[base] + records),
                "", catalogues.lookup(counts, candidates, options, now,
                                  {**{k:v[2] for k,v in cached.items()}, **links})]

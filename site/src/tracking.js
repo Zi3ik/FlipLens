@@ -3,11 +3,15 @@ export async function readBuffer() {
   const response=await fetch(bufferURL,{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(25000)})
   if(!response.ok) throw Error()
   const {samples}=await response.json()
-  return Promise.all(samples.slice(-15).map(async ([stamp,raw])=>{
+  const decoded=await Promise.allSettled(samples.slice(-15).map(async ([stamp,raw])=>{
     const stream=new Blob([Uint8Array.from(atob(raw),c=>c.charCodeAt(0))]).stream().pipeThrough(new DecompressionStream('gzip'))
     const rows=await new Response(stream).json()
+    if(!Number.isSafeInteger(stamp)||stamp>Date.now()+5000||stamp<Date.now()-86400000||!Array.isArray(rows)||!rows.length||rows.length>300||
+      rows.some(([id,sku,ask,rrp,end])=>!/^[a-f0-9-]{36}$/.test(id)||!/^[A-Z0-9._/-]{3,48}$/.test(sku)||!Number.isSafeInteger(ask)||!Number.isSafeInteger(rrp)||ask<=0||ask>rrp||rrp>=1e8||(end!==undefined&&(!Number.isSafeInteger(end)||Math.abs(end-stamp)>=86400000)))||
+      new Set(rows.map(r=>r[0])).size!==rows.length)throw Error('Invalid snapshot')
     return {time:new Date(stamp).toISOString(),lots:rows.map(([auction,sku,p,r,endMs])=>({auction,sku,price:p/100,rrp:r/100,endMs}))}
   }))
+  return decoded.filter(r=>r.status==='fulfilled').map(r=>r.value).sort((a,b)=>a.time.localeCompare(b.time))
 }
 export function rank(saved,scans,archive,clock,checks={}){
   const ids=new Set(saved.map(s=>s.auction)), byId=new Map()
@@ -24,7 +28,11 @@ export function rank(saved,scans,archive,clock,checks={}){
       if(!old||Date.parse(h.time)>=Date.parse(old.time||0))byId.set(l.auction,{...l,time:h.time})
     }
   }
-  for(const l of archive.at(-1).lots)if(!byId.has(l.auction))byId.set(l.auction,{...l,time:archive.at(-1).time})
+  const last=archive.at(-1)
+  for(const l of last.lots){
+    const old=byId.get(l.auction)
+    if(!old||Date.parse(last.time)>Date.parse(old.time||0))byId.set(l.auction,{...old,...l,time:last.time})
+  }
   return [...byId.values()].map(l=>{
     const pinned=ids.has(l.auction)
     const check=checks[l.auction]
@@ -36,7 +44,7 @@ export function rank(saved,scans,archive,clock,checks={}){
     const ttl=Math.ceil((endMs-clock)/1000)
     const seen=clock-Date.parse(l.time)
     const expired=ttl<=0||ended.has(l.auction)
-    const tracked=!expired&&ttl>0&&(listed||checked||(l.time===latest&&seen>=-5000&&seen<=90000))
+    const tracked=!expired&&ttl>0&&(listed||checked||((l.time===latest||l.time===last.time&&(!latest||Date.parse(last.time)>Date.parse(latest)))&&seen>=-5000&&seen<=90000))
     const status=ended.has(l.auction)?'Ended':expired?'Time up':tracked?'Tracked':'Unconfirmed'
     const order=tracked?(pinned?0:1):expired?2:3
     return {...l,endMs,pinned,order,status,tracked,ttl,endedAt:check?.endedAt,verified:checked||listed}
@@ -142,4 +150,20 @@ export function readStatus(html,lot,clock){
     if(r.state==='active'&&r.endMs>clock&&stamp<=clock+5000&&clock-stamp<25000)return {...r,stamp}
   }
   return null
+}
+
+export function validOffers(snapshot,retail,clock){
+  const valid=Object.create(null)
+  const add=(sku,eur,time)=>{
+    const age=clock-Date.parse(time)
+    if(age>=-5000&&age<=604800000&&Number.isFinite(eur)&&eur>0&&(!valid[sku]||Date.parse(time)>=Date.parse(valid[sku].time)))valid[sku]={eur,time}
+  }
+  for(const [sku,entry] of Object.entries(retail?.offers||{})){
+    if(Date.parse(snapshot.time)>Date.parse(retail.time)&&snapshot.attempted?.includes(sku))continue
+    if(entry)add(sku,entry.eur,entry.time)
+  }
+  if(!retail||Date.parse(snapshot.time)>=Date.parse(retail.time)){
+    for(const [sku,eur] of Object.entries(snapshot.shops))add(sku,eur,snapshot.time)
+  }
+  return valid
 }
