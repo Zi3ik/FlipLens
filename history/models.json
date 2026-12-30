@@ -419,7 +419,15 @@
    "https://cdn.sweetspot.auction/p/024987/a3586825.webp"
   ]
  },
- "025115": null,
+ "025115": {
+  "brand": "Ice-Watch",
+  "name": "ICE smart 3.0 rund 1,20 Gold Beige",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/025115/3df1d1db.webp",
+   "https://cdn.sweetspot.auction/p/025115/c7f9fe3a.webp",
+   "https://cdn.sweetspot.auction/p/025115/c9eee4f6.webp"
+  ]
+ },
  "025233": {
   "brand": "Ice-Watch",
   "name": "Ice Smart SQ 2.0 Roségold Milanese",
@@ -1338,7 +1346,15 @@
   ]
  },
  "10135-0005": null,
- "10135-010": null,
+ "10135-010": {
+  "brand": "Bering",
+  "name": "Diamond Mesh Uhr Zweifarbig",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/10135-010/9d94356a.webp",
+   "https://cdn.sweetspot.auction/p/10135-010/c1fb8b5e.webp",
+   "https://cdn.sweetspot.auction/p/10135-010/009c99a0.webp"
+  ]
+ },
  "10135-0105": {
   "brand": "Bering",
   "name": "Sparkling Brushed Mesh 35 mm Uhr Bicolor",
@@ -1663,7 +1679,15 @@
    "https://cdn.sweetspot.auction/p/14040-404/ac54c596.webp"
   ]
  },
- "14040-508": null,
+ "14040-508": {
+  "brand": "Bering",
+  "name": "Sunray Leder Uhr Grün",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/14040-508/ebf498dc.webp",
+   "https://cdn.sweetspot.auction/p/14040-508/5b851c89.webp",
+   "https://cdn.sweetspot.auction/p/14040-508/9d7834c1.webp"
+  ]
+ },
  "14503332": {
   "brand": "Coach",
   "name": "Delancey Pale Rose Dial Leather Strap Watch",
@@ -1701,7 +1725,18 @@
    "https://cdn.sweetspot.auction/p/14520-010/2eb164bf.webp"
   ]
  },
- "14520-364": null,
+ "14520-364": {
+  "brand": "Bering",
+  "name": "Classic Petite Watch",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/14520-364/9418e442.webp",
+   "https://cdn.sweetspot.auction/p/14520-364/24744d12.webp",
+   "https://cdn.sweetspot.auction/p/14520-364/f365e964.webp",
+   "https://cdn.sweetspot.auction/p/14520-364/f57d409e.webp",
+   "https://cdn.sweetspot.auction/p/14520-364/72ede687.webp",
+   "https://cdn.sweetspot.auction/p/14520-364/30c3c289.webp"
+  ]
+ },
  "14531-077": {
   "brand": "Bering",
   "name": "Mini Mesh Uhr Grau",
@@ -1713,8 +1748,23 @@
    "https://cdn.sweetspot.auction/p/14531-077/c043e794.webp"
   ]
  },
- "14531-166": null,
- "14531-307": null,
+ "14531-166": {
+  "brand": "Bering",
+  "name": "Mini Mesh Uhr Schwarz Roségold",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/14531-166/ff5c63e8.webp",
+   "https://cdn.sweetspot.auction/p/14531-166/1a334f5e.webp",
+   "https://cdn.sweetspot.auction/p/14531-166/564ad5df.webp"
+  ]
+ },
+ "14531-307": {
+  "brand": "Bering",
+  "name": "Mini Sunray Mesh Uhr Blau",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/14531-307/825ce47c.webp",
+   "https://cdn.sweetspot.auction/p/14531-307/165a1cfb.webp"
+  ]
+ },
  "14531-309": {
   "brand": "Bering",
   "name": "Klassische polierte Silberuhr Blau 31mm",
@@ -1727,7 +1777,18 @@
    "https://cdn.sweetspot.auction/p/14531-309/0c60dd2b.webp"
   ]
  },
- "14531-330": null,
+ "14531-330": {
+  "brand": "Bering",
+  "name": "Klassische polierte Golduhr",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/14531-330/a9055380.webp",
+   "https://cdn.sweetspot.auction/p/14531-330/3b9a4748.webp",
+   "https://cdn.sweetspot.auction/p/14531-330/b1531122.webp",
+   "https://cdn.sweetspot.auction/p/14531-330/6c02cc04.webp",
+   "https://cdn.sweetspot.auction/p/14531-330/3ea06533.webp",
+   "https://cdn.sweetspot.auction/p/14531-330/ffa3484f.webp"
+  ]
+ },
  "14531-368": {
   "brand": "Bering",
   "name": "Klassische Roségolduhr",
@@ -1749,7 +1810,14 @@
    "https://cdn.sweetspot.auction/p/14531-968/96749a24.webp"
   ]
  },
- "14539-077": null,
+ "14539-077": {
+  "brand": "Bering",
+  "name": "Maxi Mesh Uhr Grau",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/14539-077/85dd944d.webp",
+   "https://cdn.sweetspot.auction/p/14539-077/ea5609d8.webp"
+  ]
+ },
  "14539-102": {
   "brand": "Bering",
   "name": "Maxi Mesh-Uhr Schwarz",
@@ -1812,7 +1880,15 @@
    "https://cdn.sweetspot.auction/p/1502700/2f27e13e.webp"
   ]
  },
- "15139-797": null,
+ "15139-797": {
+  "brand": "Bering",
+  "name": "Date Numerical Sunray Titanium Uhr Blau",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/15139-797/618396c2.webp",
+   "https://cdn.sweetspot.auction/p/15139-797/8facbd5c.webp",
+   "https://cdn.sweetspot.auction/p/15139-797/998a17c0.webp"
+  ]
+ },
  "15140-PYA-T-10-NBG": null,
  "15140-SA-T-10-NBG": {
   "brand": "Briston",
@@ -1920,7 +1996,16 @@
    "https://cdn.sweetspot.auction/p/15634-732/2d32c394.webp"
   ]
  },
- "15634-734": null,
+ "15634-734": {
+  "brand": "Bering",
+  "name": "Diamond Link Uhr Gold",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/15634-734/7ec1fe7e.webp",
+   "https://cdn.sweetspot.auction/p/15634-734/ca0f4788.webp",
+   "https://cdn.sweetspot.auction/p/15634-734/fb83fba6.webp",
+   "https://cdn.sweetspot.auction/p/15634-734/e402b8ef.webp"
+  ]
+ },
  "15940-377": {
   "brand": "Bering",
   "name": "Sunray Mesh Uhr Grau",
@@ -2016,7 +2101,15 @@
   ]
  },
  "17423-700": null,
- "17529-710": null,
+ "17529-710": {
+  "brand": "Bering",
+  "name": "Diamond Link 30 mm Uhr Bicolor",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/17529-710/c1bf6509.webp",
+   "https://cdn.sweetspot.auction/p/17529-710/4fc2fd9f.webp",
+   "https://cdn.sweetspot.auction/p/17529-710/c88ee89e.webp"
+  ]
+ },
  "17529-730": {
   "brand": "Bering",
   "name": "Diamond Link 30 mm Uhr Gold",
@@ -2104,7 +2197,16 @@
    "https://cdn.sweetspot.auction/p/18226-004/e94fd316.webp"
   ]
  },
- "18226-010": null,
+ "18226-010": {
+  "brand": "Bering",
+  "name": "Quadratische Mesh-Uhr Bicolor",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/18226-010/9f533b12.webp",
+   "https://cdn.sweetspot.auction/p/18226-010/6cf6a887.webp",
+   "https://cdn.sweetspot.auction/p/18226-010/9f6111fb.webp",
+   "https://cdn.sweetspot.auction/p/18226-010/e4f8e77c.webp"
+  ]
+ },
  "18226-334": null,
  "18434-336": {
   "brand": "Bering",
@@ -2186,7 +2288,19 @@
    "https://cdn.sweetspot.auction/p/19031-327/84e6ce1d.webp"
   ]
  },
- "19435-704": null,
+ "19435-704": {
+  "brand": "Bering",
+  "name": "Automatikuhr",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/19435-704/6d802419.webp",
+   "https://cdn.sweetspot.auction/p/19435-704/70c5348f.webp",
+   "https://cdn.sweetspot.auction/p/19435-704/d9edd0b0.webp",
+   "https://cdn.sweetspot.auction/p/19435-704/8c3d5cf7.webp",
+   "https://cdn.sweetspot.auction/p/19435-704/3981bd48.webp",
+   "https://cdn.sweetspot.auction/p/19435-704/fd87f74b.webp",
+   "https://cdn.sweetspot.auction/p/19435-704/013ce940.webp"
+  ]
+ },
  "19435-CHARITY": {
   "brand": "Bering",
   "name": "Automatic Charity Watch",
@@ -3038,7 +3152,16 @@
   ]
  },
  "5718169": null,
- "5722364": null,
+ "5722364": {
+  "brand": "Swarovski",
+  "name": "Uhr Octagon Cut Armband Lila Champagnergold",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/5722364/e90f031f.webp",
+   "https://cdn.sweetspot.auction/p/5722364/8c065e7d.webp",
+   "https://cdn.sweetspot.auction/p/5722364/c14721f7.webp",
+   "https://cdn.sweetspot.auction/p/5722364/7d2d51dc.webp"
+  ]
+ },
  "5728378": {
   "brand": "Swarovski",
   "name": "Dextera Tachymeter Uhr Lederarmband Silber Edelstahl",
