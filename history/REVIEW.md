@@ -1,10 +1,10 @@
 # FlipLens · 24-hour price review
 
-Through 30 Dec 2026 21:25 UTC · [Current report](../MARKET.md)
+Through 30 Dec 2026 21:30 UTC · [Current report](../MARKET.md)
 
-**13973 unique auctions** · 9397 seen only by Google · 2850 with a retail reference
+**14199 unique auctions** · 9541 seen only by Google · 2894 with a retail reference
 
-[Catawiki results](RESULTS.md) · 47 historical final bids · 8 models with 3+ usable results · 0 positive scenarios among 195 comparable auctions
+[Catawiki results](RESULTS.md) · 47 historical final bids · 8 models with 3+ usable results · 0 positive scenarios among 197 comparable auctions
 
 Each auction is counted once at its lowest observed ask. Prices may have changed before checkout. These are hypothetical results using the latest available shop quotes, including cached offers up to seven days old. The quote may postdate the auction. There is no evidence here of a purchase or resale.
 
@@ -12,13 +12,13 @@ The scenarios deduct a 14% selling fee and €18 total costs. They exclude taxes
 
 | Resale price as % of shop | Positive scenarios | Median surplus € | Best surplus € |
 |---|---:|---:|---:|
-| 70% | 197 of 2850 | -49.41 | 228.16 |
-| 80% | 496 of 2850 | -34.15 | 298.68 |
-| 90% | 912 of 2850 | -20.91 | 369.20 |
+| 70% | 199 of 2894 | -49.59 | 228.16 |
+| 80% | 506 of 2894 | -34.52 | 298.68 |
+| 90% | 922 of 2894 | -21.02 | 369.20 |
 
 ## Lower-price check
 
-**468 of 2850** remain positive at 80% of the lowest retail quote observed in the last seven days. Median surplus **€-35.89**.
+**476 of 2894** remain positive at 80% of the lowest retail quote observed in the last seven days. Median surplus **€-36.02**.
 
 This sensitivity check includes older offers and the dated [German reference snapshot](../reference.json) while in range. Those prices may no longer be available. A single observed price gives no independent confirmation.
 
@@ -63,6 +63,7 @@ This sensitivity check includes older offers and the dated [German reference sna
 | [C035-207-16-037-01](https://sweetspot.auction/de/auctions/01a2c849-6e1f-7631-8b12-33a87fb1ea1f) | 310.09 | 655.00 | 122.55 | 655.00 | 122.55 | — | — | 30 Dec 18:58 | Google |
 | [C034-453-36-057-02](https://sweetspot.auction/de/auctions/01a2c84b-49f6-7a32-9203-4fc48bc85267) | 424.04 | 820.00 | 122.12 | 820.00 | 122.12 | — | — | 30 Dec 18:59 | Google |
 | [AI2008-EEEE1-3A0-0](https://sweetspot.auction/de/auctions/01a2c85f-d416-7ba3-81bb-c094d7d8ae05) | 355.43 | 720.00 | 121.93 | 720.00 | 121.93 | 210.50 | -192.40 | 30 Dec 19:22 | Google |
+| [C034-654-16-087-01](https://sweetspot.auction/de/auctions/01a2c8d2-002b-74a2-946c-6ebe7af30024) | 366.21 | 735.00 | 121.47 | 735.00 | 121.47 | — | — | 30 Dec 21:27 | Google |
 | [C034-654-16-087-01](https://sweetspot.auction/de/auctions/01a2c7e9-e8ff-7183-a8c3-642106674c06) | 368.27 | 735.00 | 119.41 | 735.00 | 119.41 | — | — | 30 Dec 17:13 | Google |
 | [C034-453-36-057-02](https://sweetspot.auction/de/auctions/01a2c6dc-a0ee-70a1-af44-a13b6174031f) | 429.29 | 820.00 | 116.87 | 820.00 | 116.87 | — | — | 30 Dec 12:18 | Google |
 | [C034-453-36-057-02](https://sweetspot.auction/de/auctions/01a2c761-650c-7de1-8d2c-e2cf5dda9433) | 430.56 | 820.00 | 115.60 | 820.00 | 115.60 | — | — | 30 Dec 14:43 | Google |
@@ -75,4 +76,3 @@ This sensitivity check includes older offers and the dated [German reference sna
 | [AR60087](https://sweetspot.auction/de/auctions/01a2c835-954d-7cc0-b2f5-c94c9b007379) | 185.20 | 449.00 | 105.71 | 449.00 | 105.71 | — | — | 30 Dec 18:37 | GitHub + Google |
 | [AI2008-FFFF1-3A0-0](https://sweetspot.auction/de/auctions/01a2c843-8ace-7b63-ab22-6a9c762cc1cb) | 375.03 | 720.00 | 102.33 | 720.00 | 102.33 | 157.00 | -258.01 | 30 Dec 18:51 | GitHub + Google |
 | [C034-453-36-057-02](https://sweetspot.auction/de/auctions/01a2c76a-b1d3-7962-b2f3-aaab55635785) | 444.70 | 820.00 | 101.46 | 820.00 | 101.46 | — | — | 30 Dec 14:53 | Google |
-| [C034-453-36-057-02](https://sweetspot.auction/de/auctions/01a2c8d1-2f2e-74e0-9e27-2db41c7d3b37) | 448.39 | 820.00 | 97.77 | 820.00 | 97.77 | — | — | 30 Dec 21:25 | Google |
