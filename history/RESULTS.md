@@ -30,7 +30,7 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 | AR60087 | 1 | — | 449.00 | 185.20 | — |
 | AR60088 | 1 | — | 350.22 | 190.28 | — |
 | AR60090 | 1 | — | — | 181.78 | — |
-| AR60092 | 2 | — | — | 192.17 | — |
+| AR60092 | 2 | — | — | 175.72 | — |
 | NJ0151-88L | 2 | — | — | 183.39 | — |
 
 ## Individual final bids
