@@ -3,6 +3,9 @@ import os
 import math
 import backup
 import replay
+import catalogues
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 import html
 import json
 import re
@@ -18,13 +21,18 @@ SHOP = "https://www.idealo.de/preisvergleich/OffersOfProduct/"
 DATA = Path("observations.json")
 
 
-def get(url):
+def get(url, limit=5_000_000):
     request = Request(url, headers={"User-Agent": "FlipLens/1.0 (+https://github.com/Zi3ik/FlipLens)",
                                     "Accept-Language": "de-AT,de;q=0.9"})
     with urlopen(request, timeout=15) as res:
         if not res.url.startswith("https://" + url.split("/")[2] + "/"):
             raise ValueError("Unexpected redirect")
-        return res.read(5_000_000).decode("utf-8", "replace")
+        if res.status != 200:
+            raise ValueError(f"Unexpected response {res.status}")
+        body = res.read(limit+1)
+        if len(body)>limit:
+            raise ValueError("Oversized response")
+        return body.decode("utf-8", "replace")
 
 
 def plain(s):
@@ -104,7 +112,7 @@ BRANDS = {
     "armani": r"(?:AX|AR)\d{4,5}",
     "citizen": r"[A-Z]{2}\d{4}-[A-Z0-9]{3}",
 }
-MAX_RETAIL = 10
+PER_STORE = 5
 UTC = timezone.utc
 
 
@@ -163,6 +171,30 @@ def auction_quotes(errors, watched):
     return list(active.values()), closed, tags
 
 
+def micro_price(page, sku):
+    """Single-product schema.org microdata used by Uhrenlounge."""
+    if len(re.findall(r'itemtype="https?://schema.org/Product"',page)) != 1:
+        return None
+    attrs = {}
+    for tag in re.findall(r'<(?:span|link|meta) [^>]+>', page, re.I):
+        fields = dict(re.findall(r'(itemprop|content|href)="([^"]+)"', tag))
+        key = fields.get("itemprop")
+        if key in {"mpn","price","priceCurrency","availability","itemCondition"}:
+            if key in attrs:
+                return None
+            attrs[key] = fields.get("content",fields.get("href",""))
+    if (catalogues.model_key(attrs.get("mpn","")) != catalogues.model_key(sku)
+            or attrs.get("priceCurrency") != "EUR"
+            or not attrs.get("availability","").endswith("/InStock")
+            or not attrs.get("itemCondition","").endswith("/NewCondition")):
+        return None
+    try:
+        price = float(attrs["price"])
+        return price if 0 < price < 100000 else None
+    except (ValueError, KeyError):
+        return None
+
+
 def retail_price(page, sku):
     values = []
     for raw in re.findall(r"""<script[^>]+type=['"]application/ld[+]json['"][^>]*>(.*?)</script>""", page, re.S | re.I):
@@ -177,7 +209,7 @@ def retail_price(page, sku):
             if not isinstance(product, dict) or product.get("@type") != "Product":
                 continue
             name = str(product.get("name", "")).upper()
-            if not re.search(r"(?<![A-Z0-9])" + re.escape(sku) + r"(?![A-Z0-9])", name):
+            if not re.search(r"(?<![A-Z0-9])" + re.escape(sku) + r"(?![A-Z0-9]|[-/][A-Z0-9])", name):
                 continue
             if re.search(r"ERSATZBAND|ERSATZARMBAND|WATCH STRAP|PROTECTOR", name):
                 continue
@@ -195,49 +227,76 @@ def retail_price(page, sku):
                     continue
                 if 0 < value < 100000:
                     values.append(value)
-    return min(values, default=None)
+    return min(values) if values else micro_price(page, sku)
 
 
-def shortlist(now, records, retailers, rows):
-    """Refresh each verified listing independently. Bound work during cold start."""
-    last_try, success = {}, {}
-    for h in records:
-        when = datetime.fromisoformat(h["time"])
-        for sku in h.get("attempted", h["shops"].keys()):
-            last_try[sku] = when
-        for sku in h["shops"]:
-            success[sku] = when
+def plan_checks(now, records, options, rows, counts):
+    """Limit each store independently and rotate after unavailable products."""
+    latest, host_pause = {}, set()
+    for rec in records:
+        when = datetime.fromisoformat(rec["time"])
+        if now-when < timedelta(hours=2):
+            host_pause.update(rec.get("paused", []))
+        for sku in rec.get("attempted",rec["shops"].keys()):
+            latest[sku] = (when, rec.get("checked_urls",rec.get("links",{})).get(sku),
+                           sku in rec["shops"])
     live = {r["sku"] for r in rows}
-    choices = []
-    for sku in retailers:
-        last = last_try.get(sku)
-        if last:
-            ttl = 240 if last == success.get(sku) else 60
-            if now - last < timedelta(minutes=ttl):
+    jobs = {host:[] for host in catalogues.PATHS}
+    priority = sorted(options, key=lambda k:(k not in live, k not in counts, k in latest,
+                                             -counts.get(k,0), k))
+    for sku in priority:
+        urls = options[sku]
+        if sku in latest:
+            when, lastlink, success = latest[sku]
+            if now - when < timedelta(hours=4 if success else 1):
                 continue
-        choices.append((sku not in live, last or datetime.min.replace(tzinfo=UTC), sku))
-    return [x[2] for x in sorted(choices)[:MAX_RETAIL]]
+            if lastlink in urls:
+                start = (urls.index(lastlink) + int(not success)) % len(urls)
+                urls = urls[start:] + urls[:start]
+        for url in urls:
+            host = url.split("/")[2].removeprefix("www.")
+            if host in host_pause or host not in jobs or len(jobs[host]) >= PER_STORE:
+                continue
+            if catalogues.matches(host,url,sku):
+                jobs[host].append((sku,url))
+                break
+
+    return jobs
 
 
-def market(now, records, retailers, rows, errors):
-    quotes, links, blocked = {}, {}, set()
-    attempted = []
-    for sku in shortlist(now, records, retailers, rows):
-        url = retailers[sku]
-        m = re.fullmatch(r"https://www[.](valmano|christ)[.]at/product/[0-9]+/[a-z0-9-]+/index.html", url)
-        if not m or m[1] in blocked:
-            continue
-        time.sleep(2)
-        attempted.append(sku)
-        try:
-            value = retail_price(retrieve(url, 1), sku)
-            if value is not None:
-                quotes[sku], links[sku] = value, url
-        except (OSError, ValueError) as exc:
-            errors.append(m[1] + " source: " + source_error(exc))
-            if getattr(exc, "code", None) in (403, 429):
-                blocked.add(m[1])
-    return quotes, links, attempted
+def market(now, records, options, rows, errors, counts):
+    jobs = plan_checks(now, records, options, rows, counts)
+
+    def read_store(pair):
+        host, tasks = pair
+        results, blocked = [], False
+        for sku,url in tasks:
+            time.sleep(3)
+            try:
+                page = retrieve(url,1)
+                if len(page) < 1000:
+                    raise ValueError("Incomplete page")
+                value = retail_price(page,sku)
+                results.append((sku,url,value))
+            except (OSError,ValueError) as exc:
+                if getattr(exc,"code",None) in (404,410):
+                    results.append((sku,url,None))
+                    continue
+                blocked = True
+                break
+        return host, results, blocked
+
+    quotes, links, checked, paused = {}, {}, {}, []
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for host,results,blocked in pool.map(read_store,jobs.items()):
+            if blocked:
+                paused.append(host)
+                errors.append(host + " temporarily unavailable. Pausing checks for two hours.")
+            for sku,url,value in results:
+                checked[sku] = url
+                if value is not None:
+                    quotes[sku],links[sku] = value,url
+    return quotes,links,checked,paused
 
 
 def run_meta():
@@ -253,12 +312,15 @@ def collect():
     now = datetime.now(timezone.utc)
     records, previous, count = [], {}, 0
     last, samples = None, []
+    unique = {}
     meta = run_meta()
     for entry in history(now):
         count += 1
         if entry["lots"]:
             samples.append((datetime.fromisoformat(entry["time"]), entry.get("event"), entry.get("run")))
-        if entry.get("retail_checked") or entry["shops"]:
+        if now-timedelta(hours=24) <= datetime.fromisoformat(entry["time"]) <= now:
+            unique.update({r["auction"]:r["sku"] for r in entry["lots"]})
+        if entry.get("retail_checked") or entry["shops"] or entry.get("paused"):
             records.append({k: v for k, v in entry.items() if k != "lots"})
         if entry["lots"]:
             last = entry
@@ -268,7 +330,26 @@ def collect():
     retailers = json.loads(Path("retailers.json").read_text())
     errors = []
     rows, closed, tags = auction_quotes(errors, retailers)
-    shops, links, attempted = market(now, records, retailers, rows, errors)
+    unique.update({r["auction"]:r["sku"] for r in rows})
+    google_info = backup.update()
+    for day in (now.date()-timedelta(days=1),now.date()):
+        file = HISTORY / f"google-{day}.jsonl"
+        if file.exists():
+            with file.open() as stream:
+                for line in stream:
+                    rec = json.loads(line)
+                    if now-timedelta(hours=24) <= datetime.fromisoformat(rec["time"]) <= now:
+                        unique.update({r["auction"]:r["sku"] for r in rec["lots"]})
+    counts = Counter(unique.values())
+    if Path("initial-offers.json").exists():
+        records += [r for r in json.loads(Path("initial-offers.json").read_text())
+                    if now-timedelta(days=30) < datetime.fromisoformat(r["time"]) <= now]
+        records.sort(key=lambda h:h["time"])
+    models = set(previous) | set(counts) | set(retailers)
+    options = catalogues.refresh(now,models,retailers,lambda url:get(url,20_000_000),errors)
+    retailers = {k:v[0] for k,v in options.items()}
+    shops, links, checked, paused = market(now,records,options,rows,errors,counts)
+    attempted = list(checked)
     check_retail = bool(attempted)
     base = json.loads(Path("reference.json").read_text())
     cached = {}
@@ -306,7 +387,7 @@ def collect():
     gaps = [(b[0]-a[0]).total_seconds() for a,b in zip(today, today[1:])]
     scheduled = [x for x in today if x[1] == "schedule"]
     run_count = len({x[2] for x in scheduled if x[2]})
-    md = ["# FlipLens · EUR market report", "", stamp + " · Last gap: " + gap_text, "",
+    md = ["# FlipLens · EUR market report", "", stamp + " · GitHub scan interval: " + gap_text, "",
           f"{len(rows)} auction quotes · {matched} retail matches · {count+1} snapshots over 30 days", "",
           f"**{added} new** · {len(changes)} seen again · {sum(v < 0 for v in changes.values())} lower · {len(missing)} missing · {len(closed)} explicit closes",
           "", "Sampled asking prices. Disappearance does not confirm a sale or a closing price.", ""]
@@ -314,7 +395,7 @@ def collect():
     link = f"https://github.com/Zi3ik/FlipLens/actions/runs/{meta['run']}"
     if meta["run"]:
         trigger = f"[{trigger}]({link})"
-    md += ["## Sampling health", "",
+    md += ["## GitHub scan history", "",
            f"Latest trigger: {trigger} · Sample {meta['sample']} · Target interval: 5 min", "",
            f"Past 24h: **{len(today)} samples** · **{run_count} scheduled runs with recorded trigger** · {sum(v>420 for v in gaps)} gaps over 7 min", ""]
     if gaps:
@@ -325,7 +406,7 @@ def collect():
     untagged = sum(x[1] is None for x in today)
     if untagged:
         md.extend([f"{untagged} older samples have no trigger metadata and are excluded from the scheduled run count.", ""])
-    md += backup.update()
+
     md.extend("> " + e for e in sorted(set(errors)))
     md.extend(["", "## Auction snapshot", "",
                "Break-even covers the ask, €18 costs and a 14% resale fee. Scenario assumes resale at 80% of the shop quote. Both exclude tax, SVS and labour.", "",
@@ -355,9 +436,9 @@ def collect():
         for r in sorted(missing, key=lambda x: x["price"]):
             md.append(f"| [{r['sku']}](https://sweetspot.auction/de/auctions/{r['auction']}) | {r['price']:.2f} |")
     md.extend(["", "## Retail watchlist", "", "| Model | Quote € | Previous median € |", "|---|---:|---:|"])
-    for sku in sorted(set(sources) | set(retailers)):
+    for sku in sorted(set(sources) | set(retailers) | set(candidates)):
         past = [h["shops"][sku] for h in records if sku in h["shops"]]
-        u = links.get(sku) or retailers.get(sku) or SHOP + sources[sku]
+        u = links.get(sku) or retailers.get(sku) or SHOP + sources.get(sku,"")
         display = fmt(shops.get(sku))
         if sku in cached:
             value, date, u = cached[sku]
@@ -365,10 +446,13 @@ def collect():
         md.append(f"| [{sku}]({u}) | {display} | {fmt(median(past) if past else None)} |")
     md.extend(["", "† marks a cached quote up to 7 days old. These are individual offers, not market minima.", "", "Scenario assumes 80% of retail, 14% selling fees and €18 total costs. Before tax, SVS and time.",
                "Auction medians use the last observed ask of at least three other auctions for that SKU."])
-    snapshot = {**meta, "attempted": attempted, "feeds": tags, "time": now.isoformat(), "lots": rows, "shops": shops,
+    snapshot = {**meta, "attempted": attempted, "checked_urls":checked, "paused":paused, "feeds": tags, "time": now.isoformat(), "lots": rows, "shops": shops,
                 "closed": closed, "retail_checked": check_retail, "links": {k: links[k] for k in shops}}
     archive(snapshot)
-    md[5:5] = ["", replay.publish(now, candidates, records=[base] + records)]
+    md[5:5] = ["", replay.publish(now, candidates, records=[base] + records),
+               "", catalogues.lookup(counts, candidates, options, now,
+                                 {**{k:v[2] for k,v in cached.items()}, **links})]
+    md[10:10] = google_info
     # One bounded follow-up after a missed slot or the first reading. Never self-dispatch.
     if meta["sample"] == 1 and (gap is None or gap > 420):
         if os.environ.get("GITHUB_OUTPUT"):

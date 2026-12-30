@@ -46,16 +46,18 @@ class PriceChecks(unittest.TestCase):
 
     def test_retail_cadence(self):
         now = datetime.now(timezone.utc)
-        checked = [{"time": now.isoformat(), "shops": {"ABC": 1}, "attempted": ["ABC","XYZ"]}]
-        due = lambda minutes: c.shortlist(now + timedelta(minutes=minutes), checked, ["XYZ","ABC"], [])
+        checked = [{"time": now.isoformat(), "shops": {"FS1111": 1}, "attempted": ["FS1111","FS2222"]}]
+        options = {k:[f"https://www.christ.at/product/123/watch-{k.lower()}/index.html"] for k in checked[0]["attempted"]}
+        due = lambda minutes: [k for k,u in c.plan_checks(now + timedelta(minutes=minutes), checked, options, [], {})["christ.at"]]
         self.assertEqual(due(59), [])
-        self.assertEqual(due(239), ["XYZ"])
-        self.assertEqual(due(240), ["ABC", "XYZ"])
+        self.assertEqual(due(239), ["FS2222"])
+        self.assertEqual(due(240), ["FS1111", "FS2222"])
 
     def test_active_first_bounded(self):
-        result = c.shortlist(datetime.now(timezone.utc), [], [str(i) for i in range(50)], [{"sku":"49"}])
-        self.assertEqual(len(result), 10)
-        self.assertEqual(result[0], "49")
+        opts = {f"FS{i}":[f"https://www.christ.at/product/123/watch-fs{i}/index.html"] for i in range(1000,1050)}
+        result = c.plan_checks(datetime.now(timezone.utc), [], opts, [{"sku":"FS1049"}], {})["christ.at"]
+        self.assertEqual(len(result), c.PER_STORE)
+        self.assertEqual(result[0][0], "FS1049")
 
     def test_only_exact_new_in_stock(self):
         def price(name="Fossil FS1234", **args):
