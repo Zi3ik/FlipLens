@@ -32,7 +32,7 @@ def prices(text):
             for s in re.findall(r"([0-9][0-9.]*,\d\d)\s*€", text)]
 
 
-def items(page):
+def items(page, closed=None):
     # Join public product references and visible prices by auction ID.
     refs = dict(re.findall(r'id:"([a-f0-9-]{36})",priceAlgorithm:.{1,430}?sku:"([^"]+)"', page))
     seen = set()
@@ -41,6 +41,13 @@ def items(page):
         if uid in seen or not re.fullmatch(r"[A-Za-z0-9._/-]{3,48}", sku):
             continue
         text = plain(body)
+        if closed is not None and re.search("beendet bei|ended at", text, re.I):
+            # Accept a closure only if all explicit labels point to the same amount.
+            endings = re.findall(r"(?:beendet bei|ended at)\s*([0-9][0-9.]*,\d\d\s*€)", text, re.I)
+            values = set(prices(" ".join(endings)))
+            if len(values) == 1 and min(values) > 0:
+                closed[uid] = {"sku": sku.upper(), "price": values.pop()}
+            continue
         values = prices(text)
         if len(values) != 2 or not 0 < values[0] <= values[1] or re.search("beendet|beginnt|ended|starts", text, re.I):
             continue
@@ -48,25 +55,67 @@ def items(page):
         yield {"sku": sku.upper(), "price": values[0], "rrp": values[1], "auction": uid}
 
 
-def shop_price(page, sku):
-    title = re.search("<title[^>]*>(.*?)</title>", page, re.S | re.I)
-    if not title:
-        return None
-    text = plain(title[1])
-    if not re.search(r"(?<![A-Z0-9])" + re.escape(sku) + r"(?![A-Z0-9])", text, re.I):
-        return None
-    values = prices(text)
-    return values[0] if len(values) == 1 and values[0] > 0 else None
+HISTORY = Path("history")
+
+
+def archive(snapshot):
+    HISTORY.mkdir(exist_ok=True)
+    file = HISTORY / (snapshot["time"][:10] + ".jsonl")
+    with file.open("a", encoding="utf-8") as out:
+        print(json.dumps(snapshot, separators=(",", ":"), allow_nan=False), file=out)
+
+
+def history(now):
+    cutoff = now - timedelta(days=30)
+    files = sorted(HISTORY.glob("????-??-??.jsonl"))
+    if not files and DATA.exists():
+        for entry in json.loads(DATA.read_text()):
+            if datetime.fromisoformat(entry["time"]) > cutoff:
+                archive(entry)
+        files = sorted(HISTORY.glob("????-??-??.jsonl"))
+    for file in files:
+        if file.stem < cutoff.date().isoformat():
+            file.unlink()
+            continue
+        with file.open(encoding="utf-8") as lines:
+            for line in lines:
+                row = json.loads(line)
+                if datetime.fromisoformat(row["time"]) > cutoff:
+                    yield row
+
+
+def retail_due(now, snapshots):
+    last = next((h for h in reversed(snapshots)
+                 if h.get("retail_checked", bool(h.get("shops")))), None)
+    return not last or now - datetime.fromisoformat(last["time"]) >= timedelta(hours=4)
+
+
+def delta(last, rows):
+    old = {r["auction"]: r for r in last}
+    current = {r["auction"]: r for r in rows}
+    return (len(current.keys() - old.keys()),
+            {k: round(current[k]["price"] - old[k]["price"], 2)
+             for k in current.keys() & old.keys()},
+            [v for k, v in old.items() if k not in current])
 
 
 def collect():
     now = datetime.now(timezone.utc)
-    records = json.loads(DATA.read_text()) if DATA.exists() else []
-    records = [r for r in records if datetime.fromisoformat(r["time"]) > now - timedelta(days=30)]
+    records, previous, count = [], {}, 0
+    last = None
+    for entry in history(now):
+        count += 1
+        if entry.get("retail_checked") or entry["shops"]:
+            records.append({k: v for k, v in entry.items() if k != "lots"})
+        if entry["lots"]:
+            last = entry
+        for lot in entry["lots"]:
+            previous.setdefault(lot["sku"], {})[lot["auction"]] = lot["price"]
+    check_retail = retail_due(now, records)
     sources = json.loads(Path("sources.json").read_text())
-    rows, shops, errors = [], {}, []
+    rows, shops, errors, closed = [], {}, [], {}
     try:
-        rows = list(items(get(CATALOG)))
+        rows = list(items(get(CATALOG), closed))
         if not rows:
             errors.append("No identifiable EUR lots. Check currency or page layout.")
     except Exception as exc:
@@ -74,7 +123,7 @@ def collect():
     retailers = json.loads(Path("retailers.json").read_text())
     links = {sku: SHOP + path for sku, path in sources.items()}
     quotes = {}
-    for sku, u in retailers.items():
+    for sku, u in (retailers.items() if check_retail else ()):
         if not re.fullmatch(r"https://www[.](valmano|christ)[.]at/product/[0-9]+/[a-z0-9-]+/index.html", u):
             continue
         time.sleep(2)
@@ -82,7 +131,7 @@ def collect():
             page = get(u)
             for raw in re.findall(r'<script[^>]+type="application/ld[+]json"[^>]*>(.*?)</script>', page, re.S):
                 product = json.loads(raw)
-                if not isinstance(product, dict) or sku not in product.get("name", "").upper():
+                if not isinstance(product, dict) or not re.search(r"(?<![A-Z0-9])" + re.escape(sku) + r"(?![A-Z0-9])", product.get("name", "").upper()):
                     continue
                 offer = product.get("offers", {})
                 if offer.get("priceCurrency") != "EUR" or not offer.get("availability", "").endswith("/InStock"):
@@ -100,30 +149,59 @@ def collect():
         if now - timedelta(days=7) <= datetime.fromisoformat(h["time"]) <= now:
             for sku, v in h["shops"].items():
                 if sku not in shops:
-                    cached[sku] = (v, h["time"][:10], h.get("links", {}).get(sku, SHOP + sources.get(sku, "")))
-    if not shops:
+                    cached[sku] = (v, h["time"][:16] + " UTC", h.get("links", {}).get(sku, SHOP + sources.get(sku, "")))
+    if check_retail and not shops:
         errors.append("No matching retail quotes.")
-    if not rows and not shops:
-        raise RuntimeError("; ".join(errors))
-    stamp = now.astimezone(ZoneInfo("Europe/Vienna")).strftime("%Y-%m-%d %H:%M %Z")
-    md = ["# FlipLens · EUR market report", "", stamp, "",
-          f"{len(rows)} auction quotes · {len(shops)} retail quotes · {len(records)+1} snapshots over 30 days", "",
-          "Sampled asking prices. No verified transactions. — means unknown.", ""]
+    if not rows:
+        raise RuntimeError("No valid catalogue. Previous report preserved. " + "; ".join(errors))
+    stamp = now.astimezone(ZoneInfo("Europe/Vienna")).strftime("%Y-%m-%d %H:%M:%S %Z")
+    added, changes, missing = delta(last["lots"] if last else [], rows)
+    missing = [v for v in missing if v["auction"] not in closed]
+    gap = (now - datetime.fromisoformat(last["time"])).total_seconds() if last else None
+    gap_text = f"{int(gap//60)}m {int(gap%60)}s" if gap is not None else "first sample"
+    candidates = {k: v[0] for k, v in cached.items()}
+    candidates.update(shops)
+    matched = sum(r["sku"] in candidates for r in rows)
+    def scenario(row):
+        retail = candidates.get(row["sku"])
+        return 0.8 * retail * 0.86 - 18 - row["price"] if retail else None
+
+    def rank(row):
+        result = scenario(row)
+        return (result is None, -(result or 0), row["price"])
+
+    md = ["# FlipLens · EUR market report", "", stamp + " · Last gap: " + gap_text, "",
+          f"{len(rows)} auction quotes · {matched} retail matches · {count+1} snapshots over 30 days", "",
+          f"**{added} new** · {len(changes)} seen again · {sum(v < 0 for v in changes.values())} lower · {len(missing)} missing · {len(closed)} explicit closes",
+          "", "Sampled asking prices. Disappearance does not confirm a sale or a closing price.", ""]
+    if gap is not None and gap > 420:
+        md.extend(["> Sampling gap exceeded seven minutes. Short auctions may be absent.", ""])
     md.extend("> " + e for e in sorted(set(errors)))
     md.extend(["", "## Auction snapshot", "",
-               "| Reference | Ask € | List € | Previous median € | Shop € | Scenario € |",
-               "|---|---:|---:|---:|---:|---:|"])
+               "| Reference | Ask € | Change € | List € | Previous median € | Shop € | Scenario € |",
+               "|---|---:|---:|---:|---:|---:|---:|"])
     def fmt(x):
         return "—" if x is None else f"{x:.2f}"
-    for r in sorted(rows, key=lambda x: (x["sku"] not in shops, x["price"])):
-        sku = r["sku"]
-        prev = {v["auction"]: v["price"] for h in records for v in h["lots"]
-                if v["sku"] == sku and v["auction"] != r["auction"]}
-        prior = median(prev.values()) if len(prev) >= 3 else None
-        shop = shops.get(sku) or cached.get(sku, (None,))[0]
-        net = 0.8 * shop * 0.86 - 18 - r["price"] if shop else None
-        ref = f"[{sku}](https://sweetspot.auction/de/auctions/{r['auction']})"
-        md.append("| " + ref + " | " + " | ".join(map(fmt, [r["price"], r["rrp"], prior])) + " | " + fmt(shop) + ("*" if sku in cached else "") + " | " + fmt(net) + " |")
+    for r in sorted(rows, key=rank):
+        sku, uid = r["sku"], r["auction"]
+        prev = [v for k, v in previous.get(sku, {}).items() if k != uid]
+        prior = median(prev) if len(prev) >= 3 else None
+        ref = f"[{sku}](https://sweetspot.auction/de/auctions/{uid})"
+        diff = f"{changes[uid]:+.2f}" if uid in changes else "new"
+        shop = fmt(candidates.get(sku)) + ("†" if sku in cached else "")
+        md.append(f"| {ref} | {r['price']:.2f} | {diff} | {r['rrp']:.2f} | {fmt(prior)} | {shop} | {fmt(scenario(r))} |")
+    if closed:
+        md.extend(["", "## Closing amounts shown by the catalogue", "",
+                   "A displayed close is not proof of purchase.", "",
+                   "| Reference | Close € |", "|---|---:|"])
+        for uid, v in closed.items():
+            md.append(f"| [{v['sku']}](https://sweetspot.auction/de/auctions/{uid}) | {v['price']:.2f} |")
+    if missing:
+        md.extend(["", "## Missing since previous sample", "",
+                   "Last seen at " + last["time"][:19] + " UTC. Final price unknown.", "",
+                   "| Reference | Last observed ask € |", "|---|---:|"])
+        for r in sorted(missing, key=lambda x: x["price"]):
+            md.append(f"| [{r['sku']}](https://sweetspot.auction/de/auctions/{r['auction']}) | {r['price']:.2f} |")
     md.extend(["", "## Retail watchlist", "", "| Model | Quote € | Previous median € |", "|---|---:|---:|"])
     for sku in sorted(set(sources) | set(retailers)):
         past = [h["shops"][sku] for h in records if sku in h["shops"]]
@@ -133,10 +211,14 @@ def collect():
             value, date, u = cached[sku]
             display = fmt(value) + " (cached " + date + ")"
         md.append(f"| [{sku}]({u}) | {display} | {fmt(median(past) if past else None)} |")
-    md.extend(["", "An asterisk marks a cached quote up to 7 days old. These are individual offers, not market minima.", "", "Scenario assumes 80% of retail, 14% selling fees and €18 total costs. Before tax, SVS and time.",
+    md.extend(["", "† marks a cached quote up to 7 days old. These are individual offers, not market minima.", "", "Scenario assumes 80% of retail, 14% selling fees and €18 total costs. Before tax, SVS and time.",
                "Auction medians use the last observed ask of at least three other auctions for that SKU."])
-    records.append({"time": now.isoformat(), "lots": rows, "shops": shops, "links": {k: links[k] for k in shops}})
-    DATA.write_text(json.dumps(records, indent=1) + "\n")
+    snapshot = {"time": now.isoformat(), "lots": rows, "shops": shops,
+                "closed": closed, "retail_checked": check_retail, "links": {k: links[k] for k in shops}}
+    archive(snapshot)
+    recent = json.loads(DATA.read_text()) if DATA.exists() else []
+    recent = [r for r in recent[-11:] if now - datetime.fromisoformat(r["time"]) < timedelta(days=30)]
+    DATA.write_text(json.dumps(recent + [snapshot], separators=(",", ":")) + "\n")
     Path("MARKET.md").write_text("\n".join(md) + "\n")
     print(md[4], *errors)
 
