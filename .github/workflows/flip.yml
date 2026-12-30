@@ -1,10 +1,11 @@
 name: FlipLens price log
 on:
   push:
-    paths: ["collect.py", ".github/workflows/flip.yml"]
+    branches: [main]
+    paths: ["collect.py", "sample.sh", "retailers.json", ".github/workflows/flip.yml"]
   workflow_dispatch:
   schedule:
-    - cron: '2-59/5 * * * *'
+    - cron: '2,7,12,17,22,27,32,37,42,47,52,57 * * * *'
 permissions:
   contents: write
 concurrency:
@@ -12,21 +13,25 @@ concurrency:
   cancel-in-progress: false
 jobs:
   collect:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 14
     steps:
       - uses: actions/checkout@v4
-      - run: python3 -m unittest
-      - run: python3 collect.py
-      - name: Save observations
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add observations.json MARKET.md
-          if [ -d history ]; then git add -A -- history; fi
-          if ! git diff --cached --quiet; then
-            git commit -m 'Update FlipLens observations'
-            git pull --rebase origin main
-            git push
-          fi
-          cat MARKET.md >> "$GITHUB_STEP_SUMMARY"
+        with:
+          ref: main
+          fetch-depth: 2
+      - name: Offline regression tests
+        run: python3 -m unittest -v
+      - name: Collect and publish
+        id: first
+        run: bash sample.sh
+      - name: Take one follow-up five minutes after the first sample
+        if: steps.first.outputs.follow_at != ''
+        env:
+          FOLLOW_AT: ${{ steps.first.outputs.follow_at }}
+          FLIP_SAMPLE: '2'
+        run: bash sample.sh
+      - name: Report
+        if: always() && steps.first.outcome == 'success'
+        run: cat MARKET.md >> "$GITHUB_STEP_SUMMARY"

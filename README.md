@@ -6,9 +6,11 @@ FlipLens records public asking prices for watch research. No AI, buyer account, 
 
 ## Schedule
 
-The workflow requests a run every five minutes at :02, :07, :12 and so on through :57 UTC. GitHub may delay or drop runs. The report shows the actual time between successful catalogue observations. Gaps over seven minutes are flagged. The workflow can also run manually or when the Python collector or workflow changes.
+The workflow requests a run every five minutes at :02, :07, :12 and so on through :57 UTC. GitHub may delay or drop runs. The report shows the actual time between successful catalogue observations. Gaps over seven minutes are flagged. The workflow can also run manually or when collector code, retailers or the workflow change.
 
-One catalogue request per run samples the first page of the Sweetspot watch category. The retail watchlist refreshes on the first successful run after four hours. The workflow serializes runs, executes offline tests and updates only the report and price data. Failed catalogue reads leave the previous report intact. Check its timestamp and run history before relying on any number.
+After a release or a gap over seven minutes, the same job saves the first sample immediately and aims to take one more five minutes after the first started. This cannot recover missed auctions. The report counts runs with known triggers separately from samples. Older snapshots have no trigger metadata.
+
+Each pass checks the first public watch page plus selected brand catalogues. It merges exact prices by auction ID. Only watch reference patterns are accepted from mixed brand pages. The shop list covers 42 models. Up to ten checks per sample prioritize active models, refreshing successful matches after four hours and retrying unavailable quotes after one hour. A failed refresh removes the model from current comparisons until the next successful check. The workflow serializes runs, executes offline tests and updates only the report and price data. Failed catalogue reads leave the previous report intact. Check its timestamp and run history before relying on any number.
 
 ## Interpreting the report
 
@@ -16,7 +18,7 @@ One catalogue request per run samples the first page of the Sweetspot watch cate
 - Change compares the same auction across two consecutive samples. The previous median needs at least three other auctions for that SKU, using one last observed ask per auction.
 - Only a visible, unambiguous EUR closing label in the catalogue can populate the separate closed field. No individual auction pages are polled. A displayed closing price does not prove a completed purchase.
 - The collector checks a limited set of direct Christ and Valmano product pages for a matching reference, availability and EUR price. Older quotes, including the initial Idealo Germany reference snapshot, expire after seven days. The report marks cached prices with a dagger and shows their timestamps in the retail table. A reused price is never added as a new retail observation.
-- Scenarios are ranked by estimated surplus, assuming resale at 80% of retail, 14% fees and EUR 18 in costs. Taxes, SVS, labour and unsold inventory are excluded. This does not measure resale demand.
+- Break-even sale = (ask + €18) / 0.86. Scenarios are ranked by estimated surplus, assuming resale at 80% of retail, 14% fees and EUR 18 in costs. Taxes, SVS, labour and unsold inventory are excluded. This does not measure resale demand.
 
 ## Storage and operation
 
