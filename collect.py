@@ -1,5 +1,7 @@
 """Public watch quotes for research. Python 3.11+, standard library only."""
 import os
+import math
+import backup
 import html
 import json
 import re
@@ -319,6 +321,10 @@ def collect():
     md += [f"{tags['catalogue']} first-page quotes · {len(rows) - tags['catalogue']} net additions from brand pages · {len(shops)} new shop quotes from {len(attempted)} checks", ""]
     if gap is not None and gap > 420:
         md.extend(["> Sampling gap exceeded seven minutes. Short auctions may be absent.", ""])
+    untagged = sum(x[1] is None for x in today)
+    if untagged:
+        md.extend([f"{untagged} older samples have no trigger metadata and are excluded from the scheduled run count.", ""])
+    md += backup.update()
     md.extend("> " + e for e in sorted(set(errors)))
     md.extend(["", "## Auction snapshot", "",
                "Break-even covers the ask, €18 costs and a 14% resale fee. Scenario assumes resale at 80% of the shop quote. Both exclude tax, SVS and labour.", "",
@@ -327,7 +333,7 @@ def collect():
     def fmt(x):
         return "—" if x is None else f"{x:.2f}"
     for r in sorted(rows, key=rank):
-        break_even = (r["price"] + 18) / 0.86
+        break_even = math.ceil((round(r["price"] * 100) + 1800) * 100 / 86) / 100
         sku, uid = r["sku"], r["auction"]
         prev = [v for k, v in previous.get(sku, {}).items() if k != uid]
         prior = median(prev) if len(prev) >= 3 else None
@@ -361,8 +367,8 @@ def collect():
     snapshot = {**meta, "attempted": attempted, "feeds": tags, "time": now.isoformat(), "lots": rows, "shops": shops,
                 "closed": closed, "retail_checked": check_retail, "links": {k: links[k] for k in shops}}
     archive(snapshot)
-    # One bounded follow-up after a missed slot or a release. Never self-dispatch.
-    if meta["sample"] == 1 and (meta["event"] == "push" or gap is None or gap > 420):
+    # One bounded follow-up after a missed slot or the first reading. Never self-dispatch.
+    if meta["sample"] == 1 and (gap is None or gap > 420):
         if os.environ.get("GITHUB_OUTPUT"):
             with open(os.environ["GITHUB_OUTPUT"], "a") as out:
                 print(f"follow_at={int(now.timestamp())+300}", file=out)

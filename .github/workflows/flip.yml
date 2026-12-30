@@ -2,7 +2,7 @@ name: FlipLens price log
 on:
   push:
     branches: [main]
-    paths: ["collect.py", "sample.sh", "retailers.json", ".github/workflows/flip.yml"]
+    paths: ["collect.py", "backup.py", "google/feed.txt", "sample.sh", "retailers.json", ".github/workflows/flip.yml"]
   workflow_dispatch:
   schedule:
     - cron: '2,7,12,17,22,27,32,37,42,47,52,57 * * * *'
