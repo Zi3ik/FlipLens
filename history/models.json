@@ -3324,7 +3324,17 @@
    "https://cdn.sweetspot.auction/p/5728378/8f0953b5.webp"
   ]
  },
- "5732497": null,
+ "5732497": {
+  "brand": "Swarovski",
+  "name": "Matrix Octagon Uhr Metallarmband Roségold",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/5732497/cad49110.webp",
+   "https://cdn.sweetspot.auction/p/5732497/0a306c48.webp",
+   "https://cdn.sweetspot.auction/p/5732497/f5553f3a.webp",
+   "https://cdn.sweetspot.auction/p/5732497/efdd010b.webp",
+   "https://cdn.sweetspot.auction/p/5732497/c2662552.webp"
+  ]
+ },
  "5743680": {
   "brand": "Swarovski",
   "name": "Matrix Pearl Bangle Uhr Kristallarmband Weißer Edelstahl",
@@ -5030,7 +5040,15 @@
    "https://cdn.sweetspot.auction/p/CA4660-61A/94817125.webp"
   ]
  },
- "CA4664-60E": null,
+ "CA4664-60E": {
+  "brand": "Citizen",
+  "name": "Promaster Air Navihawk Schwarz",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/CA4664-60E/b246c7e4.webp",
+   "https://cdn.sweetspot.auction/p/CA4664-60E/761506e5.webp",
+   "https://cdn.sweetspot.auction/p/CA4664-60E/99e0771e.webp"
+  ]
+ },
  "CA4674-58E": {
   "brand": "Citizen",
   "name": "Eco-Drive Chronograph",
@@ -6770,9 +6788,35 @@
    "https://cdn.sweetspot.auction/p/H-88769091/69b8984f.webp"
   ]
  },
- "H-88769317": null,
- "H-88769325": null,
- "H-88769384": null,
+ "H-88769317": {
+  "brand": "Esprit",
+  "name": "Bicolour Uhr 34mm Schwarzziffer",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-88769317/52d779ee.webp",
+   "https://cdn.sweetspot.auction/p/H-88769317/5e9748e4.webp",
+   "https://cdn.sweetspot.auction/p/H-88769317/248513df.webp"
+  ]
+ },
+ "H-88769325": {
+  "brand": "Esprit",
+  "name": "Houston Mini Uhr Rosaziffer",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-88769325/283f0806.webp",
+   "https://cdn.sweetspot.auction/p/H-88769325/f56e55a0.webp",
+   "https://cdn.sweetspot.auction/p/H-88769325/2f04a023.webp"
+  ]
+ },
+ "H-88769384": {
+  "brand": "Esprit",
+  "name": "Angular Uhr 32.6x23mm Goldarmband",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-88769384/92482033.webp",
+   "https://cdn.sweetspot.auction/p/H-88769384/f71f1629.webp",
+   "https://cdn.sweetspot.auction/p/H-88769384/ab2f7dce.webp",
+   "https://cdn.sweetspot.auction/p/H-88769384/3d05fd49.webp",
+   "https://cdn.sweetspot.auction/p/H-88769384/a3ad3b92.webp"
+  ]
+ },
  "H-88769457": null,
  "H-88769465": {
   "brand": "Esprit",
@@ -6796,7 +6840,15 @@
    "https://cdn.sweetspot.auction/p/H-88769481/3442ad7c.webp"
   ]
  },
- "H-88769619": null,
+ "H-88769619": {
+  "brand": "Esprit",
+  "name": "Emergent Uhr 43mm Grauziffer",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-88769619/3b3eee30.webp",
+   "https://cdn.sweetspot.auction/p/H-88769619/74f6a8fd.webp",
+   "https://cdn.sweetspot.auction/p/H-88769619/4471c060.webp"
+  ]
+ },
  "H-88867661": {
   "brand": "Esprit",
   "name": "Structure Uhr 36mm Violettes Zifferblatt",
@@ -6826,7 +6878,17 @@
    "https://cdn.sweetspot.auction/p/H-88867718/d70965d2.webp"
   ]
  },
- "H-88867734": null,
+ "H-88867734": {
+  "brand": "Esprit",
+  "name": "Stripes Uhr 43mm Blaues Zifferblatt",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-88867734/f12066ba.webp",
+   "https://cdn.sweetspot.auction/p/H-88867734/7df1bfca.webp",
+   "https://cdn.sweetspot.auction/p/H-88867734/24c11d13.webp",
+   "https://cdn.sweetspot.auction/p/H-88867734/a86e56e6.webp",
+   "https://cdn.sweetspot.auction/p/H-88867734/de754c59.webp"
+  ]
+ },
  "H-88870433": {
   "brand": "Esprit",
   "name": "Companion Chronograph 44mm Blauem Zifferblatt",
@@ -6836,7 +6898,16 @@
    "https://cdn.sweetspot.auction/p/H-88870433/30fb820e.webp"
   ]
  },
- "H-88874994": null,
+ "H-88874994": {
+  "brand": "Esprit",
+  "name": "Dynamic Chronograph 47mm schwarzes Zifferblatt",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-88874994/63562831.webp",
+   "https://cdn.sweetspot.auction/p/H-88874994/470923a2.webp",
+   "https://cdn.sweetspot.auction/p/H-88874994/d9ed2d53.webp",
+   "https://cdn.sweetspot.auction/p/H-88874994/32453fb9.webp"
+  ]
+ },
  "H-88875192": {
   "brand": "Esprit",
   "name": "Stripes Uhr 28,2mm grünes Zifferblatt",
@@ -6857,7 +6928,16 @@
    "https://cdn.sweetspot.auction/p/H-88875214/48e6ae37.webp"
   ]
  },
- "H-88875249": null,
+ "H-88875249": {
+  "brand": "Esprit",
+  "name": "Everyday Effect Uhr 34mm Rosa Zifferblatt",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-88875249/58f2bc39.webp",
+   "https://cdn.sweetspot.auction/p/H-88875249/477491f7.webp",
+   "https://cdn.sweetspot.auction/p/H-88875249/11557e32.webp",
+   "https://cdn.sweetspot.auction/p/H-88875249/f6d66c84.webp"
+  ]
+ },
  "H-88875265": {
   "brand": "Esprit",
   "name": "Sporty Uhr 44mm Grünes Zifferblatt",
