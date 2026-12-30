@@ -4373,7 +4373,14 @@
    "https://cdn.sweetspot.auction/p/AR11708/48228afb.webp"
   ]
  },
- "AR11715": null,
+ "AR11715": {
+  "brand": "Armani",
+  "name": "Three-Hand Stainless Steel Watch Black 41mm",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/AR11715/e10bbebe.webp",
+   "https://cdn.sweetspot.auction/p/AR11715/fd54bc5f.webp"
+  ]
+ },
  "AR11716": {
   "brand": "Armani",
   "name": "Federico Watch Silber",
@@ -4383,7 +4390,14 @@
    "https://cdn.sweetspot.auction/p/AR11716/9578f484.webp"
   ]
  },
- "AR11717": null,
+ "AR11717": {
+  "brand": "Armani",
+  "name": "Federica Watch",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/AR11717/4177a6b3.webp",
+   "https://cdn.sweetspot.auction/p/AR11717/6f77644d.webp"
+  ]
+ },
  "AR11720": {
   "brand": "Armani",
   "name": "Sinfonia Uhr Silber 24mm",
@@ -7019,7 +7033,16 @@
    "https://cdn.sweetspot.auction/p/H-88875192/ce9e9a85.webp"
   ]
  },
- "H-88875206": null,
+ "H-88875206": {
+  "brand": "Esprit",
+  "name": "Snake Uhr 32mm Silberzifferblatt",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-88875206/538dd1da.webp",
+   "https://cdn.sweetspot.auction/p/H-88875206/942ab8dc.webp",
+   "https://cdn.sweetspot.auction/p/H-88875206/4443dc19.webp",
+   "https://cdn.sweetspot.auction/p/H-88875206/8c24ec51.webp"
+  ]
+ },
  "H-88875214": {
   "brand": "Esprit",
   "name": "Snake Uhr 32mm Goldzifferblatt",
