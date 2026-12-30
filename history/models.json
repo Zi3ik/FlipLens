@@ -1431,7 +1431,18 @@
    "https://cdn.sweetspot.auction/p/10141-402/104e66c7.webp"
   ]
  },
- "10222-331-S": null,
+ "10222-331-S": {
+  "brand": "Bering",
+  "name": "Classic Polished Gold Watch",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/10222-331-S/cb59a7bc.webp",
+   "https://cdn.sweetspot.auction/p/10222-331-S/4d9e1fae.webp",
+   "https://cdn.sweetspot.auction/p/10222-331-S/85854cb6.webp",
+   "https://cdn.sweetspot.auction/p/10222-331-S/228748fc.webp",
+   "https://cdn.sweetspot.auction/p/10222-331-S/adca61a5.webp",
+   "https://cdn.sweetspot.auction/p/10222-331-S/494c4fd9.webp"
+  ]
+ },
  "10242-TIN-BUIDN": {
   "brand": "Edox",
   "name": "CO-1 Chronograph Quarz 45mm, blaues Zifferblatt",
@@ -2364,7 +2375,15 @@
    "https://cdn.sweetspot.auction/p/18936-710/4da4db01.webp"
   ]
  },
- "18940-704": null,
+ "18940-704": {
+  "brand": "Bering",
+  "name": "Date Link Uhr Weiß",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/18940-704/6cef02de.webp",
+   "https://cdn.sweetspot.auction/p/18940-704/f76e2f71.webp",
+   "https://cdn.sweetspot.auction/p/18940-704/e1d96504.webp"
+  ]
+ },
  "18940-707": {
   "brand": "Bering",
   "name": "Arctic Sailing Classic Watch Silber 43mm",
