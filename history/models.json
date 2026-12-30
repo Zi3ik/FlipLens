@@ -188,7 +188,17 @@
    "https://cdn.sweetspot.auction/p/022570/45becf3c.webp"
   ]
  },
- "024030": null,
+ "024030": {
+  "brand": "Ice-Watch",
+  "name": "Boliday Dome Black Glitter Gold",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/024030/b9859f6b.webp",
+   "https://cdn.sweetspot.auction/p/024030/47cce67a.webp",
+   "https://cdn.sweetspot.auction/p/024030/421e45b7.webp",
+   "https://cdn.sweetspot.auction/p/024030/1b460f42.webp",
+   "https://cdn.sweetspot.auction/p/024030/ca18c67b.webp"
+  ]
+ },
  "024300": {
   "brand": "Ice-Watch",
   "name": "Smart 3.0 Rectangular 1.78 Black Milanese",
@@ -254,7 +264,17 @@
    "https://cdn.sweetspot.auction/p/024524/9e173b36.webp"
   ]
  },
- "024655": null,
+ "024655": {
+  "brand": "Ice-Watch",
+  "name": "Ice Smart 2.0 Round 1.20 Gold Milanese",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/024655/50147edb.webp",
+   "https://cdn.sweetspot.auction/p/024655/fd3a7fcb.webp",
+   "https://cdn.sweetspot.auction/p/024655/6dce01b5.webp",
+   "https://cdn.sweetspot.auction/p/024655/9a991805.webp",
+   "https://cdn.sweetspot.auction/p/024655/06d0f54b.webp"
+  ]
+ },
  "024757": {
   "brand": "Ice-Watch",
   "name": "ICE power Sunset Blue Shades",
@@ -275,8 +295,27 @@
    "https://cdn.sweetspot.auction/p/024758/cc3a4b21.webp"
   ]
  },
- "024760": null,
- "024761": null,
+ "024760": {
+  "brand": "Ice-Watch",
+  "name": "ICE Power Soft Pink",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/024760/6d9831fe.webp",
+   "https://cdn.sweetspot.auction/p/024760/9ccf8760.webp",
+   "https://cdn.sweetspot.auction/p/024760/0e97c534.webp",
+   "https://cdn.sweetspot.auction/p/024760/f39c136b.webp",
+   "https://cdn.sweetspot.auction/p/024760/19d9b966.webp"
+  ]
+ },
+ "024761": {
+  "brand": "Ice-Watch",
+  "name": "ICE Power Sunset Violet Night Pink",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/024761/a4514801.webp",
+   "https://cdn.sweetspot.auction/p/024761/291cdb63.webp",
+   "https://cdn.sweetspot.auction/p/024761/991ee15a.webp",
+   "https://cdn.sweetspot.auction/p/024761/96b6baa9.webp"
+  ]
+ },
  "024763": {
   "brand": "Ice-Watch",
   "name": "Power Daiquiri Green",
@@ -299,7 +338,16 @@
    "https://cdn.sweetspot.auction/p/024765/9700b992.webp"
   ]
  },
- "024766": null,
+ "024766": {
+  "brand": "Ice-Watch",
+  "name": "Power PW1 White Sunset Rainbow",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/024766/66f6f00d.webp",
+   "https://cdn.sweetspot.auction/p/024766/a4deab9f.webp",
+   "https://cdn.sweetspot.auction/p/024766/6e68e2de.webp",
+   "https://cdn.sweetspot.auction/p/024766/a1c939bb.webp"
+  ]
+ },
  "024767": null,
  "024769": {
   "brand": "Ice-Watch",
@@ -343,7 +391,16 @@
    "https://cdn.sweetspot.auction/p/024985/c199d59f.webp"
   ]
  },
- "024987": null,
+ "024987": {
+  "brand": "Ice-Watch",
+  "name": "ICE sunset Olive Green",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/024987/789e5128.webp",
+   "https://cdn.sweetspot.auction/p/024987/2847ac60.webp",
+   "https://cdn.sweetspot.auction/p/024987/a6e250f1.webp",
+   "https://cdn.sweetspot.auction/p/024987/a3586825.webp"
+  ]
+ },
  "025115": null,
  "025233": null,
  "025234": {
@@ -357,7 +414,17 @@
    "https://cdn.sweetspot.auction/p/025234/cf5df25e.webp"
   ]
  },
- "025249": null,
+ "025249": {
+  "brand": "Ice-Watch",
+  "name": "ICE Champagne White Rainbow 37mm",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/025249/3a978258.webp",
+   "https://cdn.sweetspot.auction/p/025249/ccc5177a.webp",
+   "https://cdn.sweetspot.auction/p/025249/5f402659.webp",
+   "https://cdn.sweetspot.auction/p/025249/18395030.webp",
+   "https://cdn.sweetspot.auction/p/025249/1eb8e0f3.webp"
+  ]
+ },
  "025250": {
   "brand": "Ice-Watch",
   "name": "ICE Champagne",
@@ -393,7 +460,17 @@
    "https://cdn.sweetspot.auction/p/025255/0c29b3f8.webp"
   ]
  },
- "025256": null,
+ "025256": {
+  "brand": "Ice-Watch",
+  "name": "ICE Champagne Navy Blue",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/025256/dba8188f.webp",
+   "https://cdn.sweetspot.auction/p/025256/020fcd62.webp",
+   "https://cdn.sweetspot.auction/p/025256/aa12a7a2.webp",
+   "https://cdn.sweetspot.auction/p/025256/b4a4d9bf.webp",
+   "https://cdn.sweetspot.auction/p/025256/8dbeca4e.webp"
+  ]
+ },
  "025257": {
   "brand": "Ice-Watch",
   "name": "Ice Champagne Black",
@@ -478,8 +555,28 @@
    "https://cdn.sweetspot.auction/p/025316/b5acf1a3.webp"
   ]
  },
- "025317": null,
- "025354": null,
+ "025317": {
+  "brand": "Ice-Watch",
+  "name": "Smart ST 2.0 Roségold Milanaise 39 mm",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/025317/5f31c8fd.webp",
+   "https://cdn.sweetspot.auction/p/025317/422ba9ea.webp",
+   "https://cdn.sweetspot.auction/p/025317/4301ca89.webp",
+   "https://cdn.sweetspot.auction/p/025317/66cf6b85.webp",
+   "https://cdn.sweetspot.auction/p/025317/8e2279e1.webp"
+  ]
+ },
+ "025354": {
+  "brand": "Ice-Watch",
+  "name": "ICE Champagne Black",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/025354/ad84f14c.webp",
+   "https://cdn.sweetspot.auction/p/025354/cfb2fe9e.webp",
+   "https://cdn.sweetspot.auction/p/025354/5c9bf515.webp",
+   "https://cdn.sweetspot.auction/p/025354/f6c87c1c.webp",
+   "https://cdn.sweetspot.auction/p/025354/cf49c9e8.webp"
+  ]
+ },
  "025380": {
   "brand": "Ice-Watch",
   "name": "Smart TKS 2.0 Silver Black Croco 32mm",
@@ -718,9 +815,38 @@
    "https://cdn.sweetspot.auction/p/025890/a8c81a8d.webp"
   ]
  },
- "025891": null,
- "025892": null,
- "025893": null,
+ "025891": {
+  "brand": "Ice-Watch",
+  "name": "Smart SQ 2.0 Blau Milanese",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/025891/ba2d63d5.webp",
+   "https://cdn.sweetspot.auction/p/025891/a7749f24.webp",
+   "https://cdn.sweetspot.auction/p/025891/e0d8c92d.webp",
+   "https://cdn.sweetspot.auction/p/025891/7ca84f46.webp"
+  ]
+ },
+ "025892": {
+  "brand": "Ice-Watch",
+  "name": "ICE wild Almond Skin Zebra",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/025892/2fc79f57.webp",
+   "https://cdn.sweetspot.auction/p/025892/cda85839.webp",
+   "https://cdn.sweetspot.auction/p/025892/de876661.webp",
+   "https://cdn.sweetspot.auction/p/025892/f504a6b7.webp",
+   "https://cdn.sweetspot.auction/p/025892/71cc2e5f.webp"
+  ]
+ },
+ "025893": {
+  "brand": "Ice-Watch",
+  "name": "Wild Mocha Zebra",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/025893/b7bda665.webp",
+   "https://cdn.sweetspot.auction/p/025893/6734f61a.webp",
+   "https://cdn.sweetspot.auction/p/025893/f609c8fb.webp",
+   "https://cdn.sweetspot.auction/p/025893/ecd90ab6.webp",
+   "https://cdn.sweetspot.auction/p/025893/accc7fd8.webp"
+  ]
+ },
  "025894": null,
  "025928": {
   "brand": "Ice-Watch",
@@ -755,7 +881,16 @@
    "https://cdn.sweetspot.auction/p/026004/371bee71.webp"
   ]
  },
- "026216": null,
+ "026216": {
+  "brand": "Ice-Watch",
+  "name": "Smart Forever White",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/026216/b9698089.webp",
+   "https://cdn.sweetspot.auction/p/026216/62922309.webp",
+   "https://cdn.sweetspot.auction/p/026216/d1962edf.webp",
+   "https://cdn.sweetspot.auction/p/026216/d74987a1.webp"
+  ]
+ },
  "026217": {
   "brand": "Ice-Watch",
   "name": "Smart Forever Black",
@@ -788,7 +923,16 @@
    "https://cdn.sweetspot.auction/p/026219/4bc295cb.webp"
   ]
  },
- "026220": null,
+ "026220": {
+  "brand": "Ice-Watch",
+  "name": "Smart Forever Bubble Blue",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/026220/ccaf391c.webp",
+   "https://cdn.sweetspot.auction/p/026220/e8b2b804.webp",
+   "https://cdn.sweetspot.auction/p/026220/19f9d7ec.webp",
+   "https://cdn.sweetspot.auction/p/026220/38b4316b.webp"
+  ]
+ },
  "026221": {
   "brand": "Ice-Watch",
   "name": "Smart Forever Magenta Pink",
@@ -956,7 +1100,16 @@
    "https://cdn.sweetspot.auction/p/1-2139C/edad0fbf.webp"
   ]
  },
- "1-2162A": null,
+ "1-2162A": {
+  "brand": "Jacques Lemans",
+  "name": "Torino Schwarzes Zifferblatt 38mm",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/1-2162A/0bba1dba.webp",
+   "https://cdn.sweetspot.auction/p/1-2162A/c96f9052.webp",
+   "https://cdn.sweetspot.auction/p/1-2162A/c9db0c29.webp",
+   "https://cdn.sweetspot.auction/p/1-2162A/5554ad32.webp"
+  ]
+ },
  "1-2164B": {
   "brand": "Jacques Lemans",
   "name": "Classic Weißes Zifferblatt 43mm",
@@ -1312,7 +1465,17 @@
    "https://cdn.sweetspot.auction/p/12934-307/eefc30c6.webp"
   ]
  },
- "12934-909": null,
+ "12934-909": {
+  "brand": "Bering",
+  "name": "Classic Polished Silver Watch Violett",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/12934-909/a6ba673f.webp",
+   "https://cdn.sweetspot.auction/p/12934-909/9280abfe.webp",
+   "https://cdn.sweetspot.auction/p/12934-909/4d24aa66.webp",
+   "https://cdn.sweetspot.auction/p/12934-909/8c611491.webp",
+   "https://cdn.sweetspot.auction/p/12934-909/ff5c8f27.webp"
+  ]
+ },
  "13426-334": null,
  "13434-166": null,
  "13434-362": {
@@ -1413,10 +1576,24 @@
  },
  "14531-968": null,
  "14539-077": null,
- "14539-102": null,
+ "14539-102": {
+  "brand": "Bering",
+  "name": "Maxi Mesh-Uhr Schwarz",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/14539-102/8e049fba.webp",
+   "https://cdn.sweetspot.auction/p/14539-102/2322e13f.webp"
+  ]
+ },
  "14539-307": null,
  "14539-308": null,
- "14539-363": null,
+ "14539-363": {
+  "brand": "Bering",
+  "name": "Maxi Sunray Mesh Uhr Rot Roségold",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/14539-363/0874b042.webp",
+   "https://cdn.sweetspot.auction/p/14539-363/a3166a74.webp"
+  ]
+ },
  "1502649": {
   "brand": "Hugo Boss",
   "name": "Breath Grün",
@@ -1749,7 +1926,15 @@
   ]
  },
  "18936-704-C": null,
- "18936-710": null,
+ "18936-710": {
+  "brand": "Bering",
+  "name": "Date Sparkling Link Uhr Bicolor",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/18936-710/d5140c9a.webp",
+   "https://cdn.sweetspot.auction/p/18936-710/e503072a.webp",
+   "https://cdn.sweetspot.auction/p/18936-710/4da4db01.webp"
+  ]
+ },
  "18940-704": null,
  "18940-707": {
   "brand": "Bering",
@@ -2278,9 +2463,36 @@
    "https://cdn.sweetspot.auction/p/38003-TINR-CANBR/9e2d9106.webp"
   ]
  },
- "42-10B": null,
- "42-12B": null,
- "42-6-1A": null,
+ "42-10B": {
+  "brand": "Jacques Lemans",
+  "name": "Liverpool Dunkelblauem Zifferblatt 42mm",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/42-10B/9ae230c6.webp",
+   "https://cdn.sweetspot.auction/p/42-10B/8b870510.webp",
+   "https://cdn.sweetspot.auction/p/42-10B/3abc9b1b.webp",
+   "https://cdn.sweetspot.auction/p/42-10B/0a0a25d6.webp"
+  ]
+ },
+ "42-12B": {
+  "brand": "Jacques Lemans",
+  "name": "Liverpool Dunkelblues Zifferblatt 34mm",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/42-12B/2f8beb49.webp",
+   "https://cdn.sweetspot.auction/p/42-12B/0c26058e.webp",
+   "https://cdn.sweetspot.auction/p/42-12B/8d9a5853.webp",
+   "https://cdn.sweetspot.auction/p/42-12B/72172749.webp",
+   "https://cdn.sweetspot.auction/p/42-12B/b4944c44.webp"
+  ]
+ },
+ "42-6-1A": {
+  "brand": "Jacques Lemans",
+  "name": "Sport Schwarzes/Silbernes Zifferblatt Leder 42mm",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/42-6-1A/2b9bfe36.webp",
+   "https://cdn.sweetspot.auction/p/42-6-1A/9b624375.webp",
+   "https://cdn.sweetspot.auction/p/42-6-1A/16aaf931.webp"
+  ]
+ },
  "42-8G": {
   "brand": "Jacques Lemans",
   "name": "Monaco Schwarzes Zifferblatt 40mm",
@@ -2302,7 +2514,17 @@
    "https://cdn.sweetspot.auction/p/50-3A/ae16baf2.webp"
   ]
  },
- "50-3P": null,
+ "50-3P": {
+  "brand": "Jacques Lemans",
+  "name": "Derby Schwarzes Zifferblatt 40mm",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/50-3P/e4d28891.webp",
+   "https://cdn.sweetspot.auction/p/50-3P/bf74612c.webp",
+   "https://cdn.sweetspot.auction/p/50-3P/8162fb80.webp",
+   "https://cdn.sweetspot.auction/p/50-3P/f7b31b03.webp",
+   "https://cdn.sweetspot.auction/p/50-3P/32612153.webp"
+  ]
+ },
  "50-4B": {
   "brand": "Jacques Lemans",
   "name": "Derby Silbernes Zifferblatt Stahl 34mm",
@@ -2514,7 +2736,16 @@
    "https://cdn.sweetspot.auction/p/5710105/dee1eacb.webp"
   ]
  },
- "5715517": null,
+ "5715517": {
+  "brand": "Swarovski",
+  "name": "Dextera Octagon Uhr Metallarmband Gold Roségold",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/5715517/f442fbeb.webp",
+   "https://cdn.sweetspot.auction/p/5715517/b4fce9f1.webp",
+   "https://cdn.sweetspot.auction/p/5715517/2f707847.webp",
+   "https://cdn.sweetspot.auction/p/5715517/3ade284d.webp"
+  ]
+ },
  "5718169": null,
  "5722364": null,
  "5728378": {
@@ -2961,7 +3192,17 @@
    "https://cdn.sweetspot.auction/p/98B421/cf1d5a75.webp"
   ]
  },
- "98B434": null,
+ "98B434": {
+  "brand": "Bulova",
+  "name": "Sport Gray 42mm Chronograph Watch",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/98B434/6c7e3051.webp",
+   "https://cdn.sweetspot.auction/p/98B434/2c62f0bd.webp",
+   "https://cdn.sweetspot.auction/p/98B434/d73401a6.webp",
+   "https://cdn.sweetspot.auction/p/98B434/8036cdfa.webp",
+   "https://cdn.sweetspot.auction/p/98B434/d067c788.webp"
+  ]
+ },
  "98B438": {
   "brand": "Bulova",
   "name": "Sport Black 42mm Quartz Watch",
@@ -2982,7 +3223,16 @@
    "https://cdn.sweetspot.auction/p/98B468/25f689cc.webp"
   ]
  },
- "98D160": null,
+ "98D160": {
+  "brand": "Bulova",
+  "name": "Klassische schwarze 40-mm-Quarzuhr",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/98D160/d0d0aa86.webp",
+   "https://cdn.sweetspot.auction/p/98D160/92b8a7ac.webp",
+   "https://cdn.sweetspot.auction/p/98D160/b701ebca.webp",
+   "https://cdn.sweetspot.auction/p/98D160/aa7c58d5.webp"
+  ]
+ },
  "98D177": {
   "brand": "Bulova",
   "name": "Gemini Black 40mm Quartz Watch",
@@ -3480,7 +3730,14 @@
   ]
  },
  "AR11706": null,
- "AR11707": null,
+ "AR11707": {
+  "brand": "Armani",
+  "name": "Sinfonia Watch Gold 34mm",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/AR11707/94ba8052.webp",
+   "https://cdn.sweetspot.auction/p/AR11707/369145cf.webp"
+  ]
+ },
  "AR11708": {
   "brand": "Armani",
   "name": "Sinfonia Watch Braun 34mm",
@@ -3764,7 +4021,17 @@
    "https://cdn.sweetspot.auction/p/BN0262-59W/e30c1793.webp"
   ]
  },
- "BRO-BLU-S45": null,
+ "BRO-BLU-S45": {
+  "brand": "Vincero",
+  "name": "The Chrono S2 - Blau/Braun Uhr",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/BRO-BLU-S45/818a15c7.webp",
+   "https://cdn.sweetspot.auction/p/BRO-BLU-S45/dbdb3826.webp",
+   "https://cdn.sweetspot.auction/p/BRO-BLU-S45/48f2d001.webp",
+   "https://cdn.sweetspot.auction/p/BRO-BLU-S45/3e5bd552.webp",
+   "https://cdn.sweetspot.auction/p/BRO-BLU-S45/eb028a9d.webp"
+  ]
+ },
  "BRO-ROS-S43": {
   "brand": "Vincero",
   "name": "The Chrono S2 - Roségold",
@@ -4048,7 +4315,16 @@
   ]
  },
  "C035-407-16-037-00": null,
- "C035-407-36-087-00": null,
+ "C035-407-36-087-00": {
+  "brand": "Certina",
+  "name": "DS Caimano Powermatic 80 Gray",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/C035-407-36-087-00/7f37e86e.webp",
+   "https://cdn.sweetspot.auction/p/C035-407-36-087-00/8b0d576b.webp",
+   "https://cdn.sweetspot.auction/p/C035-407-36-087-00/8e9458b9.webp",
+   "https://cdn.sweetspot.auction/p/C035-407-36-087-00/5b457cf9.webp"
+  ]
+ },
  "C1231": {
   "brand": "Cainté",
   "name": "Claude",
@@ -4607,7 +4883,16 @@
    "https://cdn.sweetspot.auction/p/DW00100642/e5dc92ae.webp"
   ]
  },
- "DW00100644": null,
+ "DW00100644": {
+  "brand": "Daniel Wellington",
+  "name": "Iconic Chronograph Link Onyx B",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/DW00100644/ba84542d.webp",
+   "https://cdn.sweetspot.auction/p/DW00100644/2ca362dd.webp",
+   "https://cdn.sweetspot.auction/p/DW00100644/0bf3d309.webp",
+   "https://cdn.sweetspot.auction/p/DW00100644/e3c98e7a.webp"
+  ]
+ },
  "DW00100645": {
   "brand": "Daniel Wellington",
   "name": "Iconic Chronograph Link Onyx S",
@@ -4735,7 +5020,17 @@
    "https://cdn.sweetspot.auction/p/DW00100865/159e092a.webp"
   ]
  },
- "DW00100872": null,
+ "DW00100872": {
+  "brand": "Daniel Wellington",
+  "name": "Iconic Chronograph Arch 5-Link Off-White Panda Silber",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/DW00100872/81d866d0.webp",
+   "https://cdn.sweetspot.auction/p/DW00100872/a8fdc048.webp",
+   "https://cdn.sweetspot.auction/p/DW00100872/d80afdc2.webp",
+   "https://cdn.sweetspot.auction/p/DW00100872/660373a4.webp",
+   "https://cdn.sweetspot.auction/p/DW00100872/18ca57e4.webp"
+  ]
+ },
  "DW00100873": {
   "brand": "Daniel Wellington",
   "name": "Iconic 42 Chronograph Arch 5-Link Onyx Panda Silber",
@@ -5142,7 +5437,15 @@
  "ES5221": null,
  "ES5271": null,
  "ES5303": null,
- "ES5305": null,
+ "ES5305": {
+  "brand": "Fossil",
+  "name": "Raquel 26mm Dreizeiger-Datum Zweifarbiger Edelstahl",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/ES5305/d198049c.webp",
+   "https://cdn.sweetspot.auction/p/ES5305/b375be04.webp",
+   "https://cdn.sweetspot.auction/p/ES5305/71024bc4.webp"
+  ]
+ },
  "ES5307": null,
  "ES5330": {
   "brand": "Fossil",
@@ -5184,7 +5487,15 @@
   ]
  },
  "ES5422": null,
- "ES5423": null,
+ "ES5423": {
+  "brand": "Fossil",
+  "name": "Gilmore 28mm Three-Hand Braunes Leder",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/ES5423/01c10dc9.webp",
+   "https://cdn.sweetspot.auction/p/ES5423/e333e73d.webp",
+   "https://cdn.sweetspot.auction/p/ES5423/3fcd78b8.webp"
+  ]
+ },
  "ES5443": {
   "brand": "Fossil",
   "name": "Scarlette 33mm Three-Hand Two-Tone Stainless Steel Watch",
@@ -5204,7 +5515,15 @@
    "https://cdn.sweetspot.auction/p/ES5460/7aa9bf62.webp"
   ]
  },
- "ES5462": null,
+ "ES5462": {
+  "brand": "Fossil",
+  "name": "Carlie Mini 28mm Three-Hand Gold-Tone Stainless Steel",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/ES5462/2d301ade.webp",
+   "https://cdn.sweetspot.auction/p/ES5462/99991eba.webp",
+   "https://cdn.sweetspot.auction/p/ES5462/26fd7590.webp"
+  ]
+ },
  "ES5464": null,
  "ES5465": {
   "brand": "Fossil",
@@ -5215,8 +5534,24 @@
    "https://cdn.sweetspot.auction/p/ES5465/ad268a1a.webp"
   ]
  },
- "ES5467": null,
- "ES5469": null,
+ "ES5467": {
+  "brand": "Fossil",
+  "name": "Raquel Mini 18mm Dreizeiger Goldfarbener Edelstahl",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/ES5467/4e7d6d33.webp",
+   "https://cdn.sweetspot.auction/p/ES5467/5bc59e9b.webp",
+   "https://cdn.sweetspot.auction/p/ES5467/b60a81fb.webp"
+  ]
+ },
+ "ES5469": {
+  "brand": "Fossil",
+  "name": "Raquel Mini 18-mm Three-Hand Edelstahl",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/ES5469/5755a454.webp",
+   "https://cdn.sweetspot.auction/p/ES5469/d35b55c9.webp",
+   "https://cdn.sweetspot.auction/p/ES5469/4cd13b37.webp"
+  ]
+ },
  "ES5470": null,
  "EW2318-90E": {
   "brand": "Citizen",
@@ -5267,6 +5602,7 @@
    "https://cdn.sweetspot.auction/p/F-91WS-7A2/2de1247a.webp"
   ]
  },
+ "FS1234": null,
  "FS4774": {
   "brand": "Fossil",
   "name": "Machine 42mm Smoke Stainless Steel Watch Grau",
@@ -6550,7 +6886,16 @@
    "https://cdn.sweetspot.auction/p/MK4918/b4479553.webp"
   ]
  },
- "MK4919": null,
+ "MK4919": {
+  "brand": "Michael Kors",
+  "name": "Pyper Dreizeiger-Uhr in Goldton aus Edelstahl",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/MK4919/ac0b33da.webp",
+   "https://cdn.sweetspot.auction/p/MK4919/dd28565f.webp",
+   "https://cdn.sweetspot.auction/p/MK4919/4bab8c47.webp",
+   "https://cdn.sweetspot.auction/p/MK4919/35f79e1b.webp"
+  ]
+ },
  "MK4920": {
   "brand": "Michael Kors",
   "name": "Pyper Three-Hand Zweifarbiger",
@@ -8612,7 +8957,16 @@
    "https://cdn.sweetspot.auction/p/VT-CLOUDS-YG/218bbb58.webp"
   ]
  },
- "VT-DAM-RG": null,
+ "VT-DAM-RG": {
+  "brand": "Valuchi",
+  "name": "Date-Master Roségold Schwarz",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/VT-DAM-RG/de75d335.webp",
+   "https://cdn.sweetspot.auction/p/VT-DAM-RG/da4163c8.webp",
+   "https://cdn.sweetspot.auction/p/VT-DAM-RG/232901b1.webp",
+   "https://cdn.sweetspot.auction/p/VT-DAM-RG/741c7961.webp"
+  ]
+ },
  "VT-DAM-SI": {
   "brand": "Valuchi",
   "name": "Date-Master Silber Eisblau",
@@ -8633,7 +8987,18 @@
    "https://cdn.sweetspot.auction/p/VT-DAM-SL/d733df3a.webp"
   ]
  },
- "VT-DUAL-SB": null,
+ "VT-DUAL-SB": {
+  "brand": "Valuchi",
+  "name": "Dual Calendar Silber Guilloche",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/VT-DUAL-SB/02eb5faf.webp",
+   "https://cdn.sweetspot.auction/p/VT-DUAL-SB/86a3fc80.webp",
+   "https://cdn.sweetspot.auction/p/VT-DUAL-SB/b5dddd4d.webp",
+   "https://cdn.sweetspot.auction/p/VT-DUAL-SB/b64540b7.webp",
+   "https://cdn.sweetspot.auction/p/VT-DUAL-SB/1c2b1113.webp",
+   "https://cdn.sweetspot.auction/p/VT-DUAL-SB/bac655a0.webp"
+  ]
+ },
  "VT-DUAL-SI": {
   "brand": "Valuchi",
   "name": "Dual Calendar Silber Eis",
@@ -8725,7 +9090,15 @@
   ]
  },
  "VT-QUA-SP": null,
- "VT-QUA-YM": null,
+ "VT-QUA-YM": {
+  "brand": "Valuchi",
+  "name": "Quadris Gelbgold MOP",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/VT-QUA-YM/7df93c1b.webp",
+   "https://cdn.sweetspot.auction/p/VT-QUA-YM/7ebd5944.webp",
+   "https://cdn.sweetspot.auction/p/VT-QUA-YM/0757750e.webp"
+  ]
+ },
  "VT-QUA-YY": {
   "brand": "Valuchi",
   "name": "Quadris Gelbgold",
@@ -8795,7 +9168,16 @@
    "https://cdn.sweetspot.auction/p/VT-TULIP-SL/8ad35afc.webp"
   ]
  },
- "VT-WGG-001": null,
+ "VT-WGG-001": {
+  "brand": "Valuchi",
+  "name": "Lunar Calendar Roségold Grün",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/VT-WGG-001/c29f0298.webp",
+   "https://cdn.sweetspot.auction/p/VT-WGG-001/59d787eb.webp",
+   "https://cdn.sweetspot.auction/p/VT-WGG-001/a17a7bfe.webp",
+   "https://cdn.sweetspot.auction/p/VT-WGG-001/445698ef.webp"
+  ]
+ },
  "VT-WRG-001": {
   "brand": "Valuchi",
   "name": "Lunar Calendar Roségold",
