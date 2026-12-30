@@ -27,6 +27,18 @@ class BackupTests(unittest.TestCase):
             self.assertEqual(backup.save(rows,NOW),0)
             self.assertFalse(list(backup.ARCHIVE.glob("????-??-??.jsonl")))
 
+    def test_deadlines(self):
+        stamp = int(NOW.timestamp()*1000)
+        for end in [stamp+120000, "bad", stamp+90000000]:
+            data = feed()
+            raw = json.dumps([[ID, "ABC", 1200, 1300, end]]).encode()
+            data["samples"][0][1] = base64.b64encode(gzip.compress(raw)).decode()
+            if end == stamp+120000:
+                self.assertEqual(next(iter(backup.decode(data, NOW).values()))["lots"][0]["endMs"], end)
+            else:
+                with self.assertRaises(ValueError):
+                    backup.decode(data, NOW)
+
     def test_bad_rows(self):
         for bad in (feed("bad|sku"),feed(price=0),feed(price=4000)):
             with self.assertRaises(ValueError):
