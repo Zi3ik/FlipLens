@@ -1,13 +1,13 @@
 [
   {
     "sku": "AI6057-SSL50-630-5",
-    "auctions": 45,
+    "auctions": 46,
     "bids_valid_next_week": 2,
     "query": "site:catawiki.com/en/l/ \"AI6057-SSL50-630-5\" \"Final bid\" \"Sold\""
   },
   {
     "sku": "A24315101B1A1",
-    "auctions": 43,
+    "auctions": 44,
     "bids_valid_next_week": 2,
     "query": "site:catawiki.com/en/l/ \"A24315101B1A1\" \"Final bid\" \"Sold\""
   },
@@ -31,7 +31,7 @@
   },
   {
     "sku": "AB0147101B1X1",
-    "auctions": 39,
+    "auctions": 40,
     "bids_valid_next_week": 1,
     "query": "site:catawiki.com/en/l/ \"AB0147101B1X1\" \"Final bid\" \"Sold\""
   },
@@ -43,7 +43,7 @@
   },
   {
     "sku": "AR60090",
-    "auctions": 35,
+    "auctions": 36,
     "bids_valid_next_week": 1,
     "query": "site:catawiki.com/en/l/ \"AR60090\" \"Final bid\" \"Sold\""
   },
@@ -55,7 +55,7 @@
   },
   {
     "sku": "AR60087",
-    "auctions": 28,
+    "auctions": 29,
     "bids_valid_next_week": 1,
     "query": "site:catawiki.com/en/l/ \"AR60087\" \"Final bid\" \"Sold\""
   },
@@ -67,19 +67,19 @@
   },
   {
     "sku": "DW00100883",
-    "auctions": 12,
+    "auctions": 13,
     "bids_valid_next_week": 0,
     "query": "site:catawiki.com/en/l/ \"DW00100883\" \"Final bid\" \"Sold\""
   },
   {
     "sku": "AR11708",
-    "auctions": 22,
+    "auctions": 23,
     "bids_valid_next_week": 0,
     "query": "site:catawiki.com/en/l/ \"AR11708\" \"Final bid\" \"Sold\""
   },
   {
     "sku": "80120-3NM-NIN",
-    "auctions": 23,
+    "auctions": 24,
     "bids_valid_next_week": 0,
     "query": "site:catawiki.com/en/l/ \"80120-3NM-NIN\" \"Final bid\" \"Sold\""
   },
@@ -133,19 +133,19 @@
   },
   {
     "sku": "AI6057-SSL20-330-2",
-    "auctions": 38,
+    "auctions": 39,
     "bids_valid_next_week": 3,
     "query": "site:catawiki.com/en/l/ \"AI6057-SSL20-330-2\" \"Final bid\" \"Sold\""
   },
   {
     "sku": "AI2008-2992Z-000-0",
-    "auctions": 36,
+    "auctions": 37,
     "bids_valid_next_week": 3,
     "query": "site:catawiki.com/en/l/ \"AI2008-2992Z-000-0\" \"Final bid\" \"Sold\""
   },
   {
     "sku": "AI2008-50050-300-0",
-    "auctions": 36,
+    "auctions": 37,
     "bids_valid_next_week": 4,
     "query": "site:catawiki.com/en/l/ \"AI2008-50050-300-0\" \"Final bid\" \"Sold\""
   }

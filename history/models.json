@@ -803,7 +803,17 @@
    "https://cdn.sweetspot.auction/p/025763/5bed2fef.webp"
   ]
  },
- "025767": null,
+ "025767": {
+  "brand": "Ice-Watch",
+  "name": "Power PW1 Black Beige",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/025767/686696fe.webp",
+   "https://cdn.sweetspot.auction/p/025767/b7dc86da.webp",
+   "https://cdn.sweetspot.auction/p/025767/848faa95.webp",
+   "https://cdn.sweetspot.auction/p/025767/62415029.webp",
+   "https://cdn.sweetspot.auction/p/025767/d22136a5.webp"
+  ]
+ },
  "025773": {
   "brand": "Ice-Watch",
   "name": "Ice Power PW1 White Turquoise Gold",
@@ -1451,7 +1461,16 @@
    "https://cdn.sweetspot.auction/p/10426-565-S/209850a2.webp"
   ]
  },
- "10729-765": null,
+ "10729-765": {
+  "brand": "Bering",
+  "name": "Keramik-Uhr",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/10729-765/670b5c12.webp",
+   "https://cdn.sweetspot.auction/p/10729-765/b6836e7f.webp",
+   "https://cdn.sweetspot.auction/p/10729-765/465ed3f5.webp",
+   "https://cdn.sweetspot.auction/p/10729-765/65620e27.webp"
+  ]
+ },
  "11022-064": {
   "brand": "Bering",
   "name": "Petite Mesh Minimalist 22 mm Uhr Roségold",
@@ -1940,7 +1959,16 @@
   ]
  },
  "16141-707": null,
- "17031-367": null,
+ "17031-367": {
+  "brand": "Bering",
+  "name": "Ultra Slim Watch",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/17031-367/293eb6f7.webp",
+   "https://cdn.sweetspot.auction/p/17031-367/c203a00a.webp",
+   "https://cdn.sweetspot.auction/p/17031-367/fed468b7.webp",
+   "https://cdn.sweetspot.auction/p/17031-367/ac5e8634.webp"
+  ]
+ },
  "17142-SA-TS-1-NK": {
   "brand": "Briston",
   "name": "Clubmaster Sport Chrono Schwarz Acetat",
@@ -2137,7 +2165,17 @@
    "https://cdn.sweetspot.auction/p/18940-707/6b125fa1.webp"
   ]
  },
- "19031-307": null,
+ "19031-307": {
+  "brand": "Bering",
+  "name": "Classic Watch Blau",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/19031-307/14400ab4.webp",
+   "https://cdn.sweetspot.auction/p/19031-307/7e983fe7.webp",
+   "https://cdn.sweetspot.auction/p/19031-307/15b62c44.webp",
+   "https://cdn.sweetspot.auction/p/19031-307/0d38c156.webp",
+   "https://cdn.sweetspot.auction/p/19031-307/f82f17b5.webp"
+  ]
+ },
  "19031-327": {
   "brand": "Bering",
   "name": "Classic Watch",
@@ -2170,8 +2208,28 @@
    "https://cdn.sweetspot.auction/p/19641-700/06dde5a1.webp"
   ]
  },
- "19641-730": null,
- "19742-707": null,
+ "19641-730": {
+  "brand": "Bering",
+  "name": "Classic Watch",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/19641-730/64bdaa06.webp",
+   "https://cdn.sweetspot.auction/p/19641-730/7eb31ce9.webp",
+   "https://cdn.sweetspot.auction/p/19641-730/a5eb81fe.webp",
+   "https://cdn.sweetspot.auction/p/19641-730/9f0f02a2.webp",
+   "https://cdn.sweetspot.auction/p/19641-730/35148fc9.webp"
+  ]
+ },
+ "19742-707": {
+  "brand": "Bering",
+  "name": "Classic Watch",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/19742-707/7eaacb9b.webp",
+   "https://cdn.sweetspot.auction/p/19742-707/a76969d3.webp",
+   "https://cdn.sweetspot.auction/p/19742-707/2c4c03bb.webp",
+   "https://cdn.sweetspot.auction/p/19742-707/9e5778c2.webp",
+   "https://cdn.sweetspot.auction/p/19742-707/232a37fb.webp"
+  ]
+ },
  "241639-PS-L-1-SB": {
   "brand": "Briston",
   "name": "Clubmaster Legend Petite Seconde Black",
@@ -5701,7 +5759,14 @@
    "https://cdn.sweetspot.auction/p/ES4317/c3023a26.webp"
   ]
  },
- "ES4318": null,
+ "ES4318": {
+  "brand": "Fossil",
+  "name": "Scarlette 33-mm-Dreizeiger-Datum-Roségoldton-Edelstahl",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/ES4318/5dea1bd6.webp",
+   "https://cdn.sweetspot.auction/p/ES4318/0d4fec61.webp"
+  ]
+ },
  "ES4319": null,
  "ES4433": null,
  "ES4502": {
@@ -5732,7 +5797,15 @@
    "https://cdn.sweetspot.auction/p/ES4699/90f6ed69.webp"
   ]
  },
- "ES4701": null,
+ "ES4701": {
+  "brand": "Fossil",
+  "name": "Carlie Mini 28mm Three-Hand Tan Leather",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/ES4701/4b473b3f.webp",
+   "https://cdn.sweetspot.auction/p/ES4701/28de0ea2.webp",
+   "https://cdn.sweetspot.auction/p/ES4701/64edd149.webp"
+  ]
+ },
  "ES4735": {
   "brand": "Fossil",
   "name": "Carlie Mini 28mm Three-Hand Goldton-Edelstahl",
@@ -6270,10 +6343,38 @@
    "https://cdn.sweetspot.auction/p/GRA-BRO-S21/613f1c68.webp"
   ]
  },
- "H-88664256": null,
- "H-88664302": null,
+ "H-88664256": {
+  "brand": "Esprit",
+  "name": "Bonny Uhr 32mm Silber Gehäuse",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-88664256/336e0dd1.webp",
+   "https://cdn.sweetspot.auction/p/H-88664256/f90d954c.webp",
+   "https://cdn.sweetspot.auction/p/H-88664256/381f02a2.webp",
+   "https://cdn.sweetspot.auction/p/H-88664256/34c00e77.webp"
+  ]
+ },
+ "H-88664302": {
+  "brand": "Esprit",
+  "name": "Marvelous Uhr Weißes Zifferblatt",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-88664302/3c850b29.webp",
+   "https://cdn.sweetspot.auction/p/H-88664302/8f9d8dc3.webp",
+   "https://cdn.sweetspot.auction/p/H-88664302/4a59a5a4.webp",
+   "https://cdn.sweetspot.auction/p/H-88664302/c1736b3b.webp",
+   "https://cdn.sweetspot.auction/p/H-88664302/555ee989.webp"
+  ]
+ },
  "H-88664361": null,
- "H-88664434": null,
+ "H-88664434": {
+  "brand": "Esprit",
+  "name": "Signature Uhr 34mm Graues Zifferblatt",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-88664434/14ab8c5c.webp",
+   "https://cdn.sweetspot.auction/p/H-88664434/3203e983.webp",
+   "https://cdn.sweetspot.auction/p/H-88664434/48b00434.webp",
+   "https://cdn.sweetspot.auction/p/H-88664434/12a06cd7.webp"
+  ]
+ },
  "H-88664507": null,
  "H-88664582": {
   "brand": "Esprit",
@@ -6308,7 +6409,16 @@
    "https://cdn.sweetspot.auction/p/H-88664752/e8d5878f.webp"
   ]
  },
- "H-88664884": null,
+ "H-88664884": {
+  "brand": "Esprit",
+  "name": "Holiday Uhr Grauziffer",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-88664884/fa27583b.webp",
+   "https://cdn.sweetspot.auction/p/H-88664884/6ea2969f.webp",
+   "https://cdn.sweetspot.auction/p/H-88664884/b3d2adb1.webp",
+   "https://cdn.sweetspot.auction/p/H-88664884/d67551b6.webp"
+  ]
+ },
  "H-88664914": {
   "brand": "Esprit",
   "name": "Color Uhr Schwarzes Zifferblatt",
@@ -6330,7 +6440,17 @@
    "https://cdn.sweetspot.auction/p/H-88664931/a9e2d519.webp"
   ]
  },
- "H-88664965": null,
+ "H-88664965": {
+  "brand": "Esprit",
+  "name": "Stately Uhr Graues Zifferblatt",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-88664965/bd74e724.webp",
+   "https://cdn.sweetspot.auction/p/H-88664965/fd3b4832.webp",
+   "https://cdn.sweetspot.auction/p/H-88664965/9b744183.webp",
+   "https://cdn.sweetspot.auction/p/H-88664965/261c66d7.webp",
+   "https://cdn.sweetspot.auction/p/H-88664965/bf4c6d95.webp"
+  ]
+ },
  "H-88665066": {
   "brand": "Esprit",
   "name": "Steady Uhr Silbernes Armband",
@@ -6540,7 +6660,16 @@
    "https://cdn.sweetspot.auction/p/H-89040213/8d4ea3b0.webp"
   ]
  },
- "H-89040345": null,
+ "H-89040345": {
+  "brand": "Esprit",
+  "name": "Edgy Uhr 36.6x23.1mm Grau Zifferblatt Silber Armband",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-89040345/b15188bf.webp",
+   "https://cdn.sweetspot.auction/p/H-89040345/a21cc941.webp",
+   "https://cdn.sweetspot.auction/p/H-89040345/cb2bf69d.webp",
+   "https://cdn.sweetspot.auction/p/H-89040345/a91521be.webp"
+  ]
+ },
  "H-89040388": {
   "brand": "Esprit",
   "name": "Elegance Uhr 36mm schwarzes Zifferblatt",
@@ -7752,7 +7881,17 @@
    "https://cdn.sweetspot.auction/p/MK7531/c1353856.webp"
   ]
  },
- "MK7532": null,
+ "MK7532": {
+  "brand": "Michael Kors",
+  "name": "Mini Bryant Pavé Zweifarbig",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/MK7532/13536ee7.webp",
+   "https://cdn.sweetspot.auction/p/MK7532/7c95aa8e.webp",
+   "https://cdn.sweetspot.auction/p/MK7532/4c2f56ac.webp",
+   "https://cdn.sweetspot.auction/p/MK7532/59639a60.webp",
+   "https://cdn.sweetspot.auction/p/MK7532/4e1a8dac.webp"
+  ]
+ },
  "MK7540": {
   "brand": "Michael Kors",
   "name": "Mini Bryant Pavé Logo Goldton",
