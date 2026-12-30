@@ -388,6 +388,7 @@ def collect():
     samples.append((now, meta["event"], meta["run"]))
     today = [x for x in samples if now - timedelta(hours=24) <= x[0] <= now]
     gaps = [(b[0]-a[0]).total_seconds() for a,b in zip(today, today[1:])]
+    dispatch_count = len({run for _, event, run in today if event == "workflow_dispatch" and run})
     scheduled = [x for x in today if x[1] == "schedule"]
     run_count = len({x[2] for x in scheduled if x[2]})
     md = ["# FlipLens · EUR market report", "", stamp + " · GitHub scan interval: " + gap_text, "",
@@ -400,7 +401,7 @@ def collect():
         trigger = f"[{trigger}]({link})"
     md += ["## GitHub scan history", "",
            f"Latest trigger: {trigger} · Sample {meta['sample']} · Target interval: 5 min", "",
-           f"Past 24h: **{len(today)} samples** · **{run_count} scheduled runs with recorded trigger** · {sum(v>420 for v in gaps)} gaps over 7 min", ""]
+           f"Past 24h: **{len(today)} samples** · **{dispatch_count} dispatch runs (timer or manual)** · **{run_count} scheduled runs (GitHub cron)** · {sum(v>420 for v in gaps)} gaps over 7 min", ""]
     if gaps:
         md.extend([f"Median interval {median(gaps)/60:.1f} min · Largest gap {max(gaps)/60:.1f} min", ""])
     md += [f"{tags['catalogue']} first-page quotes · {len(rows) - tags['catalogue']} net additions from brand pages · {len(shops)} new shop quotes from {len(attempted)} checks", ""]
@@ -458,7 +459,7 @@ def collect():
                                  {**{k:v[2] for k,v in cached.items()}, **links})]
     md[10:10] = google_info
     # One bounded follow-up after a missed slot or the first reading. Never self-dispatch.
-    if meta["sample"] == 1 and (gap is None or gap > 420):
+    if meta["event"] != "workflow_dispatch" and meta["sample"] == 1 and (gap is None or gap > 420):
         if os.environ.get("GITHUB_OUTPUT"):
             with open(os.environ["GITHUB_OUTPUT"], "a") as out:
                 print(f"follow_at={int(now.timestamp())+300}", file=out)
