@@ -380,7 +380,16 @@
    "https://cdn.sweetspot.auction/p/024774/a49971c8.webp"
   ]
  },
- "024984": null,
+ "024984": {
+  "brand": "Ice-Watch",
+  "name": "ICE Sunset Warm Taupe",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/024984/7e19710c.webp",
+   "https://cdn.sweetspot.auction/p/024984/b3387fe0.webp",
+   "https://cdn.sweetspot.auction/p/024984/8f7c1f48.webp",
+   "https://cdn.sweetspot.auction/p/024984/607c36a2.webp"
+  ]
+ },
  "024985": {
   "brand": "Ice-Watch",
   "name": "ICE sunset Almond Cappuccino",
@@ -447,8 +456,26 @@
    "https://cdn.sweetspot.auction/p/025251/b15ef95b.webp"
   ]
  },
- "025253": null,
- "025254": null,
+ "025253": {
+  "brand": "Ice-Watch",
+  "name": "Ice Champagne Soft Pink 37mm",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/025253/af1459b8.webp",
+   "https://cdn.sweetspot.auction/p/025253/509c29b1.webp",
+   "https://cdn.sweetspot.auction/p/025253/43d4e320.webp",
+   "https://cdn.sweetspot.auction/p/025253/0b2ad4f3.webp"
+  ]
+ },
+ "025254": {
+  "brand": "Ice-Watch",
+  "name": "Ice Champagne Olive Green 37mm",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/025254/e2f5896b.webp",
+   "https://cdn.sweetspot.auction/p/025254/0064790a.webp",
+   "https://cdn.sweetspot.auction/p/025254/099f3a15.webp",
+   "https://cdn.sweetspot.auction/p/025254/613e4c70.webp"
+  ]
+ },
  "025255": {
   "brand": "Ice-Watch",
   "name": "ICE champagne Cherry",
@@ -514,7 +541,17 @@
    "https://cdn.sweetspot.auction/p/025279/d87aa610.webp"
   ]
  },
- "025280": null,
+ "025280": {
+  "brand": "Ice-Watch",
+  "name": "Fit RT 3.0 Rose Gold Nude 40mm",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/025280/53709fa2.webp",
+   "https://cdn.sweetspot.auction/p/025280/71ddd076.webp",
+   "https://cdn.sweetspot.auction/p/025280/fa81bc2b.webp",
+   "https://cdn.sweetspot.auction/p/025280/a61483ae.webp",
+   "https://cdn.sweetspot.auction/p/025280/1fb9ae7b.webp"
+  ]
+ },
  "025285": {
   "brand": "Ice-Watch",
   "name": "Smart TKS 2.0 Gold Black Croco",
@@ -707,7 +744,17 @@
    "https://cdn.sweetspot.auction/p/025631/1541d2a4.webp"
   ]
  },
- "025632": null,
+ "025632": {
+  "brand": "Ice-Watch",
+  "name": "Bewatch Clear Timeless Blue",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/025632/4f6bd33d.webp",
+   "https://cdn.sweetspot.auction/p/025632/50fbe5ee.webp",
+   "https://cdn.sweetspot.auction/p/025632/874b9838.webp",
+   "https://cdn.sweetspot.auction/p/025632/550f3cf8.webp",
+   "https://cdn.sweetspot.auction/p/025632/3c676cff.webp"
+  ]
+ },
  "025633": {
   "brand": "Ice-Watch",
   "name": "Bewatch Clear Black Turquoise 41mm",
@@ -782,7 +829,16 @@
    "https://cdn.sweetspot.auction/p/025780/a6ce686b.webp"
   ]
  },
- "025781": null,
+ "025781": {
+  "brand": "Ice-Watch",
+  "name": "Power PW1 Transparent White Blue",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/025781/eee61ed5.webp",
+   "https://cdn.sweetspot.auction/p/025781/51f3d341.webp",
+   "https://cdn.sweetspot.auction/p/025781/b2806127.webp",
+   "https://cdn.sweetspot.auction/p/025781/66be0d9f.webp"
+  ]
+ },
  "025803": {
   "brand": "Ice-Watch",
   "name": "Smart 3.0 Silver Milanese",
@@ -847,7 +903,17 @@
    "https://cdn.sweetspot.auction/p/025893/accc7fd8.webp"
   ]
  },
- "025894": null,
+ "025894": {
+  "brand": "Ice-Watch",
+  "name": "ICE wild Black Gold Zebra",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/025894/ca003385.webp",
+   "https://cdn.sweetspot.auction/p/025894/be23ff2c.webp",
+   "https://cdn.sweetspot.auction/p/025894/f3938eb1.webp",
+   "https://cdn.sweetspot.auction/p/025894/0e73d122.webp",
+   "https://cdn.sweetspot.auction/p/025894/127cc929.webp"
+  ]
+ },
  "025928": {
   "brand": "Ice-Watch",
   "name": "ICE champagne Almond Cappuccino",
@@ -2835,8 +2901,26 @@
    "https://cdn.sweetspot.auction/p/5677497/343dc546.webp"
   ]
  },
- "5702849": null,
- "5705406": null,
+ "5702849": {
+  "brand": "Swarovski",
+  "name": "Matrix Tennis Chrono Uhr Lederarmband Beige Roségold",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/5702849/f3d8bf76.webp",
+   "https://cdn.sweetspot.auction/p/5702849/5fc67dd7.webp",
+   "https://cdn.sweetspot.auction/p/5702849/fe1ad070.webp",
+   "https://cdn.sweetspot.auction/p/5702849/5492d337.webp"
+  ]
+ },
+ "5705406": {
+  "brand": "Swarovski",
+  "name": "Matrix Pearl Bangle Armbanduhr Kristallarmband Weiß Roségold",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/5705406/180070cd.webp",
+   "https://cdn.sweetspot.auction/p/5705406/afdd099c.webp",
+   "https://cdn.sweetspot.auction/p/5705406/3c677d95.webp",
+   "https://cdn.sweetspot.auction/p/5705406/de869fd3.webp"
+  ]
+ },
  "5709816": {
   "brand": "Swarovski",
   "name": "Crystalline Bangle Uhr Metallarmband Grün Roségold",
@@ -5953,7 +6037,15 @@
   ]
  },
  "FS6011": null,
- "FS6012": null,
+ "FS6012": {
+  "brand": "Fossil",
+  "name": "Carraway 30mm Drei-Zeiger Braunes Lederarmband Uhr Braun",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/FS6012/d4931b50.webp",
+   "https://cdn.sweetspot.auction/p/FS6012/9a9039b5.webp",
+   "https://cdn.sweetspot.auction/p/FS6012/3bef4b0b.webp"
+  ]
+ },
  "FS6030": {
   "brand": "Fossil",
   "name": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -6011,7 +6103,16 @@
  "FS6154": null,
  "FS6155": null,
  "FS6156": null,
- "FS6159": null,
+ "FS6159": {
+  "brand": "Fossil",
+  "name": "Machine 44mm Chronograph Two-Tone Stainless Steel Watch",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/FS6159/3909ea6e.webp",
+   "https://cdn.sweetspot.auction/p/FS6159/520c3456.webp",
+   "https://cdn.sweetspot.auction/p/FS6159/4c8e4e14.webp",
+   "https://cdn.sweetspot.auction/p/FS6159/1cfe0ad7.webp"
+  ]
+ },
  "FS6163": {
   "brand": "Fossil",
   "name": "Neutra 44mm Chronograph Brown Leather",
@@ -6132,13 +6233,51 @@
  "H-88664434": null,
  "H-88664507": null,
  "H-88664582": null,
- "H-88664639": null,
- "H-88664752": null,
+ "H-88664639": {
+  "brand": "Esprit",
+  "name": "Brisk Uhr 40mm Weißes Armband Silbergehäuse",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-88664639/d9afad1b.webp",
+   "https://cdn.sweetspot.auction/p/H-88664639/3baf291f.webp",
+   "https://cdn.sweetspot.auction/p/H-88664639/2721b2fc.webp",
+   "https://cdn.sweetspot.auction/p/H-88664639/8c5032bd.webp",
+   "https://cdn.sweetspot.auction/p/H-88664639/e6b5c1c6.webp"
+  ]
+ },
+ "H-88664752": {
+  "brand": "Esprit",
+  "name": "Rare Chronograph weißes Zifferblatt",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-88664752/f638e3fa.webp",
+   "https://cdn.sweetspot.auction/p/H-88664752/5d2c01c2.webp",
+   "https://cdn.sweetspot.auction/p/H-88664752/89e8beac.webp",
+   "https://cdn.sweetspot.auction/p/H-88664752/96fcc86b.webp",
+   "https://cdn.sweetspot.auction/p/H-88664752/e8d5878f.webp"
+  ]
+ },
  "H-88664884": null,
  "H-88664914": null,
- "H-88664931": null,
+ "H-88664931": {
+  "brand": "Esprit",
+  "name": "Spruce Uhr 44mm Grau Zifferblatt",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-88664931/698c701b.webp",
+   "https://cdn.sweetspot.auction/p/H-88664931/54b0ccec.webp",
+   "https://cdn.sweetspot.auction/p/H-88664931/f16258db.webp",
+   "https://cdn.sweetspot.auction/p/H-88664931/a9e2d519.webp"
+  ]
+ },
  "H-88664965": null,
- "H-88665066": null,
+ "H-88665066": {
+  "brand": "Esprit",
+  "name": "Steady Uhr Silbernes Armband",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-88665066/591578ac.webp",
+   "https://cdn.sweetspot.auction/p/H-88665066/342f7ae1.webp",
+   "https://cdn.sweetspot.auction/p/H-88665066/883d8c5a.webp",
+   "https://cdn.sweetspot.auction/p/H-88665066/a5f920c2.webp"
+  ]
+ },
  "H-88769091": null,
  "H-88769317": null,
  "H-88769325": null,
@@ -6168,12 +6307,45 @@
    "https://cdn.sweetspot.auction/p/H-88867661/1461d8cb.webp"
   ]
  },
- "H-88867696": null,
- "H-88867718": null,
+ "H-88867696": {
+  "brand": "Esprit",
+  "name": "Stripes Uhr 36mm Silberzifferblatt",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-88867696/7737877e.webp",
+   "https://cdn.sweetspot.auction/p/H-88867696/68ff2009.webp",
+   "https://cdn.sweetspot.auction/p/H-88867696/fea61c8e.webp"
+  ]
+ },
+ "H-88867718": {
+  "brand": "Esprit",
+  "name": "Stripes Uhr 36mm Goldzifferblatt",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-88867718/a923ff71.webp",
+   "https://cdn.sweetspot.auction/p/H-88867718/6554a4b8.webp",
+   "https://cdn.sweetspot.auction/p/H-88867718/d70965d2.webp"
+  ]
+ },
  "H-88867734": null,
- "H-88870433": null,
+ "H-88870433": {
+  "brand": "Esprit",
+  "name": "Companion Chronograph 44mm Blauem Zifferblatt",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-88870433/ce245b61.webp",
+   "https://cdn.sweetspot.auction/p/H-88870433/0a7e8314.webp",
+   "https://cdn.sweetspot.auction/p/H-88870433/30fb820e.webp"
+  ]
+ },
  "H-88874994": null,
- "H-88875192": null,
+ "H-88875192": {
+  "brand": "Esprit",
+  "name": "Stripes Uhr 28,2mm grünes Zifferblatt",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-88875192/64d41b49.webp",
+   "https://cdn.sweetspot.auction/p/H-88875192/1d58d4fa.webp",
+   "https://cdn.sweetspot.auction/p/H-88875192/309d5c96.webp",
+   "https://cdn.sweetspot.auction/p/H-88875192/ce9e9a85.webp"
+  ]
+ },
  "H-88875206": null,
  "H-88875214": {
   "brand": "Esprit",
@@ -6185,8 +6357,24 @@
   ]
  },
  "H-88875249": null,
- "H-88875265": null,
- "H-88875273": null,
+ "H-88875265": {
+  "brand": "Esprit",
+  "name": "Sporty Uhr 44mm Grünes Zifferblatt",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-88875265/030efa10.webp",
+   "https://cdn.sweetspot.auction/p/H-88875265/ae34712a.webp",
+   "https://cdn.sweetspot.auction/p/H-88875265/e1cfe56d.webp"
+  ]
+ },
+ "H-88875273": {
+  "brand": "Esprit",
+  "name": "Sporty Uhr 44mm grauem Zifferblatt",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-88875273/99db5eea.webp",
+   "https://cdn.sweetspot.auction/p/H-88875273/bde17854.webp",
+   "https://cdn.sweetspot.auction/p/H-88875273/92dd908e.webp"
+  ]
+ },
  "H-88875303": {
   "brand": "Esprit",
   "name": "Pastels Uhr 38mm grünes Zifferblatt",
@@ -7254,7 +7442,15 @@
    "https://cdn.sweetspot.auction/p/MK4925/4333b268.webp"
   ]
  },
- "MK4926": null,
+ "MK4926": {
+  "brand": "Michael Kors",
+  "name": "Mini Lexington Pavé Roségold-Ton",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/MK4926/164f50d9.webp",
+   "https://cdn.sweetspot.auction/p/MK4926/b740371e.webp",
+   "https://cdn.sweetspot.auction/p/MK4926/be499a98.webp"
+  ]
+ },
  "MK4931": {
   "brand": "Michael Kors",
   "name": "Micro Georgie Goldfarbene",
@@ -7358,7 +7554,17 @@
    "https://cdn.sweetspot.auction/p/MK4980/385e7bd7.webp"
   ]
  },
- "MK4982": null,
+ "MK4982": {
+  "brand": "Michael Kors",
+  "name": "Mini Lexington Pave Goldfarbene",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/MK4982/48e82799.webp",
+   "https://cdn.sweetspot.auction/p/MK4982/1f233502.webp",
+   "https://cdn.sweetspot.auction/p/MK4982/f8d4e143.webp",
+   "https://cdn.sweetspot.auction/p/MK4982/cb8a875c.webp",
+   "https://cdn.sweetspot.auction/p/MK4982/abccf82d.webp"
+  ]
+ },
  "MK4986": {
   "brand": "Michael Kors",
   "name": "Petite Lexington Green Dial",
@@ -7752,7 +7958,17 @@
    "https://cdn.sweetspot.auction/p/PH-W-2026/c7424cb4.webp"
   ]
  },
- "PH-W-2027": null,
+ "PH-W-2027": {
+  "brand": "Paul Hewitt",
+  "name": "Petite Tortue Weiß",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/PH-W-2027/8b248eb6.webp",
+   "https://cdn.sweetspot.auction/p/PH-W-2027/38edd0df.webp",
+   "https://cdn.sweetspot.auction/p/PH-W-2027/b7293a50.webp",
+   "https://cdn.sweetspot.auction/p/PH-W-2027/e7b80a49.webp",
+   "https://cdn.sweetspot.auction/p/PH-W-2027/b2ab2a9a.webp"
+  ]
+ },
  "PH-W-2028": {
   "brand": "Paul Hewitt",
   "name": "Petite Tortue Schwarz",
@@ -9280,7 +9496,16 @@
    "https://cdn.sweetspot.auction/p/VT-31MM-SB/352482b9.webp"
   ]
  },
- "VT-31MM-ST": null,
+ "VT-31MM-ST": {
+  "brand": "Valuchi",
+  "name": "Signature Silber Tiffany Blau",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/VT-31MM-ST/bef9fd48.webp",
+   "https://cdn.sweetspot.auction/p/VT-31MM-ST/16497734.webp",
+   "https://cdn.sweetspot.auction/p/VT-31MM-ST/7a1840c7.webp",
+   "https://cdn.sweetspot.auction/p/VT-31MM-ST/51f64d1d.webp"
+  ]
+ },
  "VT-31MM-YB": {
   "brand": "Valuchi",
   "name": "Signature Gelbgold Schwarz",
