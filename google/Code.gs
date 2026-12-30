@@ -56,7 +56,9 @@ function sampleWatches() {
     }
     store.setProperty('watch_' + now, encoded);
     console.log(rows.length + ' public EUR quotes at ' + new Date(now).toISOString());
-  } finally { lock.releaseLock(); }
+  } finally {
+    try { dispatchFlipLens_(); } finally { lock.releaseLock(); }
+  }
 }
 
 // Optional read-only feed. No visitor can start a scan or supply a URL.
@@ -66,4 +68,23 @@ function doGet() {
     .map(k => [Number(k.slice(6)), properties[k]]);
   return ContentService.createTextOutput(JSON.stringify({version:1,samples:samples}))
     .setMimeType(ContentService.MimeType.JSON);
+}
+
+// Only the timer can dispatch. The public feed returns watch_* samples only.
+function dispatchFlipLens_() {
+  const store = PropertiesService.getScriptProperties();
+  const token = (store.getProperty('FLIPLENS_TOKEN') || '').trim();
+  if (!token || Date.now() - Number(store.getProperty('lastDispatch') || 0) < 240000) return;
+  try {
+    const response = UrlFetchApp.fetch('https://api.github.com/repos/Zi3ik/FlipLens/actions/workflows/flip.yml/dispatches', {
+      method: 'post', contentType: 'application/json', payload: JSON.stringify({ref:'main'}),
+      headers: {Authorization:'Bearer ' + token, Accept:'application/vnd.github+json'},
+      followRedirects:false, muteHttpExceptions:true
+    });
+    const status = response.getResponseCode();
+    if (status >= 200 && status < 300) {
+      store.setProperty('lastDispatch', String(Date.now()));
+      console.log('FlipLens dispatch accepted HTTP ' + status);
+    } else console.error('FlipLens dispatch HTTP ' + status);
+  } catch (_) { console.error('FlipLens dispatch failed. Sample retained.'); }
 }
