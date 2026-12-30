@@ -49,3 +49,11 @@ class Patterns(unittest.TestCase):
         stats = behavior.summarize(lots,{},now)["X"]
         self.assertEqual(stats["series"],[[3600,997],[50,None]])
         self.assertEqual((stats["n"],stats["count"],stats["mean"]),(1,2,9.97))
+
+    def test_simultaneous_lots_with_mixed_status(self):
+        epoch = int(now.timestamp())
+        lots = {k:dict(sku="X",first=epoch-50,last=epoch-30,low=999,end=end)
+                for k,end in [("a",epoch+90),("b",epoch-10)]}
+        stats = behavior.summarize(lots,{},now)["X"]
+        self.assertEqual(stats["series"],[[50,None],[50,999]])
+        self.assertEqual(stats["mean"],9.99)

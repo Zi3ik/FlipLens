@@ -90,7 +90,7 @@ def summarize(lots, saved, now):
         groups[l["sku"]].append((l["first"],l["low"] if ready else None,l["last"]>l["first"]))
     models={}
     for sku,rows in sorted(groups.items()):
-        rows.sort()
+        rows.sort(key=lambda row: row[0])
         lows = [v for _,v,_ in rows if v is not None]
         times = sorted(duration[sku])
         stats = dict(count=len(rows),n=len(lows),repeat=sum(r[2] for r in rows),
