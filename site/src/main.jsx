@@ -1,3 +1,4 @@
+import Charts from './Charts.jsx'
 import {Gallery,Alerts,Follow,useModels,useAlerts,matches,titleOf} from './watches.jsx'
 import {Bell} from 'lucide-react'
 import {validOffers,readStatus,catalogue,estimate,evidence,rank, readBuffer, countdown} from './tracking.js'
@@ -53,6 +54,7 @@ function Patterns({lot,data,clock}){
  return <div className="scenario w-full">
  <a href={repo+'/blob/main/history/BEHAVIOR.md'} target="_blank" rel="noreferrer" className="text-sm font-medium">Auction patterns · 24h ↗</a>
  {!s||age>1800000?<small>{data?(age>1800000?'Update overdue. Check the report.':'No recent records for this watch.'):'Waiting for market data…'}</small>:<>
+ {s.series?.length>0&&<Charts key={lot.auction} lot={lot} summary={s} stamp={data.time}/>}
  <small>{s.count} auctions seen {s.gap!=null?'· Median gap '+fmt(s.gap):''}</small>
  {s.n>=5&&delta!=null?<><strong className={delta<0?'plus':''}>{lot.approx!=null?'Estimated price':'Last ask'} · {Math.abs(delta)<0.05?'At median':Math.abs(delta).toFixed(1)+'% '+(delta<0?'below':'above')+' typical low'}</strong>
  <small>Median {money(s.median)} · Average {money(s.mean)} · Lowest {money(s.low)}</small>
@@ -276,7 +278,7 @@ function App(){
  function run(row){if(row?.[6]){go('snapshot',row[6])}else row?.[4]()}
  useEffect(()=>{
  function handle(e){
- if(viewer||alerts.open)return
+ if(viewer||alerts.open||document.querySelector('.charts[open]'))return
  if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();go('main',null,true);return}
  if(e.key==='Escape'){toggle(false);if(view==='main'&&!q)input.current?.blur();else back();return}
  if(document.activeElement!==input.current||!filtered.length)return

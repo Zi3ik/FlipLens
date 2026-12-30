@@ -136,3 +136,37 @@ body:has(.alerts[open]){overflow:hidden}
 .watchname{display:block;text-overflow:ellipsis;overflow:hidden}
 @media(max-width:799px){.timehint{display:none}.watchname{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow-wrap:anywhere}.lot .truncate small{margin-top:3px}.search input{font-size:16px}.brandfilter svg{flex-shrink:0}}
 @media(max-width:380px){.modes{font-size:11px;gap:0}.modes button{padding:6px 5px}.brandfilter{max-width:60px}.watchrow .status{font-size:9px}.watchrow .amt{max-width:69px}.alertbtn{gap:3px}}
+.chartLink,.chartTabs,.chartTabs button,.chartHead,.reading,.chartStats{display:flex;align-items:center}
+.chartLink{justify-self:center;gap:8px;font-size:12px;color:#ffaba6;background:#ff63630c;border:1px solid #ff857c26;border-radius:12px;padding:6px 12px;margin:4px 0}
+.chartLink svg:nth-child(2){color:#ff736b;margin-left:10px}
+.chartLink:hover{background:#ff63631c}
+body:has(.charts[open]){overflow:hidden}
+.charts{margin:auto;width:min(620px,95vw);max-height:92dvh;border-radius:23px;background:#141519;color:#f5f5f8;border:1px solid #ffffff20;box-shadow:0 28px 100px #000c,inset 0 1px #ffffff20;text-align:left;overflow:auto;overscroll-behavior:contain}
+.charts[open]{animation:show .23s ease-out}
+.charts::backdrop{background:#050508bc;backdrop-filter:blur(13px)}
+.chartBody{padding:26px;background:radial-gradient(ellipse at 30% -25%,color-mix(in srgb,var(--ink) 13%,transparent),transparent 58%)}
+.chartHead,.reading{justify-content:space-between;gap:12px}
+.chartHead span,.plot text,.chartFoot,.reading span{font:11px Jet;color:#a6a6b0;fill:#9d9faa}
+.chartHead span{letter-spacing:.07em;color:var(--ink)}
+.chartHead h2{margin-top:5px;font-size:21px;line-height:1.24;overflow-wrap:anywhere}
+.chartHead button{padding:8px;background:#ffffff0b;border-radius:50%;align-self:start}
+.chartStats{margin:22px 0 18px;font-size:12px;color:#aaaab4}
+.chartStats>div{flex:1;padding-left:18px;border-left:var(--line)}
+.chartStats>div:first-child{padding:0;border:0}
+.chartStats strong{display:block;color:white;font-size:21px;font-weight:550;letter-spacing:-.03em;margin-top:3px;font-variant-numeric:tabular-nums}
+.chartTabs{gap:4px;padding:4px;border-radius:13px;background:#06070a80;border:var(--line)}
+.chartTabs button{flex:1;justify-content:center;gap:7px;padding:9px 0;border-radius:9px;color:#b9bac4;font-size:13px}
+.chartTabs [aria-pressed=true]{color:var(--ink);box-shadow:inset 0 1px #ffffff17;background:#ffffff0e}
+.plot{margin:18px 0;color:var(--ink);min-width:0}
+.plot svg{display:block;touch-action:pan-y;cursor:crosshair;outline-offset:3px}
+.plot svg:focus-visible{outline:1px solid var(--ink)}
+.reading{min-height:32px;margin-bottom:8px}
+.reading strong{font:600 19px Inter;letter-spacing:-.025em;font-variant-numeric:tabular-nums}
+.plot p,.chartFoot{color:#a7a9b5;font-size:12px;line-height:1.55}
+.plot .noData{padding:60px 10px;text-align:center}
+.chartFoot{border-top:var(--line);padding-top:13px;font:11px/1.65 Jet}
+@media(max-width:550px){
+.chartBody{padding:16px}.chartTabs button{font-size:11px;gap:0}.chartTabs button svg{display:none}
+.chartStats strong{font-size:clamp(14px,4.2vw,20px)}.chartStats>div{padding-left:9px}.chartStats{font-size:11px}
+.chartHead h2{font-size:18px}.reading span,.plot text,.chartFoot{font-size:10px}.reading strong{font-size:16px}
+}
