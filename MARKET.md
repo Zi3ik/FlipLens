@@ -1,38 +1,37 @@
 # FlipLens · EUR market report
 
-2026-12-30 22:45:42 CET · GitHub scan interval: 4m 54s
+2026-12-30 22:50:40 CET · GitHub scan interval: 4m 57s
 
-81 auction quotes · 29 retail matches · 65 snapshots over 30 days
+80 auction quotes · 25 retail matches · 66 snapshots over 30 days
 
-[24-hour review](history/REVIEW.md) · 14891 unique auctions · 9992 seen only by Google · 534 positive scenarios among 3061 matches at 80% of retail
+[24-hour review](history/REVIEW.md) · 15126 unique auctions · 10147 seen only by Google · 545 positive scenarios among 3112 matches at 80% of retail
 
-[Catawiki results](history/RESULTS.md) · 47 historical final bids · 8 models with 3+ usable results · 0 positive scenarios among 209 comparable auctions
+[Catawiki results](history/RESULTS.md) · 47 historical final bids · 8 models with 3+ usable results · 0 positive scenarios among 211 comparable auctions
 
 [Model coverage and search links](history/LOOKUP.md) · 239/1090 models priced · 386 with product links · 20.6% of lots with a retail reference · Retail references only
 
 ## Google backup
 
-[First-page archive](history/google-2026-12-30.jsonl) · 5 newly imported · 179 buffered · Latest at 2026-12-30 21:45:19 UTC
+[First-page archive](history/google-2026-12-30.jsonl) · 5 newly imported · 178 buffered · Latest at 2026-12-30 21:50:19 UTC
 
 Median interval 1.0 min · Largest gap 1.0 min
 
-**81 new** · 0 seen again · 0 lower · 82 missing · 0 explicit closes
+**80 new** · 0 seen again · 0 lower · 81 missing · 0 explicit closes
 
 Sampled asking prices. Disappearance does not confirm a sale or a closing price.
 
 ## GitHub scan history
 
-Latest trigger: [workflow_dispatch](https://github.com/Zi3ik/FlipLens/actions/runs/52846354619) · Sample 1 · Target interval: 5 min
+Latest trigger: [workflow_dispatch](https://github.com/Zi3ik/FlipLens/actions/runs/52847135597) · Sample 1 · Target interval: 5 min
 
-Past 24h: **65 samples** · **46 dispatch runs (timer or manual)** · **0 scheduled runs (GitHub cron)** · 7 gaps over 7 min
+Past 24h: **66 samples** · **47 dispatch runs (timer or manual)** · **0 scheduled runs (GitHub cron)** · 7 gaps over 7 min
 
 Median interval 5.0 min · Largest gap 456.7 min
 
-52 first-page quotes · 29 net additions from brand pages · 0 new shop quotes from 10 checks
+52 first-page quotes · 28 net additions from brand pages · 12 new shop quotes from 17 checks
 
 5 older samples have no trigger metadata and are excluded from the scheduled run count.
 
-> No matching retail quotes.
 
 ## Auction snapshot
 
@@ -40,176 +39,174 @@ Break-even covers the ask, €18 costs and a 14% resale fee. Retail scenario ass
 
 | Reference | Ask € | Change € | List € | Previous median € | Shop € | Break-even sale € | Retail scenario € | Bid scenario € |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| [FS6108](https://sweetspot.auction/de/auctions/01a2c8e3-4b31-7b80-8cbf-4450deeddff5) | 103.94 | new | 189.00 | 139.57 | 189.00† | 141.80 | 8.09 | — |
-| [DW00100803](https://sweetspot.auction/de/auctions/01a2c8e3-831e-7360-841a-12387fa2b0e9) | 100.82 | new | 179.00 | — | 170.05† | 138.17 | -1.83 | — |
-| [DW00100556](https://sweetspot.auction/de/auctions/01a2c8e3-f9d6-7973-a4f6-3871e751ee94) | 106.64 | new | 165.00 | 84.62 | 165.00† | 144.94 | -11.12 | — |
-| [FS5965](https://sweetspot.auction/de/auctions/01a2c8e4-135a-7bb0-a2a7-05f41d6f0ca1) | 120.49 | new | 179.00 | 130.07 | 170.05† | 161.04 | -21.50 | — |
-| [AR11572](https://sweetspot.auction/de/auctions/01a2c8e4-7672-7653-9e4d-52283490d770) | 148.40 | new | 199.00 | 165.89 | 199.00† | 193.49 | -29.49 | — |
-| [FS5453](https://sweetspot.auction/de/auctions/01a2c8e3-7e36-7111-b44f-fd0f1541dffb) | 98.64 | new | 169.00 | 115.67 | 120.41† | 135.63 | -33.80 | — |
-| [ES5388](https://sweetspot.auction/de/auctions/01a2c8e4-c105-71c0-84b2-58a708a8c85b) | 125.30 | new | 159.00 | 114.43 | 159.00† | 166.63 | -33.91 | — |
-| [MK4826](https://sweetspot.auction/de/auctions/01a2c8e4-69b1-7f73-b9a9-64aeccc3cf48) | 210.96 | new | 279.00 | 233.43 | 267.65† | 266.24 | -44.82 | — |
-| [10426-398-S](https://sweetspot.auction/de/auctions/01a2c8e3-7a47-7b62-9aae-549c477547ed) | 115.42 | new | 199.00 | — | 128.59† | 155.14 | -44.95 | — |
-| [CA4714-55E](https://sweetspot.auction/de/auctions/01a2c8e3-ac54-7682-9a57-b7e32c2db417) | 197.02 | new | 269.00 | 226.39 | 229.00† | 250.03 | -57.47 | — |
-| [MK4843](https://sweetspot.auction/de/auctions/01a2c8e5-1379-7ce1-b9dd-1d264528fdaa) | 212.17 | new | 249.00 | 200.82 | 249.00† | 267.64 | -58.86 | — |
-| [AX2701](https://sweetspot.auction/de/auctions/01a2c8e5-5051-75a3-98eb-5135ecd2855b) | 173.97 | new | 199.00 | 170.66 | 188.10† | 223.23 | -62.56 | — |
-| [FS6106](https://sweetspot.auction/de/auctions/01a2c8e4-90ef-7f50-a21c-3e6e5ffc7a4e) | 151.24 | new | 200.00 | 166.39 | 154.45† | 196.80 | -62.98 | — |
-| [MK9154](https://sweetspot.auction/de/auctions/01a2c8e3-d299-7701-8788-a904cfdc70a4) | 206.92 | new | 299.00 | 227.84 | 233.22† | 261.54 | -64.46 | — |
-| [FS5380](https://sweetspot.auction/de/auctions/01a2c8e5-08aa-7532-ba8a-d1d72cffca77) | 141.19 | new | 169.00 | 149.00 | 120.68† | 185.11 | -76.16 | — |
-| [FS5384](https://sweetspot.auction/de/auctions/01a2c8e4-d895-7082-8922-b3d090014ba9) | 151.88 | new | 189.00 | 121.96 | 132.89† | 197.54 | -78.45 | — |
-| [AX1720](https://sweetspot.auction/de/auctions/01a2c8e5-dab1-7021-a043-f5a9785f01f1) | 228.45 | new | 239.00 | 218.46 | 239.00† | 286.57 | -82.02 | — |
-| [MK4965](https://sweetspot.auction/de/auctions/01a2c8e5-290f-7500-b4bd-51699c636b66) | 163.35 | new | 189.00 | 132.08 | 130.68† | 210.88 | -91.44 | — |
-| [AR11310](https://sweetspot.auction/de/auctions/01a2c8e4-a783-7a81-b7dc-e390046fc050) | 177.40 | new | 229.00 | 198.03 | 150.89† | 227.21 | -91.59 | — |
-| [AX4186](https://sweetspot.auction/de/auctions/01a2c8e5-a6af-7e00-b7c6-051fb1b59c0b) | 184.11 | new | 199.00 | 160.28 | 158.00† | 235.02 | -93.41 | — |
-| [MK4920](https://sweetspot.auction/de/auctions/01a2c8e5-5e14-7ad0-b190-b1754557a275) | 169.01 | new | 189.00 | 141.57 | 135.20† | 217.46 | -93.99 | — |
-| [AR11695](https://sweetspot.auction/de/auctions/01a2c8e4-407e-7db1-b0bd-890b2041c289) | 270.57 | new | 379.00 | 288.16 | 280.02† | 335.55 | -95.92 | — |
-| [ME3172](https://sweetspot.auction/de/auctions/01a2c8e4-8a12-7673-aa34-d2c7786a0087) | 217.24 | new | 289.00 | 238.44 | 193.48† | 273.54 | -102.13 | — |
-| [MK4931](https://sweetspot.auction/de/auctions/01a2c8e4-d0ba-77e2-9308-6afac7b44b0b) | 227.21 | new | 279.00 | 229.38 | 201.56† | 285.13 | -106.54 | — |
-| [AR11707](https://sweetspot.auction/de/auctions/01a2c8e5-8f24-7823-97df-6ea401cfd7a4) | 236.03 | new | 259.00 | 212.08 | 170.49† | 295.39 | -136.73 | — |
-| [DZ4308](https://sweetspot.auction/de/auctions/01a2c8e5-7b84-71e0-9089-85eed64412e1) | 260.21 | new | 289.00 | 220.88 | 185.09† | 323.50 | -150.87 | — |
-| [MK8344](https://sweetspot.auction/de/auctions/01a2c8e6-0eb2-73d0-9f8f-b4bf749ba9c1) | 327.04 | new | 329.00 | 256.20 | 234.77† | 401.21 | -183.52 | — |
-| [AR60088](https://sweetspot.auction/de/auctions/01a2c8e5-2427-7a32-90b4-166c3828bc1e) | 414.77 | new | 489.00 | 390.10 | 350.22† | 503.23 | -191.82 | — |
-| [AR11741](https://sweetspot.auction/de/auctions/01a2c8e6-0bc0-7ca3-bbac-e4ff7ce9090b) | 373.24 | new | 379.00 | 305.25 | 280.02† | 454.94 | -198.59 | — |
-| [022570](https://sweetspot.auction/de/auctions/01a2c8e3-ec1b-7d82-8af0-2f1afb2d0dc0) | 53.87 | new | 79.00 | 45.50 | — | 83.57 | — | — |
-| [024521](https://sweetspot.auction/de/auctions/01a2c8e3-ba11-7542-9a1f-421f88cf1086) | 64.47 | new | 99.00 | — | — | 95.90 | — | — |
-| [DW00100220](https://sweetspot.auction/de/auctions/01a2c8e2-fabe-76d1-80f1-eedb0fe9fbfd) | 67.84 | new | 145.00 | — | — | 99.82 | — | — |
-| [SO31W103](https://sweetspot.auction/de/auctions/01a2c8e3-3a87-73e1-9609-23ec699dec0e) | 73.41 | new | 100.00 | — | — | 106.30 | — | — |
-| [H-88875362](https://sweetspot.auction/de/auctions/01a2c8e3-5dd4-7463-971e-ac298f1d466b) | 76.80 | new | 170.00 | 75.76 | — | 110.24 | — | — |
-| [1-2002U](https://sweetspot.auction/de/auctions/01a2c8e3-99b1-7041-86d1-4b4908d77b57) | 85.23 | new | 149.00 | 82.66 | — | 120.04 | — | — |
-| [25200040](https://sweetspot.auction/de/auctions/01a2c8e3-048d-74c2-bc1b-0cc9479dc258) | 94.03 | new | 179.00 | 115.48 | — | 130.27 | — | — |
-| [50-4Q](https://sweetspot.auction/de/auctions/01a2c8e3-ccb7-7fb1-9ed4-3ad310735a88) | 108.88 | new | 179.00 | 104.41 | — | 147.54 | — | — |
-| [LJ-BFST-31V2-WGW](https://sweetspot.auction/de/auctions/01a2c8e3-3b82-7033-be5f-842028268c91) | 124.52 | new | 235.00 | 123.62 | — | 165.73 | — | — |
-| [14539-307](https://sweetspot.auction/de/auctions/01a2c8e3-f1fe-7743-917e-8258cdef89bb) | 124.63 | new | 189.00 | — | — | 165.85 | — | — |
-| [NX40-BF-GGW](https://sweetspot.auction/de/auctions/01a2c8e3-a380-7d51-aa6f-b872aede79c7) | 125.42 | new | 209.00 | 112.26 | — | 166.77 | — | — |
-| [25100002](https://sweetspot.auction/de/auctions/01a2c8e3-ed16-73c2-93f2-9d474812cbfa) | 127.06 | new | 189.00 | — | — | 168.68 | — | — |
-| [1-2058D](https://sweetspot.auction/de/auctions/01a2c8e3-fcc7-7bf3-a132-b8b7f26e996d) | 127.85 | new | 199.00 | 121.25 | — | 169.60 | — | — |
-| [25200487](https://sweetspot.auction/de/auctions/01a2c8e3-a189-74e3-ad4d-b95f28ede208) | 136.77 | new | 219.00 | 135.84 | — | 179.97 | — | — |
-| [VT-31MM-YB](https://sweetspot.auction/de/auctions/01a2c8e3-62bd-7ec1-bd51-12ad3f9be17d) | 148.69 | new | 279.00 | 165.01 | — | 193.83 | — | — |
-| [17536-PRA-T-2-NT](https://sweetspot.auction/de/auctions/01a2c8e3-3890-79b2-a7a4-a1ae8e7d15bb) | 150.01 | new | 260.00 | — | — | 195.37 | — | — |
-| [JC1L270M0065](https://sweetspot.auction/de/auctions/01a2c8e3-90dc-7b62-8cff-5b848251b528) | 152.11 | new | 239.00 | — | — | 197.81 | — | — |
-| [VT-EXP-RG](https://sweetspot.auction/de/auctions/01a2c8e3-019c-73c2-b48d-14701db01578) | 152.61 | new | 329.00 | — | — | 198.39 | — | — |
-| [JC1L185M0025](https://sweetspot.auction/de/auctions/01a2c8e3-5ae3-7cb1-bb9c-1a19c7c6483e) | 180.69 | new | 299.00 | — | — | 231.04 | — | — |
-| [AR11729](https://sweetspot.auction/de/auctions/01a2c8e3-1b20-7392-b6f6-6466251f339d) | 187.64 | new | 329.00 | 245.18 | — | 239.12 | — | — |
-| [MK4964](https://sweetspot.auction/de/auctions/01a2c8e6-1398-7f11-a08f-df8a2cf49a58) | 188.40 | new | 189.00 | 166.02 | — | 240.00 | — | — |
-| [DZ4686](https://sweetspot.auction/de/auctions/01a2c8e4-135a-7bb0-a2a7-05d3ec55d983) | 189.16 | new | 289.00 | 222.57 | — | 240.89 | — | — |
-| [VT-DAM-SI](https://sweetspot.auction/de/auctions/01a2c8e3-f1fe-7743-917e-826676f0de13) | 189.81 | new | 299.00 | 149.15 | — | 241.64 | — | — |
-| [DZ4669](https://sweetspot.auction/de/auctions/01a2c8e3-e151-7053-908b-8ac9baa45934) | 190.77 | new | 299.00 | 226.41 | — | 242.76 | — | — |
-| [EM1100-84D](https://sweetspot.auction/de/auctions/01a2c8e3-62bd-7ec1-bd51-129247ea5773) | 194.93 | new | 279.00 | 210.06 | — | 247.60 | — | — |
-| [SBLU-SILM-Y08](https://sweetspot.auction/de/auctions/01a2c8e2-f6d0-7d62-9909-df07fa4794bc) | 199.06 | new | 405.00 | 206.13 | — | 252.40 | — | — |
-| [D1-SQBL03](https://sweetspot.auction/de/auctions/01a2c8e3-8807-7be1-884f-2ee85d05da05) | 215.55 | new | 375.00 | 233.44 | — | 271.57 | — | — |
-| [VS110](https://sweetspot.auction/de/auctions/01a2c8e1-b4f2-7c40-b067-336c47e8677f) | 215.72 | new | 499.00 | 300.82 | — | 271.77 | — | — |
-| [NJ0151-88L](https://sweetspot.auction/de/auctions/01a2c8e4-211a-7041-b307-eb70af524cd3) | 226.51 | new | 299.00 | 242.95 | — | 284.32 | — | — |
-| [D1-SQBJ11](https://sweetspot.auction/de/auctions/01a2c8e3-da73-77b3-9496-4d4b8fe7b5ad) | 236.76 | new | 375.00 | 218.17 | — | 296.24 | — | — |
-| [17142-SA-TS-1-NK](https://sweetspot.auction/de/auctions/01a2c8e3-dd64-7211-9098-180dff43afbf) | 236.85 | new | 350.00 | 210.49 | — | 296.34 | — | — |
-| [C034-455-16-087-01](https://sweetspot.auction/de/auctions/01a2c8e2-ec07-76f3-b224-322172361c2a) | 247.57 | new | 480.00 | 274.68 | — | 308.81 | — | — |
-| [96B404](https://sweetspot.auction/de/auctions/01a2c8e3-bc08-71d2-b0ff-39f7c4487538) | 251.12 | new | 390.00 | 234.27 | — | 312.94 | — | — |
-| [SVS102](https://sweetspot.auction/de/auctions/01a2c8e2-c3cd-7911-9ddf-f042f902c68a) | 251.91 | new | 439.00 | 228.49 | — | 313.85 | — | — |
-| [DZ4627](https://sweetspot.auction/de/auctions/01a2c8e5-3dab-7a41-91df-79c8d64c9991) | 256.59 | new | 299.00 | 227.03 | — | 319.30 | — | — |
-| [CE4108](https://sweetspot.auction/de/auctions/01a2c8e2-51f4-7c63-8632-debae82423a6) | 256.66 | new | 499.00 | 283.08 | — | 319.38 | — | — |
-| [AR11727](https://sweetspot.auction/de/auctions/01a2c8e5-75a1-7dc3-b458-3c58bf4e778f) | 259.02 | new | 289.00 | 218.37 | — | 322.12 | — | — |
-| [AR60092](https://sweetspot.auction/de/auctions/01a2c8e3-ed16-73c2-93f2-9d35379af37c) | 270.03 | new | 389.00 | 306.74 | — | 334.92 | — | — |
-| [96L305](https://sweetspot.auction/de/auctions/01a2c8e3-f9d6-7973-a4f6-385b7b199e55) | 341.34 | new | 500.00 | 304.96 | — | 417.84 | — | — |
-| [NH7530-52L](https://sweetspot.auction/de/auctions/01a2c8e4-5807-7ad3-ba78-2a620abad213) | 367.11 | new | 469.00 | 379.77 | — | 447.81 | — | — |
-| [25639-PS-L-15-LANV](https://sweetspot.auction/de/auctions/01a2c8e3-ac54-7682-9a57-b815ba5750ca) | 368.81 | new | 570.00 | 363.00 | — | 449.78 | — | — |
-| [M024-307-16-046-00](https://sweetspot.auction/de/auctions/01a2c8e2-dd4f-7973-b336-962b01c953e9) | 417.60 | new | 880.00 | 508.97 | — | 506.52 | — | — |
-| [NH7531-50E](https://sweetspot.auction/de/auctions/01a2c8e5-5343-7911-a0fb-e3a9b980497f) | 421.17 | new | 469.00 | 404.07 | — | 510.67 | — | — |
-| [AI2008-04010-400-J](https://sweetspot.auction/de/auctions/01a2c8e3-b624-7613-af27-d8b5841493ed) | 446.20 | new | 850.00 | 452.51 | — | 539.77 | — | — |
-| [261936-SA-T-10-SB](https://sweetspot.auction/de/auctions/01a2c8e3-7756-7523-95e3-83f56a6fdbe1) | 562.69 | new | 915.00 | 581.92 | — | 675.23 | — | — |
-| [53100-3M-NAND](https://sweetspot.auction/de/auctions/01a2c8e3-57f2-7c81-8c27-b46d5d03f2c6) | 572.54 | new | 1090.00 | 587.43 | — | 686.68 | — | — |
-| [M022-207-11-056-10](https://sweetspot.auction/de/auctions/01a2c8e3-e442-78c3-b10f-1494ac274305) | 701.33 | new | 1080.00 | 662.96 | — | 836.44 | — | — |
-| [VE6F00623](https://sweetspot.auction/de/auctions/01a2c8e3-425f-7aa3-8fbc-7740747f47c0) | 845.91 | new | 1590.00 | 956.35 | — | 1004.55 | — | — |
-| [SF-P1C-06](https://sweetspot.auction/de/auctions/01a2c8e3-2ad4-71a1-ae37-401f878679d2) | 849.98 | new | 1419.00 | 820.37 | — | 1009.28 | — | — |
-| [80120-3NM-BUIDN](https://sweetspot.auction/de/auctions/01a2c8e3-ea24-75c2-bbd0-8f884051bba5) | 959.56 | new | 1525.00 | 827.08 | — | 1136.70 | — | — |
-| [SF-P1C-05](https://sweetspot.auction/de/auctions/01a2c8e4-01b1-7133-ba0d-76d1a053345f) | 1014.32 | new | 1409.00 | 868.63 | — | 1200.38 | — | — |
-| [80801-3NRM-NIR](https://sweetspot.auction/de/auctions/01a2c8e3-841a-7bb3-9239-ad4a3af1faa5) | 1052.09 | new | 1890.00 | 1017.56 | — | 1244.30 | — | — |
+| [MK4986](https://sweetspot.auction/de/auctions/01a2c8e8-f1b5-79d3-9185-719b935c7be7) | 134.87 | new | 179.00 | 131.61 | 249.00† | 177.76 | 18.44 | — |
+| [DW00100805](https://sweetspot.auction/de/auctions/01a2c8e8-2a89-7163-b425-997ec0a7d28b) | 104.24 | new | 179.00 | 91.24 | 179.00† | 142.14 | 0.91 | — |
+| [1-1859D](https://sweetspot.auction/de/auctions/01a2c8e8-1ad4-7851-9a86-9d030d8807ca) | 84.07 | new | 149.00 | 90.90 | 149.00† | 118.69 | 0.44 | — |
+| [ES5458](https://sweetspot.auction/de/auctions/01a2c8e8-47fa-7a32-9759-6596c40b8953) | 111.78 | new | 179.00 | 146.13 | 179.00† | 150.91 | -6.63 | — |
+| [1-2213A](https://sweetspot.auction/de/auctions/01a2c8e8-7b01-7fd3-be96-d20bcc8fb2b8) | 113.23 | new | 179.00 | — | 179.00† | 152.60 | -8.08 | — |
+| [AR11726](https://sweetspot.auction/de/auctions/01a2c8e8-aa15-71e0-b092-c497c608a22c) | 200.04 | new | 289.00 | 209.03 | 289.00† | 253.54 | -19.21 | — |
+| [MK9207](https://sweetspot.auction/de/auctions/01a2c8e8-2796-7e52-bf8a-2f1ee2acc1bb) | 197.60 | new | 299.00 | 244.50 | 284.05† | 250.70 | -20.17 | — |
+| [ES5470](https://sweetspot.auction/de/auctions/01a2c8e8-12f8-7af1-9658-61c305fa5691) | 93.72 | new | 159.00 | 122.34 | 111.70† | 129.91 | -34.87 | — |
+| [FS4774](https://sweetspot.auction/de/auctions/01a2c8e8-dc1f-7682-b3cc-391bb981bda1) | 120.54 | new | 169.00 | 118.85 | 131.82† | 161.10 | -47.85 | — |
+| [AR11738](https://sweetspot.auction/de/auctions/01a2c8e8-22ad-7650-ac0f-361847d91831) | 185.87 | new | 289.00 | 230.48 | 225.42† | 237.06 | -48.78 | — |
+| [ES5221](https://sweetspot.auction/de/auctions/01a2c8e8-7bfc-7f21-b39c-64c9ab455dff) | 117.94 | new | 179.00 | — | 125.93† | 158.07 | -49.30 | — |
+| [FS6101](https://sweetspot.auction/de/auctions/01a2c8e8-7618-70f1-8a70-6ef322228942) | 117.24 | new | 179.00 | 120.57 | 121.24† | 157.26 | -51.83 | — |
+| [MK6356](https://sweetspot.auction/de/auctions/01a2c8e7-efa4-7013-b404-6512318aeb16) | 175.56 | new | 279.00 | 227.97 | 199.22† | 225.07 | -56.50 | — |
+| [EM0990-81E](https://sweetspot.auction/de/auctions/01a2c8e8-9190-7c10-b002-a7d3ee632a18) | 170.19 | new | 229.00 | 183.86 | 179.00† | 218.83 | -65.04 | — |
+| [MK4932](https://sweetspot.auction/de/auctions/01a2c8e8-9a63-7110-83d1-6b7b58238b98) | 196.45 | new | 279.00 | 238.84 | 212.04† | 249.37 | -68.57 | — |
+| [MK4917](https://sweetspot.auction/de/auctions/01a2c8e9-21cc-7592-a334-dc63d649e763) | 147.54 | new | 189.00 | 164.32 | 135.13† | 192.49 | -72.57 | — |
+| [FS5512](https://sweetspot.auction/de/auctions/01a2c8e9-d16a-7a90-9554-bede9d89c085) | 147.96 | new | 169.00 | 116.38 | 118.83† | 192.98 | -84.20 | — |
+| [FS6154](https://sweetspot.auction/de/auctions/01a2c8e9-a05a-7101-bb1d-83518c379a9a) | 184.62 | new | 219.00 | 152.63 | 170.82† | 235.61 | -85.10 | — |
+| [MK4919](https://sweetspot.auction/de/auctions/01a2c8e9-52dc-7480-ae91-9a1b3306c519) | 152.78 | new | 189.00 | 146.69 | 124.49† | 198.59 | -85.13 | — |
+| [MK4339](https://sweetspot.auction/de/auctions/01a2c8e9-0945-7831-86b3-46c817ef97cf) | 167.93 | new | 219.00 | 172.51 | 144.31† | 216.20 | -86.64 | — |
+| [FS5525](https://sweetspot.auction/de/auctions/01a2c8ea-0188-7883-a770-73f44306418c) | 171.48 | new | 189.00 | 125.48 | 132.30† | 220.33 | -98.46 | — |
+| [MK4996](https://sweetspot.auction/de/auctions/01a2c8e9-a05a-7101-bb1d-837891f8f493) | 186.62 | new | 219.00 | 176.21 | 143.85† | 237.94 | -105.65 | — |
+| [DZ4581](https://sweetspot.auction/de/auctions/01a2c8e9-9e64-7853-ad37-2a0daa8624cd) | 247.63 | new | 299.00 | 250.36 | 214.60† | 308.88 | -117.99 | — |
+| [MK4926](https://sweetspot.auction/de/auctions/01a2c8e9-ff91-7273-8c70-016c02b59a47) | 252.76 | new | 279.00 | 194.23 | 217.62† | 314.84 | -121.04 | — |
+| [DZ7484](https://sweetspot.auction/de/auctions/01a2c8e9-704a-7db0-9380-a2de3d77379a) | 389.59 | new | 489.00 | 345.10 | 366.75† | 473.95 | -155.27 | — |
+| [024771](https://sweetspot.auction/de/auctions/01a2c8e7-bb9f-74f0-af50-fc3234e85646) | 56.07 | new | 99.00 | 64.18 | — | 86.13 | — | — |
+| [025249](https://sweetspot.auction/de/auctions/01a2c8e8-2796-7e52-bf8a-2f32d4db2921) | 62.62 | new | 99.00 | — | — | 93.75 | — | — |
+| [H-88664965](https://sweetspot.auction/de/auctions/01a2c8e7-aaee-7f50-b312-ffca858183b2) | 67.93 | new | 170.00 | — | — | 99.92 | — | — |
+| [H-88664302](https://sweetspot.auction/de/auctions/01a2c8e8-3b37-7b61-9019-392fadfa1efc) | 77.87 | new | 150.00 | — | — | 111.48 | — | — |
+| [H-89040345](https://sweetspot.auction/de/auctions/01a2c8e8-7713-7a92-8bb2-08f7f2d22e3f) | 85.30 | new | 150.00 | — | — | 120.12 | — | — |
+| [SO34B701](https://sweetspot.auction/de/auctions/01a2c8e8-5a9f-7ee2-893d-f356f2ebb5ce) | 86.96 | new | 110.00 | — | — | 122.05 | — | — |
+| [FS6071](https://sweetspot.auction/de/auctions/01a2c8e7-ddf6-7b02-b0d4-bdb05e67fda4) | 88.14 | new | 159.00 | 116.72 | — | 123.42 | — | — |
+| [17331-307](https://sweetspot.auction/de/auctions/01a2c8e8-4fd2-7aa2-b250-6ceaecd38d8d) | 106.25 | new | 169.00 | — | — | 144.48 | — | — |
+| [ES5422](https://sweetspot.auction/de/auctions/01a2c8e8-aefd-7210-99f4-c84af47298e4) | 108.66 | new | 159.00 | — | — | 147.28 | — | — |
+| [SB05P100](https://sweetspot.auction/de/auctions/01a2c8e8-9095-7cd0-b17d-94f5c51e03b0) | 113.56 | new | 140.00 | 108.14 | — | 152.98 | — | — |
+| [LJ-BFME-31V5-SW-CNS](https://sweetspot.auction/de/auctions/01a2c8e7-6c1f-75a1-8a46-5a91cd6fcfb6) | 114.21 | new | 244.00 | 145.91 | — | 153.74 | — | — |
+| [FS5452](https://sweetspot.auction/de/auctions/01a2c8e9-0c37-7ae2-acae-12e44e55e932) | 125.91 | new | 169.00 | 129.08 | — | 167.34 | — | — |
+| [GRA-BRO-S21](https://sweetspot.auction/de/auctions/01a2c8e7-e4d6-70a1-88a5-99b5120f3c32) | 128.02 | new | 230.00 | 133.87 | — | 169.80 | — | — |
+| [VT-OVAL-YG](https://sweetspot.auction/de/auctions/01a2c8e8-0b1e-7ea0-83a9-9350539d7cf5) | 132.17 | new | 239.00 | 131.52 | — | 174.62 | — | — |
+| [AX4191](https://sweetspot.auction/de/auctions/01a2c8e8-db23-7032-bbfb-b477b36bea10) | 143.50 | new | 199.00 | 158.91 | — | 187.80 | — | — |
+| [AN8230-59E](https://sweetspot.auction/de/auctions/01a2c8e8-335e-7e31-9cc9-19db19ca55c7) | 145.29 | new | 199.00 | 157.00 | — | 189.88 | — | — |
+| [VT-DAM-SL](https://sweetspot.auction/de/auctions/01a2c8e7-cb50-72c1-9a7e-1636737996f0) | 151.79 | new | 299.00 | — | — | 197.44 | — | — |
+| [BM6978-93E](https://sweetspot.auction/de/auctions/01a2c8e8-e5ee-7153-baf5-64687bbf1a02) | 155.60 | new | 199.00 | 169.84 | — | 201.87 | — | — |
+| [EW2318-90E](https://sweetspot.auction/de/auctions/01a2c8e9-3d45-7483-995b-fe748a08f274) | 163.57 | new | 199.00 | 157.35 | — | 211.13 | — | — |
+| [DZ4710](https://sweetspot.auction/de/auctions/01a2c8e8-bbbd-7483-a196-d19525829d00) | 167.69 | new | 249.00 | 197.25 | — | 215.92 | — | — |
+| [98B377](https://sweetspot.auction/de/auctions/01a2c8e6-c53a-71c1-9790-52f23d434960) | 172.10 | new | 429.00 | 235.82 | — | 221.05 | — | — |
+| [JC1L001M0065](https://sweetspot.auction/de/auctions/01a2c8e8-58a6-7332-8194-0c1f969b7379) | 174.03 | new | 259.00 | 164.44 | — | 223.30 | — | — |
+| [1502656](https://sweetspot.auction/de/auctions/01a2c8e8-1ad4-7851-9a86-9cf0227593aa) | 177.16 | new | 299.00 | 186.24 | — | 226.94 | — | — |
+| [AR11599](https://sweetspot.auction/de/auctions/01a2c8e8-b7d0-7380-af62-5eaa70b2cc33) | 181.37 | new | 259.00 | 222.54 | — | 231.83 | — | — |
+| [JC1L001M0055](https://sweetspot.auction/de/auctions/01a2c8e8-8ca9-7d03-8d3d-e87e94194ecc) | 182.05 | new | 259.00 | 173.34 | — | 232.62 | — | — |
+| [CS104](https://sweetspot.auction/de/auctions/01a2c8e5-c80b-73d0-b798-298cf990d56d) | 184.18 | new | 499.00 | 246.13 | — | 235.10 | — | — |
+| [AX1765](https://sweetspot.auction/de/auctions/01a2c8e9-0945-7831-86b3-468cdc76fa64) | 186.34 | new | 249.00 | 183.84 | — | 237.61 | — | — |
+| [DZ4283](https://sweetspot.auction/de/auctions/01a2c8e8-7a06-79a2-a7a0-729392721283) | 193.34 | new | 299.00 | 220.13 | — | 245.75 | — | — |
+| [CS100](https://sweetspot.auction/de/auctions/01a2c8e7-342a-7251-b6a9-3509bf9b3845) | 195.21 | new | 349.00 | 198.12 | — | 247.92 | — | — |
+| [NH8350-59E](https://sweetspot.auction/de/auctions/01a2c8ea-aa56-70b1-a723-fe82a63dc56a) | 196.90 | new | 199.00 | 164.23 | — | 249.89 | — | — |
+| [25200387](https://sweetspot.auction/de/auctions/01a2c8e8-4218-7ba2-a17c-5d44da61eb96) | 209.72 | new | 329.00 | 209.15 | — | 264.80 | — | — |
+| [V1080003](https://sweetspot.auction/de/auctions/01a2c8e8-4ed8-7a03-b0dd-776779c15015) | 223.73 | new | 349.00 | 219.74 | — | 281.09 | — | — |
+| [R7253178525](https://sweetspot.auction/de/auctions/01a2c8e8-22ad-7650-ac0f-362fa4e73732) | 241.85 | new | 378.00 | — | — | 302.16 | — | — |
+| [CHRONO-WB](https://sweetspot.auction/de/auctions/01a2c8e7-ce43-7d42-bb26-ddd9f91e3910) | 254.47 | new | 460.00 | — | — | 316.83 | — | — |
+| [RA-AC0M10L30B](https://sweetspot.auction/de/auctions/01a2c8e8-5c95-7051-b171-d0325e89d0a0) | 258.14 | new | 360.00 | 220.63 | — | 321.10 | — | — |
+| [EM1200-55A](https://sweetspot.auction/de/auctions/01a2c8ea-463a-7172-8bdf-72f61603157d) | 282.12 | new | 299.00 | 256.59 | — | 348.98 | — | — |
+| [96L273](https://sweetspot.auction/de/auctions/01a2c8e8-48f6-7e03-84c7-8fd6895d9543) | 283.54 | new | 440.00 | 292.95 | — | 350.63 | — | — |
+| [C1237](https://sweetspot.auction/de/auctions/01a2c8e8-54ba-7f72-92b7-99668cd1bb25) | 294.55 | new | 460.00 | 288.46 | — | 363.44 | — | — |
+| [M016-207-36-116-80](https://sweetspot.auction/de/auctions/01a2c8e5-fa14-74e3-98ad-aa5963d4f6cd) | 294.56 | new | 1279.00 | 711.91 | — | 363.45 | — | — |
+| [97D132](https://sweetspot.auction/de/auctions/01a2c8e7-d427-7e40-ab4e-a4dba4840377) | 296.99 | new | 520.00 | 325.61 | — | 366.27 | — | — |
+| [VT-ASB-001](https://sweetspot.auction/de/auctions/01a2c8e8-7618-70f1-8a70-6ee86c890763) | 301.34 | new | 479.00 | 254.27 | — | 371.33 | — | — |
+| [BN0165-55L](https://sweetspot.auction/de/auctions/01a2c8e9-92a0-7a93-ac1e-a1fa45863ca3) | 317.76 | new | 369.00 | 316.21 | — | 390.42 | — | — |
+| [98B434](https://sweetspot.auction/de/auctions/01a2c8e8-7bfc-7f21-b39c-64d53313604e) | 317.92 | new | 470.00 | 297.44 | — | 390.61 | — | — |
+| [RA-AK0313Y30B](https://sweetspot.auction/de/auctions/01a2c8e8-0636-7cc0-8875-8fb9033f7bbf) | 322.75 | new | 480.00 | 313.47 | — | 396.23 | — | — |
+| [V1120101](https://sweetspot.auction/de/auctions/01a2c8e7-44db-7c20-8c99-bf97273c4ce4) | 324.43 | new | 689.00 | 410.91 | — | 398.18 | — | — |
+| [AR11594](https://sweetspot.auction/de/auctions/01a2c8e9-cc82-7990-aacc-40a93fbd5325) | 335.90 | new | 389.00 | 314.83 | — | 411.52 | — | — |
+| [CA0848-85E](https://sweetspot.auction/de/auctions/01a2c8e9-e9f8-70e1-998b-afef740923ab) | 341.56 | new | 379.00 | 316.50 | — | 418.10 | — | — |
+| [CE4100](https://sweetspot.auction/de/auctions/01a2c8e7-d134-7511-83c7-f6942eb3872d) | 358.52 | new | 559.00 | 313.38 | — | 437.82 | — | — |
+| [98D177](https://sweetspot.auction/de/auctions/01a2c8e8-440f-7890-91b3-6d3a93b0f26b) | 378.39 | new | 590.00 | 367.62 | — | 460.92 | — | — |
+| [C022-410-22-031-00](https://sweetspot.auction/de/auctions/01a2c8e8-3263-7962-914f-670500e91f04) | 391.87 | new | 620.00 | 395.04 | — | 476.60 | — | — |
+| [V1110602](https://sweetspot.auction/de/auctions/01a2c8e8-1bce-77b3-b6f1-950cfb9b0646) | 419.19 | new | 689.00 | 393.26 | — | 508.37 | — | — |
+| [CE4102](https://sweetspot.auction/de/auctions/01a2c8e8-411d-74f2-87c9-e275d0cd785b) | 454.18 | new | 649.00 | 371.33 | — | 549.05 | — | — |
+| [V1051010](https://sweetspot.auction/de/auctions/01a2c8e8-84cf-7903-b372-74a8cf68dcad) | 465.49 | new | 689.00 | 447.57 | — | 562.20 | — | — |
+| [C014-417-11-051-02](https://sweetspot.auction/de/auctions/01a2c8e8-24a3-73f3-b063-11434cc70b4a) | 466.98 | new | 749.00 | 470.15 | — | 563.94 | — | — |
+| [E10379D31L1S1](https://sweetspot.auction/de/auctions/01a2c8e7-def1-7ae3-821e-7e74fe46c627) | 4771.78 | new | 6460.00 | 4851.92 | — | 5569.52 | — | — |
 
 ## Missing since previous sample
 
-Last seen at 2026-12-30T21:40:48 UTC. Final price unknown.
+Last seen at 2026-12-30T21:45:42 UTC. Final price unknown.
 
 | Reference | Last observed ask € |
 |---|---:|
-| [H-89192863](https://sweetspot.auction/de/auctions/01a2c8de-ee65-73e0-9e9a-1f7cd9ba8f6d) | 32.46 |
-| [025279](https://sweetspot.auction/de/auctions/01a2c8dd-8c27-79c0-9a15-1d91a79451b1) | 38.27 |
-| [H-89040205](https://sweetspot.auction/de/auctions/01a2c8de-abab-7613-8aed-54b27be39171) | 49.00 |
-| [000139](https://sweetspot.auction/de/auctions/01a2c8df-2a3e-7311-ac7a-bd0f163ff9c5) | 63.38 |
-| [1-2099B-1](https://sweetspot.auction/de/auctions/01a2c8df-010b-7f70-82be-c3625d5eafef) | 82.38 |
-| [EFB-109D-1AV](https://sweetspot.auction/de/auctions/01a2c8de-f44a-7831-8d1f-42d544cafa46) | 84.65 |
-| [1-1877F](https://sweetspot.auction/de/auctions/01a2c8df-5a51-7bc1-9e2c-63a1dd415963) | 91.83 |
-| [H-89040426](https://sweetspot.auction/de/auctions/01a2c8df-3021-7730-9069-1091688c86fa) | 93.26 |
-| [14503332](https://sweetspot.auction/de/auctions/01a2c8df-0300-7532-a452-d7063c9d7fb8) | 95.30 |
-| [FS6101](https://sweetspot.auction/de/auctions/01a2c8de-b86b-7a51-9730-5def3844aa7d) | 95.95 |
-| [14040-377](https://sweetspot.auction/de/auctions/01a2c8de-ca15-7321-a7d5-611bd8eeb4ad) | 97.83 |
-| [D1-PCBU06](https://sweetspot.auction/de/auctions/01a2c8df-42c5-7371-a5a2-f044d576761b) | 98.17 |
-| [GRA-BRO-S21](https://sweetspot.auction/de/auctions/01a2c8de-2243-7551-a775-05bd10567f6f) | 99.77 |
-| [FS4774](https://sweetspot.auction/de/auctions/01a2c8df-5664-7ae3-9b2a-b9e0e34fcf14) | 108.25 |
-| [FS5512](https://sweetspot.auction/de/auctions/01a2c8df-6713-7230-a503-b40928d5d0b4) | 108.58 |
-| [SB05P102](https://sweetspot.auction/de/auctions/01a2c8df-3217-7021-8bc1-1d9728982485) | 109.03 |
-| [25200323](https://sweetspot.auction/de/auctions/01a2c8de-b093-75a2-afc5-b9b192ea1c78) | 109.79 |
-| [ES5465](https://sweetspot.auction/de/auctions/01a2c8df-b69b-7930-86fc-c97feba58976) | 110.52 |
-| [MK7585](https://sweetspot.auction/de/auctions/01a2c8df-3313-7102-ab0c-19f3ae981a81) | 113.73 |
-| [AR11573](https://sweetspot.auction/de/auctions/01a2c8de-b093-75a2-afc5-b9abe82b4437) | 115.75 |
-| [LJ-BFME-31V5-SW-CNS](https://sweetspot.auction/de/auctions/01a2c8de-73b9-7d11-8d63-3abd3eb6f657) | 117.08 |
-| [25200428](https://sweetspot.auction/de/auctions/01a2c8df-311c-7cf1-8848-192926c074d3) | 119.63 |
-| [ES4317](https://sweetspot.auction/de/auctions/01a2c8df-ed90-7962-a4f5-9abda15fb7c4) | 123.62 |
-| [FS5525](https://sweetspot.auction/de/auctions/01a2c8df-8777-7b81-8dfb-2cbcb91db956) | 125.48 |
-| [FS6030](https://sweetspot.auction/de/auctions/01a2c8e0-0a02-7e30-9d47-b689b40a29e4) | 127.55 |
-| [MK9253](https://sweetspot.auction/de/auctions/01a2c8de-b385-7772-ae03-ad06bc8c9423) | 131.59 |
-| [FS6154](https://sweetspot.auction/de/auctions/01a2c8df-3217-7021-8bc1-1d830ffbb7cc) | 135.02 |
-| [JC1L369M0035](https://sweetspot.auction/de/auctions/01a2c8de-5453-71d2-96c7-33f86765d168) | 135.42 |
-| [25300024](https://sweetspot.auction/de/auctions/01a2c8de-f05b-7ff1-a650-78bb290b7114) | 136.51 |
-| [VT-OVAL-YG](https://sweetspot.auction/de/auctions/01a2c8df-245b-7d81-97c6-198433e55dd7) | 138.14 |
-| [ES5443](https://sweetspot.auction/de/auctions/01a2c8e0-c184-79c2-8760-43ceb3e10825) | 138.60 |
-| [MK4919](https://sweetspot.auction/de/auctions/01a2c8df-f85a-76d1-ab96-cdd69e7cf1b5) | 144.29 |
-| [JC1L369M0025](https://sweetspot.auction/de/auctions/01a2c8df-5a51-7bc1-9e2c-637fa31a13a0) | 148.66 |
-| [V1010001](https://sweetspot.auction/de/auctions/01a2c8df-0cd0-7bc1-a834-40763bd2bd8d) | 150.68 |
-| [1-2117ZM](https://sweetspot.auction/de/auctions/01a2c8de-cc0b-7a92-b0a6-df65d8095d8b) | 154.04 |
-| [BLA-BLAM-Y12](https://sweetspot.auction/de/auctions/01a2c8dd-d2cd-7a11-8722-e6ce7871868c) | 154.29 |
-| [AN8230-59E](https://sweetspot.auction/de/auctions/01a2c8df-ca3d-74d0-b961-2557bc98dba1) | 154.36 |
-| [FS6163](https://sweetspot.auction/de/auctions/01a2c8e1-0244-7982-821d-6e37d4432a06) | 154.55 |
-| [FS6032](https://sweetspot.auction/de/auctions/01a2c8e1-033e-7ab1-bef2-8e65ed2f3445) | 155.58 |
-| [ME3261](https://sweetspot.auction/de/auctions/01a2c8df-0ad9-7930-adf6-3cafff443bdd) | 164.77 |
-| [BM6978-93E](https://sweetspot.auction/de/auctions/01a2c8e0-40f4-70e2-ac46-e16ae6917cb2) | 165.20 |
-| [V1060606](https://sweetspot.auction/de/auctions/01a2c8de-3cc7-7a31-b530-2849bd27d084) | 169.45 |
-| [JC1L350M0055](https://sweetspot.auction/de/auctions/01a2c8de-f931-77c2-80b4-3de390ea6fa7) | 170.15 |
-| [EW2318-90E](https://sweetspot.auction/de/auctions/01a2c8e0-945e-7002-9bde-780b0c1e69aa) | 172.81 |
-| [AR11721](https://sweetspot.auction/de/auctions/01a2c8e0-15cb-7aa0-8ffe-5ab17cf7d77c) | 174.77 |
-| [EM0990-81A](https://sweetspot.auction/de/auctions/01a2c8df-ee8b-7f40-887a-4c3165e429b7) | 181.44 |
-| [1502700](https://sweetspot.auction/de/auctions/01a2c8df-2a3e-7311-ac7a-bd1683d612ba) | 182.18 |
-| [DZ4671](https://sweetspot.auction/de/auctions/01a2c8df-74d1-73c3-a8ef-be9586cfb1dd) | 182.75 |
-| [AR11698](https://sweetspot.auction/de/auctions/01a2c8df-4b9b-7ca3-b991-43bd458a10b8) | 194.52 |
-| [MK4904](https://sweetspot.auction/de/auctions/01a2c8e0-d61e-7550-a8c9-7a6532a6f5aa) | 194.63 |
-| [DZ4710](https://sweetspot.auction/de/auctions/01a2c8e0-5c6e-7192-bad2-cda5c4472d06) | 196.82 |
-| [MK4862](https://sweetspot.auction/de/auctions/01a2c8e0-52a0-7eb2-a4eb-85000a66d545) | 202.79 |
-| [RA-AC0Q15Y30B](https://sweetspot.auction/de/auctions/01a2c8dd-d4c3-7ec0-b1f8-f6c7b7ad1e03) | 207.81 |
-| [AR11622](https://sweetspot.auction/de/auctions/01a2c8e0-10e1-7493-87f8-1b72f1054d73) | 219.72 |
-| [MK9152](https://sweetspot.auction/de/auctions/01a2c8df-c941-7c71-8fef-9abaac876000) | 220.30 |
-| [R7253196501](https://sweetspot.auction/de/auctions/01a2c8de-c044-78a3-b4a2-9dfc942196e3) | 222.51 |
-| [TBW9070](https://sweetspot.auction/de/auctions/01a2c8df-5b4d-7ac2-895d-2e64d40618e4) | 226.27 |
-| [MK4955](https://sweetspot.auction/de/auctions/01a2c8e1-1eb7-7881-a42e-da0ef30bb51e) | 231.51 |
-| [MK4864](https://sweetspot.auction/de/auctions/01a2c8e0-10e1-7493-87f8-1bacf6b16f14) | 232.41 |
-| [AR60087](https://sweetspot.auction/de/auctions/01a2c8de-6be0-7213-bb56-06c9b8694d84) | 242.97 |
-| [DZ4581](https://sweetspot.auction/de/auctions/01a2c8e0-8a8d-7a90-8ef1-bf2ac9da62b2) | 245.76 |
-| [V1120101](https://sweetspot.auction/de/auctions/01a2c8dd-9208-72a3-bf93-eaa7a1bed774) | 249.91 |
-| [MK6485](https://sweetspot.auction/de/auctions/01a2c8e0-945e-7002-9bde-7819bb21b0cb) | 280.17 |
-| [AR11594](https://sweetspot.auction/de/auctions/01a2c8df-e6b3-7343-a890-3dab51766787) | 286.07 |
-| [CE4100](https://sweetspot.auction/de/auctions/01a2c8dd-e56f-7020-bf3d-3165897cb514) | 292.55 |
-| [EM1200-55A](https://sweetspot.auction/de/auctions/01a2c8e1-a523-7e42-883c-2acf800c3fd1) | 297.07 |
-| [SVS101](https://sweetspot.auction/de/auctions/01a2c8df-1f75-70b3-8c8b-cd9869972ddf) | 301.77 |
-| [V1160011](https://sweetspot.auction/de/auctions/01a2c8df-41ca-71d2-8507-fb005396a6df) | 306.09 |
-| [MK8281](https://sweetspot.auction/de/auctions/01a2c8e1-626c-7ca1-98e4-59b4580702cc) | 318.48 |
-| [97D132](https://sweetspot.auction/de/auctions/01a2c8df-5278-77c2-add4-0f2d498cf724) | 341.41 |
-| [DZ7484](https://sweetspot.auction/de/auctions/01a2c8df-f568-7590-a008-681a1330e5c8) | 352.14 |
-| [BN0262-59W](https://sweetspot.auction/de/auctions/01a2c8e0-d32c-7b50-b9ef-73254245792d) | 357.99 |
-| [CA0848-85E](https://sweetspot.auction/de/auctions/01a2c8e1-4dcf-7cd3-887e-661ecc908754) | 361.37 |
-| [C022-410-22-031-00](https://sweetspot.auction/de/auctions/01a2c8df-2847-7f72-aec0-561725ab3774) | 391.78 |
-| [CE4102](https://sweetspot.auction/de/auctions/01a2c8de-8271-79f3-8a47-2d59fbbf4f48) | 392.88 |
-| [80142-3M-NIN](https://sweetspot.auction/de/auctions/01a2c8de-912b-7f41-b8c6-8ec625608641) | 497.00 |
-| [A-C1523](https://sweetspot.auction/de/auctions/01a2c8df-311c-7cf1-8848-1934a25a00aa) | 533.23 |
-| [241740-PS-LD-1-SB](https://sweetspot.auction/de/auctions/01a2c8de-d2e8-76d3-b2b7-76f036d81133) | 561.98 |
-| [SF-P1C-01](https://sweetspot.auction/de/auctions/01a2c8de-bb5d-7670-962c-52d360db5c94) | 630.71 |
-| [M027-408-11-011-00](https://sweetspot.auction/de/auctions/01a2c8de-f44a-7831-8d1f-42bb03fd748e) | 688.13 |
-| [VE7G00323](https://sweetspot.auction/de/auctions/01a2c8de-8c44-7a70-b13d-9c13d22fc064) | 864.07 |
-| [A17376A31L1S1](https://sweetspot.auction/de/auctions/01a2c8df-3509-73f3-a10a-9ebc573d8204) | 4190.03 |
+| [022570](https://sweetspot.auction/de/auctions/01a2c8e3-ec1b-7d82-8af0-2f1afb2d0dc0) | 53.87 |
+| [024521](https://sweetspot.auction/de/auctions/01a2c8e3-ba11-7542-9a1f-421f88cf1086) | 64.47 |
+| [DW00100220](https://sweetspot.auction/de/auctions/01a2c8e2-fabe-76d1-80f1-eedb0fe9fbfd) | 67.84 |
+| [SO31W103](https://sweetspot.auction/de/auctions/01a2c8e3-3a87-73e1-9609-23ec699dec0e) | 73.41 |
+| [H-88875362](https://sweetspot.auction/de/auctions/01a2c8e3-5dd4-7463-971e-ac298f1d466b) | 76.80 |
+| [1-2002U](https://sweetspot.auction/de/auctions/01a2c8e3-99b1-7041-86d1-4b4908d77b57) | 85.23 |
+| [25200040](https://sweetspot.auction/de/auctions/01a2c8e3-048d-74c2-bc1b-0cc9479dc258) | 94.03 |
+| [FS5453](https://sweetspot.auction/de/auctions/01a2c8e3-7e36-7111-b44f-fd0f1541dffb) | 98.64 |
+| [DW00100803](https://sweetspot.auction/de/auctions/01a2c8e3-831e-7360-841a-12387fa2b0e9) | 100.82 |
+| [FS6108](https://sweetspot.auction/de/auctions/01a2c8e3-4b31-7b80-8cbf-4450deeddff5) | 103.94 |
+| [DW00100556](https://sweetspot.auction/de/auctions/01a2c8e3-f9d6-7973-a4f6-3871e751ee94) | 106.64 |
+| [50-4Q](https://sweetspot.auction/de/auctions/01a2c8e3-ccb7-7fb1-9ed4-3ad310735a88) | 108.88 |
+| [10426-398-S](https://sweetspot.auction/de/auctions/01a2c8e3-7a47-7b62-9aae-549c477547ed) | 115.42 |
+| [FS5965](https://sweetspot.auction/de/auctions/01a2c8e4-135a-7bb0-a2a7-05f41d6f0ca1) | 120.49 |
+| [LJ-BFST-31V2-WGW](https://sweetspot.auction/de/auctions/01a2c8e3-3b82-7033-be5f-842028268c91) | 124.52 |
+| [14539-307](https://sweetspot.auction/de/auctions/01a2c8e3-f1fe-7743-917e-8258cdef89bb) | 124.63 |
+| [ES5388](https://sweetspot.auction/de/auctions/01a2c8e4-c105-71c0-84b2-58a708a8c85b) | 125.30 |
+| [NX40-BF-GGW](https://sweetspot.auction/de/auctions/01a2c8e3-a380-7d51-aa6f-b872aede79c7) | 125.42 |
+| [25100002](https://sweetspot.auction/de/auctions/01a2c8e3-ed16-73c2-93f2-9d474812cbfa) | 127.06 |
+| [1-2058D](https://sweetspot.auction/de/auctions/01a2c8e3-fcc7-7bf3-a132-b8b7f26e996d) | 127.85 |
+| [25200487](https://sweetspot.auction/de/auctions/01a2c8e3-a189-74e3-ad4d-b95f28ede208) | 136.77 |
+| [FS5380](https://sweetspot.auction/de/auctions/01a2c8e5-08aa-7532-ba8a-d1d72cffca77) | 141.19 |
+| [AR11572](https://sweetspot.auction/de/auctions/01a2c8e4-7672-7653-9e4d-52283490d770) | 148.40 |
+| [VT-31MM-YB](https://sweetspot.auction/de/auctions/01a2c8e3-62bd-7ec1-bd51-12ad3f9be17d) | 148.69 |
+| [17536-PRA-T-2-NT](https://sweetspot.auction/de/auctions/01a2c8e3-3890-79b2-a7a4-a1ae8e7d15bb) | 150.01 |
+| [FS6106](https://sweetspot.auction/de/auctions/01a2c8e4-90ef-7f50-a21c-3e6e5ffc7a4e) | 151.24 |
+| [FS5384](https://sweetspot.auction/de/auctions/01a2c8e4-d895-7082-8922-b3d090014ba9) | 151.88 |
+| [JC1L270M0065](https://sweetspot.auction/de/auctions/01a2c8e3-90dc-7b62-8cff-5b848251b528) | 152.11 |
+| [VT-EXP-RG](https://sweetspot.auction/de/auctions/01a2c8e3-019c-73c2-b48d-14701db01578) | 152.61 |
+| [MK4965](https://sweetspot.auction/de/auctions/01a2c8e5-290f-7500-b4bd-51699c636b66) | 163.35 |
+| [MK4920](https://sweetspot.auction/de/auctions/01a2c8e5-5e14-7ad0-b190-b1754557a275) | 169.01 |
+| [AX2701](https://sweetspot.auction/de/auctions/01a2c8e5-5051-75a3-98eb-5135ecd2855b) | 173.97 |
+| [AR11310](https://sweetspot.auction/de/auctions/01a2c8e4-a783-7a81-b7dc-e390046fc050) | 177.40 |
+| [JC1L185M0025](https://sweetspot.auction/de/auctions/01a2c8e3-5ae3-7cb1-bb9c-1a19c7c6483e) | 180.69 |
+| [AX4186](https://sweetspot.auction/de/auctions/01a2c8e5-a6af-7e00-b7c6-051fb1b59c0b) | 184.11 |
+| [AR11729](https://sweetspot.auction/de/auctions/01a2c8e3-1b20-7392-b6f6-6466251f339d) | 187.64 |
+| [MK4964](https://sweetspot.auction/de/auctions/01a2c8e6-1398-7f11-a08f-df8a2cf49a58) | 188.40 |
+| [DZ4686](https://sweetspot.auction/de/auctions/01a2c8e4-135a-7bb0-a2a7-05d3ec55d983) | 189.16 |
+| [VT-DAM-SI](https://sweetspot.auction/de/auctions/01a2c8e3-f1fe-7743-917e-826676f0de13) | 189.81 |
+| [DZ4669](https://sweetspot.auction/de/auctions/01a2c8e3-e151-7053-908b-8ac9baa45934) | 190.77 |
+| [EM1100-84D](https://sweetspot.auction/de/auctions/01a2c8e3-62bd-7ec1-bd51-129247ea5773) | 194.93 |
+| [CA4714-55E](https://sweetspot.auction/de/auctions/01a2c8e3-ac54-7682-9a57-b7e32c2db417) | 197.02 |
+| [SBLU-SILM-Y08](https://sweetspot.auction/de/auctions/01a2c8e2-f6d0-7d62-9909-df07fa4794bc) | 199.06 |
+| [MK9154](https://sweetspot.auction/de/auctions/01a2c8e3-d299-7701-8788-a904cfdc70a4) | 206.92 |
+| [MK4826](https://sweetspot.auction/de/auctions/01a2c8e4-69b1-7f73-b9a9-64aeccc3cf48) | 210.96 |
+| [MK4843](https://sweetspot.auction/de/auctions/01a2c8e5-1379-7ce1-b9dd-1d264528fdaa) | 212.17 |
+| [D1-SQBL03](https://sweetspot.auction/de/auctions/01a2c8e3-8807-7be1-884f-2ee85d05da05) | 215.55 |
+| [VS110](https://sweetspot.auction/de/auctions/01a2c8e1-b4f2-7c40-b067-336c47e8677f) | 215.72 |
+| [ME3172](https://sweetspot.auction/de/auctions/01a2c8e4-8a12-7673-aa34-d2c7786a0087) | 217.24 |
+| [NJ0151-88L](https://sweetspot.auction/de/auctions/01a2c8e4-211a-7041-b307-eb70af524cd3) | 226.51 |
+| [MK4931](https://sweetspot.auction/de/auctions/01a2c8e4-d0ba-77e2-9308-6afac7b44b0b) | 227.21 |
+| [AX1720](https://sweetspot.auction/de/auctions/01a2c8e5-dab1-7021-a043-f5a9785f01f1) | 228.45 |
+| [AR11707](https://sweetspot.auction/de/auctions/01a2c8e5-8f24-7823-97df-6ea401cfd7a4) | 236.03 |
+| [D1-SQBJ11](https://sweetspot.auction/de/auctions/01a2c8e3-da73-77b3-9496-4d4b8fe7b5ad) | 236.76 |
+| [17142-SA-TS-1-NK](https://sweetspot.auction/de/auctions/01a2c8e3-dd64-7211-9098-180dff43afbf) | 236.85 |
+| [C034-455-16-087-01](https://sweetspot.auction/de/auctions/01a2c8e2-ec07-76f3-b224-322172361c2a) | 247.57 |
+| [96B404](https://sweetspot.auction/de/auctions/01a2c8e3-bc08-71d2-b0ff-39f7c4487538) | 251.12 |
+| [SVS102](https://sweetspot.auction/de/auctions/01a2c8e2-c3cd-7911-9ddf-f042f902c68a) | 251.91 |
+| [DZ4627](https://sweetspot.auction/de/auctions/01a2c8e5-3dab-7a41-91df-79c8d64c9991) | 256.59 |
+| [CE4108](https://sweetspot.auction/de/auctions/01a2c8e2-51f4-7c63-8632-debae82423a6) | 256.66 |
+| [AR11727](https://sweetspot.auction/de/auctions/01a2c8e5-75a1-7dc3-b458-3c58bf4e778f) | 259.02 |
+| [DZ4308](https://sweetspot.auction/de/auctions/01a2c8e5-7b84-71e0-9089-85eed64412e1) | 260.21 |
+| [AR60092](https://sweetspot.auction/de/auctions/01a2c8e3-ed16-73c2-93f2-9d35379af37c) | 270.03 |
+| [AR11695](https://sweetspot.auction/de/auctions/01a2c8e4-407e-7db1-b0bd-890b2041c289) | 270.57 |
+| [MK8344](https://sweetspot.auction/de/auctions/01a2c8e6-0eb2-73d0-9f8f-b4bf749ba9c1) | 327.04 |
+| [96L305](https://sweetspot.auction/de/auctions/01a2c8e3-f9d6-7973-a4f6-385b7b199e55) | 341.34 |
+| [NH7530-52L](https://sweetspot.auction/de/auctions/01a2c8e4-5807-7ad3-ba78-2a620abad213) | 367.11 |
+| [25639-PS-L-15-LANV](https://sweetspot.auction/de/auctions/01a2c8e3-ac54-7682-9a57-b815ba5750ca) | 368.81 |
+| [AR11741](https://sweetspot.auction/de/auctions/01a2c8e6-0bc0-7ca3-bbac-e4ff7ce9090b) | 373.24 |
+| [AR60088](https://sweetspot.auction/de/auctions/01a2c8e5-2427-7a32-90b4-166c3828bc1e) | 414.77 |
+| [M024-307-16-046-00](https://sweetspot.auction/de/auctions/01a2c8e2-dd4f-7973-b336-962b01c953e9) | 417.60 |
+| [NH7531-50E](https://sweetspot.auction/de/auctions/01a2c8e5-5343-7911-a0fb-e3a9b980497f) | 421.17 |
+| [AI2008-04010-400-J](https://sweetspot.auction/de/auctions/01a2c8e3-b624-7613-af27-d8b5841493ed) | 446.20 |
+| [261936-SA-T-10-SB](https://sweetspot.auction/de/auctions/01a2c8e3-7756-7523-95e3-83f56a6fdbe1) | 562.69 |
+| [53100-3M-NAND](https://sweetspot.auction/de/auctions/01a2c8e3-57f2-7c81-8c27-b46d5d03f2c6) | 572.54 |
+| [M022-207-11-056-10](https://sweetspot.auction/de/auctions/01a2c8e3-e442-78c3-b10f-1494ac274305) | 701.33 |
+| [VE6F00623](https://sweetspot.auction/de/auctions/01a2c8e3-425f-7aa3-8fbc-7740747f47c0) | 845.91 |
+| [SF-P1C-06](https://sweetspot.auction/de/auctions/01a2c8e3-2ad4-71a1-ae37-401f878679d2) | 849.98 |
+| [80120-3NM-BUIDN](https://sweetspot.auction/de/auctions/01a2c8e3-ea24-75c2-bbd0-8f884051bba5) | 959.56 |
+| [SF-P1C-05](https://sweetspot.auction/de/auctions/01a2c8e4-01b1-7133-ba0d-76d1a053345f) | 1014.32 |
+| [80801-3NRM-NIR](https://sweetspot.auction/de/auctions/01a2c8e3-841a-7bb3-9239-ad4a3af1faa5) | 1052.09 |
 
 ## Retail watchlist
 
@@ -279,11 +276,11 @@ Last seen at 2026-12-30T21:40:48 UTC. Final price unknown.
 | [10135-0005](https://www.timeshop24.at/bering-10135-0005.html) | — | — |
 | [10135-010](https://www.timeshop24.at/bering-10135-010.html) | 129.00 (cached 2026-12-30T21:30 UTC) | 129.00 |
 | [10135-0105](https://www.timeshop24.at/bering-10135-0105.html) | 169.00 (cached 2026-12-30T18:00 UTC) | 169.00 |
-| [10135-334](https://www.timeshop24.at/bering-10135-334.html) | 154.95 (cached 2026-12-30T17:47 UTC) | 154.95 |
+| [10135-334](https://www.timeshop24.at/bering-10135-334.html) | 154.95 | 154.95 |
 | [10135-4025](https://www.timeshop24.at/bering-10135-4025.html) | 149.25 (cached 2026-12-30T21:30 UTC) | 149.25 |
 | [10135-908](https://www.timeshop24.at/bering-10135-908.html) | — | — |
-| [10135-968](https://www.timeshop24.at/bering-10135-968.html) | 189.00 (cached 2026-12-30T17:47 UTC) | 189.00 |
-| [10426-333-S](https://www.timeshop24.at/bering-10426-333-s.html) | 129.00 (cached 2026-12-30T17:47 UTC) | 129.00 |
+| [10135-968](https://www.timeshop24.at/bering-10135-968.html) | 189.00 | 189.00 |
+| [10426-333-S](https://www.timeshop24.at/bering-10426-333-s.html) | 129.00 | 129.00 |
 | [10426-397-S](https://www.timeshop24.at/bering-10426-397-s.html) | 119.90 (cached 2026-12-30T18:00 UTC) | 119.90 |
 | [10426-398-S](https://www.timeshop24.at/bering-10426-398-s.html) | 128.59 (cached 2026-12-30T18:00 UTC) | 128.59 |
 | [11022-064](https://www.timeshop24.at/bering-11022-064.html) | 79.00 (cached 2026-12-30T17:52 UTC) | 79.00 |
@@ -292,7 +289,7 @@ Last seen at 2026-12-30T21:40:48 UTC. Final price unknown.
 | [11435-702](https://www.timeshop24.at/bering-11435-702.html) | 149.00 (cached 2026-12-30T17:52 UTC) | 149.00 |
 | [12927-000](https://www.timeshop24.at/bering-12927-000.html) | — | — |
 | [14040-377](https://www.timeshop24.at/bering-14040-377.html) | 134.25 (cached 2026-12-30T18:00 UTC) | 134.25 |
-| [14040-404](https://www.timeshop24.at/bering-14040-404.html) | 126.75 (cached 2026-12-30T17:47 UTC) | 126.75 |
+| [14040-404](https://www.timeshop24.at/bering-14040-404.html) | 126.75 | 126.75 |
 | [14531-166](https://www.timeshop24.at/bering-14531-166.html) | 149.90 (cached 2026-12-30T21:35 UTC) | 149.90 |
 | [14531-307](https://www.timeshop24.at/bering-14531-307.html) | 99.90 (cached 2026-12-30T21:30 UTC) | 99.90 |
 | [14531-309](https://www.timeshop24.at/bering-14531-309.html) | — | — |
@@ -308,7 +305,7 @@ Last seen at 2026-12-30T21:40:48 UTC. Final price unknown.
 | [17639-702](https://www.timeshop24.at/bering-17639-702.html) | 139.00 (cached 2026-12-30T21:25 UTC) | 139.00 |
 | [18226-010](https://www.timeshop24.at/bering-18226-010.html) | 134.90 (cached 2026-12-30T21:30 UTC) | 134.90 |
 | [18936-710](https://www.timeshop24.at/bering-18936-710.html) | 139.90 (cached 2026-12-30T17:57 UTC) | 139.90 |
-| [19632-707](https://www.timeshop24.at/bering-19632-707.html) | 99.90 (cached 2026-12-30T17:47 UTC) | 99.90 |
+| [19632-707](https://www.timeshop24.at/bering-19632-707.html) | 99.90 | 99.90 |
 | [19641-730](https://www.timeshop24.at/bering-19641-730.html) | 90.98 (cached 2026-12-30T17:56 UTC) | 90.98 |
 | [19742-707](https://www.timeshop24.at/bering-19742-707.html) | 119.00 (cached 2026-12-30T21:25 UTC) | 119.00 |
 | [38003-TINBU-GNBU](https://www.christ.at/product/89221591/edox-herrenuhr-chronorally-38003-tinbu-gnbu/index.html) | — | — |
@@ -346,7 +343,7 @@ Last seen at 2026-12-30T21:40:48 UTC. Final price unknown.
 | [AR11686](https://www.christ.at/product/89214221/emporio-armani-damenuhr-ar11686/index.html) | — | — |
 | [AR11688](https://www.valmano.at/product/89218215/emporio-armani-chronograph-ar11688/index.html) | 190.74 (cached 2026-12-30T18:25 UTC) | 203.75 |
 | [AR11689](https://www.uhrenlounge.de/detail/emporio-armani-quarz-chronograph-carlo-ar11689-60687) | 270.00 (cached 2026-12-30T21:35 UTC) | 270.00 |
-| [AR11691](https://www.valmano.at/product/89218218/emporio-armani-chronograph-ar11691/index.html) | 190.82 (cached 2026-12-30T17:47 UTC) | 203.78 |
+| [AR11691](https://www.valmano.at/product/89218218/emporio-armani-chronograph-ar11691/index.html) | 190.82 | 203.78 |
 | [AR11695](https://www.uhrenlounge.de/detail/emporio-armani-solar-chronograph-world-explorer-ar11695-60658) | 280.02 (cached 2026-12-30T21:25 UTC) | 280.02 |
 | [AR11698](https://www.valmano.at/product/89218225/emporio-armani-herrenuhr-ar11698/index.html) | 189.20 (cached 2026-12-30T17:57 UTC) | 202.97 |
 | [AR11706](https://www.uhrenlounge.de/detail/emporio-armani-quarz-2-zeiger-sinfonia-ar11706-60643) | 202.02 (cached 2026-12-30T17:57 UTC) | 202.02 |
@@ -426,7 +423,7 @@ Last seen at 2026-12-30T21:40:48 UTC. Final price unknown.
 | [DW00100891](https://www.valmano.at/product/89223423/daniel-wellington-damenuhr-ophelia-mini-dw-dw00100891/index.html) | 139.00 (cached 2026-12-30T18:20 UTC) | 139.00 |
 | [DZ4283](https://www.christ.at/product/86002736/diesel-chronograph-mega-chief-dz4283/index.html) | — | — |
 | [DZ4308](https://www.valmano.at/product/86287404/diesel-chronograph-mega-chief-dz4308/index.html) | 185.09 (cached 2026-12-30T18:05 UTC) | 185.09 |
-| [DZ4309](https://www.valmano.at/product/86287412/diesel-chronograph-mega-chief-dz4309/index.html) | 194.40 (cached 2026-12-30T17:47 UTC) | 209.32 |
+| [DZ4309](https://www.valmano.at/product/86287412/diesel-chronograph-mega-chief-dz4309/index.html) | 194.40 | 209.32 |
 | [DZ4344](https://www.christ.at/product/86795671/diesel-chronograph-mega-chief-dz4344/index.html) | — | — |
 | [DZ4581](https://www.valmano.at/product/88381394/diesel-chronograph-mega-chief-dz4581/index.html) | 214.60 (cached 2026-12-30T17:56 UTC) | 214.60 |
 | [DZ4627](https://www.christ.at/product/88695623/diesel-chronograph-spiked-dz4627/index.html) | — | — |
@@ -472,7 +469,7 @@ Last seen at 2026-12-30T21:40:48 UTC. Final price unknown.
 | [FS5525](https://www.christ.at/product/87636828/fossil-chronograph-neutra-fs5525/index.html) | 132.30 (cached 2026-12-30T18:40 UTC) | 132.30 |
 | [FS5699](https://www.valmano.at/product/87921077/fossil-chronograph-neutra-fs5699/index.html) | 125.00 (cached 2026-12-30T18:35 UTC) | 129.28 |
 | [FS5963](https://www.valmano.at/product/88648943/fossil-chronograph-neutra-fs5963/index.html) | 112.43 (cached 2026-12-30T19:10 UTC) | 112.43 |
-| [FS5965](https://www.christ.at/product/89225774/fossil-herrenuhr-everett-fs5965/index.html) | 170.05 (cached 2026-12-30T17:47 UTC) | 170.05 |
+| [FS5965](https://www.christ.at/product/89225774/fossil-herrenuhr-everett-fs5965/index.html) | 170.05 | 170.05 |
 | [FS6011](https://www.valmano.at/product/88793285/fossil-herrenuhr-carraway-fs6011/index.html) | 143.20 (cached 2026-12-30T18:00 UTC) | 143.20 |
 | [FS6012](https://www.christ.at/product/88793293/fossil-herrenuhr-carraway-fs6012/index.html) | 126.61 (cached 2026-12-30T18:29 UTC) | 126.61 |
 | [FS6030](https://www.christ.at/product/88856279/fossil-herrenuhr-fossil-blue-dive-fs6030/index.html) | 139.20 (cached 2026-12-30T21:30 UTC) | 139.20 |
@@ -516,9 +513,9 @@ Last seen at 2026-12-30T21:40:48 UTC. Final price unknown.
 | [MK4740](https://www.christ.at/product/88856601/michael-kors-damenuhr-lexington-mk4740/index.html) | 177.53 (cached 2026-12-30T18:35 UTC) | 177.53 |
 | [MK4741](https://www.valmano.at/product/88856619/michael-kors-damenuhr-lexington-mk4741/index.html) | 163.63 (cached 2026-12-30T18:20 UTC) | 163.63 |
 | [MK4742](https://www.valmano.at/product/88856627/michael-kors-damenuhr-emery-mk4742/index.html) | 183.85 (cached 2026-12-30T21:30 UTC) | 183.85 |
-| [MK4826](https://www.christ.at/product/89076811/michael-kors-damenuhr-emery-mk4826/index.html) | 267.65 (cached 2026-12-30T17:47 UTC) | 267.65 |
-| [MK4842](https://www.christ.at/product/89177863/michael-kors-damenuhr-lexington-mk4842/index.html) | 177.42 (cached 2026-12-30T17:47 UTC) | 177.42 |
-| [MK4843](https://www.christ.at/product/89177871/michael-kors-damenuhr-lexington-mk4843/index.html) | 249.00 (cached 2026-12-30T17:47 UTC) | 249.00 |
+| [MK4826](https://www.christ.at/product/89076811/michael-kors-damenuhr-emery-mk4826/index.html) | 267.65 | 267.65 |
+| [MK4842](https://www.christ.at/product/89177863/michael-kors-damenuhr-lexington-mk4842/index.html) | 177.42 | 177.42 |
+| [MK4843](https://www.christ.at/product/89177871/michael-kors-damenuhr-lexington-mk4843/index.html) | 249.00 | 249.00 |
 | [MK4862](https://www.christ.at/product/89198916/michael-kors-damenuhr-micro-petite-lexington-mk4862/index.html) | 182.70 (cached 2026-12-30T18:10 UTC) | 182.70 |
 | [MK4864](https://www.christ.at/product/89198918/michael-kors-damenuhr-micro-petite-lexington-mk4864/index.html) | 213.72 (cached 2026-12-30T19:05 UTC) | 213.72 |
 | [MK4865](https://www.valmano.at/product/89198919/michael-kors-damenuhr-petite-lexington-mk4865/index.html) | 164.14 (cached 2026-12-30T21:35 UTC) | 164.14 |
@@ -540,7 +537,7 @@ Last seen at 2026-12-30T21:40:48 UTC. Final price unknown.
 | [MK4964](https://www.uhrenlounge.de/detail/michael-kors-quarz-3-zeiger-essex-mk4964-60792) | — | — |
 | [MK4965](https://www.valmano.at/product/89222235/michael-kors-damenuhr-holiday-2025-mk4965/index.html) | 130.68 (cached 2026-12-30T18:05 UTC) | 155.12 |
 | [MK4967](https://www.christ.at/product/89222236/michael-kors-damenuhr-holiday-2025-mk4967/index.html) | 208.05 (cached 2026-12-30T18:35 UTC) | 208.05 |
-| [MK4979](https://www.christ.at/product/89222238/michael-kors-damenuhr-holiday-2025-mk4979/index.html) | 279.00 (cached 2026-12-30T17:47 UTC) | 279.00 |
+| [MK4979](https://www.christ.at/product/89222238/michael-kors-damenuhr-holiday-2025-mk4979/index.html) | 279.00 | 279.00 |
 | [MK4980](https://www.valmano.at/product/89222239/michael-kors-damenuhr-holiday-2025-mk4980/index.html) | 299.00 (cached 2026-12-30T18:40 UTC) | 299.00 |
 | [MK4982](https://www.valmano.at/product/89222240/michael-kors-damenuhr-holiday-2025-mk4982/index.html) | 183.88 (cached 2026-12-30T21:40 UTC) | 183.88 |
 | [MK4986](https://www.uhrenlounge.de/detail/michael-kors-quarz-3-zeiger-lexington-mk4986-60815) | 249.00 (cached 2026-12-30T17:57 UTC) | 249.00 |
