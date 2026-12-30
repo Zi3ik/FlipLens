@@ -60,9 +60,10 @@ function parseWatches_(page) {
 export function catalogue(html,now){
   const stamp=Number(html.match(/dehydratedAt:(\d{13})/)?.[1])
   if(!stamp||now-stamp>22000||stamp>now+1500)throw Error('Old catalogue')
+  const models=metadata(html)
   const lots=parseWatches_(html).map(([auction,sku,p,r,endMs,duration])=>{
     const linear=duration>0&&Math.abs((endMs-stamp)-p/r*duration*1000)<350
-    return {auction,sku,price:p/100,rrp:r/100,endMs,duration:linear?duration:null}
+    return {...models.get(sku),auction,sku,price:p/100,rrp:r/100,endMs,duration:linear?duration:null}
   })
   if(!lots.length)throw Error('No matching cards')
   return {time:new Date(stamp).toISOString(),lots}
@@ -91,4 +92,18 @@ export function evidence(data,clock){
     map.set(sku,{n,median,limit:Math.round(median*86-1800)/100})
   }
   return map
+}
+
+function metadata(html){
+  const brands=new Map([...html.matchAll(/id:"([a-f0-9-]{36})",slug:"[^"]+",name:"([^"]{1,100})"/g)].map(m=>[m[1],m[2]]))
+  const out=new Map()
+  for(const part of html.split('brandId:"').slice(1)){
+    const m=part.match(/^([a-f0-9-]{36})",sku:"([a-zA-Z0-9._/-]{3,48})",name:("(?:[^"\\]|\\.){1,240}")/)
+    if(!m||!brands.has(m[1]))continue
+    try{
+      const photos=[...part.slice(0,8500).matchAll(/url:"(https:\/\/cdn\.sweetspot\.auction\/p\/[\w./%-]+\.webp)"/g)].map(x=>x[1])
+      out.set(m[2].toUpperCase(),{brand:brands.get(m[1]),name:JSON.parse(m[3]),photos:[...new Set(photos)].slice(0,8)})
+    }catch{}
+  }
+  return out
 }

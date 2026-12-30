@@ -132,6 +132,36 @@ def retrieve(url, attempts=2):
             time.sleep(3 * (attempt + 1))
 
 
+
+def watch_models(page):
+    brands = dict(re.findall(r'id:"([a-f0-9-]{36})",slug:"[^"]+",name:"([^"]{1,100})"',page))
+    found = {}
+    for part in page.split('brandId:"')[1:]:
+        match = re.match(r'([a-f0-9-]{36})",sku:"([a-zA-Z0-9._/-]{3,48})",name:("(?:[^"\\]|\\.){1,240}")',part)
+        if not match or match[1] not in brands or 'category:"Uhren"' not in part[:5000]:
+            continue
+        try:
+            name = json.loads(match[3])
+        except ValueError:
+            continue
+        photos = re.findall(r'url:"(https://cdn\.sweetspot\.auction/p/[\w./%-]+\.webp)"',part[:8500])
+        found[match[2].upper()] = dict(brand=brands[match[1]],name=name,photos=list(dict.fromkeys(photos))[:8])
+    return found
+
+
+def save_models(page, observed, folder):
+    path = folder / 'models.json'
+    known = json.loads(path.read_text()) if path.exists() else {}
+    lookup = folder / 'LOOKUP.md'
+    if lookup.exists():
+        observed.update(re.findall(r'^\| ([A-Z0-9._/-]{3,48}) \| \d+ \|',lookup.read_text(),re.M))
+    models = watch_models(page)
+    for sku in set(known) | observed:
+        if sku in models or sku not in known:
+            known[sku] = models.get(sku)
+    folder.mkdir(exist_ok=True)
+    path.write_text(json.dumps(known,sort_keys=True,ensure_ascii=False,indent=1)+'\n')
+
 def auction_quotes(errors, watched):
     closed, active, tags = {}, {}, {}
     try:
@@ -169,6 +199,10 @@ def auction_quotes(errors, watched):
             errors.append(brand + " feed unavailable: " + source_error(exc))
             if getattr(exc, "code", None) in (403, 429):
                 break
+    try:
+        save_models(page,{l["sku"] for l in active.values()},HISTORY)
+    except (OSError,ValueError,TypeError):
+        errors.append("Watch metadata unavailable")
     return list(active.values()), closed, tags
 
 
