@@ -6079,7 +6079,14 @@
    "https://cdn.sweetspot.auction/p/ES4318/0d4fec61.webp"
   ]
  },
- "ES4319": null,
+ "ES4319": {
+  "brand": "Fossil",
+  "name": "Scarlette 33mm Three-Hand Date Two-Tone Stainless Steel",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/ES4319/c3c02b02.webp",
+   "https://cdn.sweetspot.auction/p/ES4319/48ec5dc5.webp"
+  ]
+ },
  "ES4433": {
   "brand": "Fossil",
   "name": "Carlie Mini 28 mm Drei-Zeiger Roségold-Edelstahl",
@@ -6152,8 +6159,25 @@
    "https://cdn.sweetspot.auction/p/ES5221/a0328508.webp"
   ]
  },
- "ES5271": null,
- "ES5303": null,
+ "ES5271": {
+  "brand": "Fossil",
+  "name": "Raquel 23mm Dreizeiger-Datum Rosegoldfarbener Edelstahl",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/ES5271/bff7f595.webp",
+   "https://cdn.sweetspot.auction/p/ES5271/bf5d3fc7.webp",
+   "https://cdn.sweetspot.auction/p/ES5271/0c479e74.webp",
+   "https://cdn.sweetspot.auction/p/ES5271/7e1a45e0.webp"
+  ]
+ },
+ "ES5303": {
+  "brand": "Fossil",
+  "name": "Raquel 23mm Three-Hand Date mittleres braunes Lederarmband",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/ES5303/93fa2e46.webp",
+   "https://cdn.sweetspot.auction/p/ES5303/377fcce8.webp",
+   "https://cdn.sweetspot.auction/p/ES5303/35c07ec2.webp"
+  ]
+ },
  "ES5305": {
   "brand": "Fossil",
   "name": "Raquel 26mm Dreizeiger-Datum Zweifarbiger Edelstahl",
@@ -6464,7 +6488,15 @@
    "https://cdn.sweetspot.auction/p/FS5965/3b77e98a.webp"
   ]
  },
- "FS6011": null,
+ "FS6011": {
+  "brand": "Fossil",
+  "name": "Carraway 30mm Dreizeiger Braun Krokodil-Leder",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/FS6011/1734e2ff.webp",
+   "https://cdn.sweetspot.auction/p/FS6011/270ca529.webp",
+   "https://cdn.sweetspot.auction/p/FS6011/25ac81f1.webp"
+  ]
+ },
  "FS6012": {
   "brand": "Fossil",
   "name": "Carraway 30mm Drei-Zeiger Braunes Lederarmband Uhr Braun",
@@ -6720,7 +6752,17 @@
    "https://cdn.sweetspot.auction/p/H-88664434/12a06cd7.webp"
   ]
  },
- "H-88664507": null,
+ "H-88664507": {
+  "brand": "Esprit",
+  "name": "Glory Uhr 36mm Weißes Zifferblatt",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/H-88664507/0e589a02.webp",
+   "https://cdn.sweetspot.auction/p/H-88664507/85dc517e.webp",
+   "https://cdn.sweetspot.auction/p/H-88664507/4afe7fdb.webp",
+   "https://cdn.sweetspot.auction/p/H-88664507/ab805c86.webp",
+   "https://cdn.sweetspot.auction/p/H-88664507/95bc5ccb.webp"
+  ]
+ },
  "H-88664582": {
   "brand": "Esprit",
   "name": "Splendor Uhr 34mm Roségold Zifferblatt",
