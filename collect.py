@@ -48,6 +48,12 @@ def prices(text):
 def items(page, closed=None):
     # Join public product references and visible prices by auction ID.
     refs = dict(re.findall(r'id:"([a-f0-9-]{36})",priceAlgorithm:.{1,430}?sku:"([^"]+)"', page))
+    deadlines = {}
+    for key, seconds, start in re.findall(r'id:"([a-f0-9-]{36})",priceAlgorithm:"[^"]+",state:"active",duration:(\d+),startAt:"([^"]+)",endedAt:null',page):
+        try:
+            deadlines[key] = int((datetime.fromisoformat(start.replace("Z","+00:00")).timestamp()+int(seconds))*1000)
+        except (ValueError, OverflowError):
+            continue
     seen = set()
     for uid, body in re.findall(r'<a [^>]*href="[^"]*/auctions/([a-f0-9-]{36})"[^>]*>(.*?)</a>', page, re.S):
         sku = refs.get(uid, "")
@@ -65,7 +71,7 @@ def items(page, closed=None):
         if len(values) != 2 or not 0 < values[0] <= values[1] or re.search("beendet|beginnt|ended|starts", text, re.I):
             continue
         seen.add(uid)
-        yield {"sku": sku.upper(), "price": values[0], "rrp": values[1], "auction": uid}
+        yield {"sku": sku.upper(), "price": values[0], "rrp": values[1], "auction": uid, **({"endMs":deadlines[uid]} if uid in deadlines else {})}
 
 
 HISTORY = Path("history")

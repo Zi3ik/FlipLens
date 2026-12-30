@@ -9,10 +9,14 @@ export async function readBuffer() {
     return {time:new Date(stamp).toISOString(),lots:rows.map(([auction,sku,p,r,endMs])=>({auction,sku,price:p/100,rrp:r/100,endMs}))}
   }))
 }
-export function rank(saved,scans,archive,clock){
+export function rank(saved,scans,archive,clock,checks={}){
   const ids=new Set(saved.map(s=>s.auction)), byId=new Map()
+  for(const [id,result] of Object.entries(checks)){
+    if(result.state==='ended'&&result.last&&clock-result.endedAt<900000)byId.set(id,result.last)
+  }
   for(const s of saved) byId.set(s.auction,{...s})
   const latest=scans.at(-1)?.time
+  const full=scans.filter(h=>h.active).at(-1)
   const ended=new Set(archive.flatMap(h=>Object.keys(h.closed||{})))
   for(const h of scans){
     for(const l of h.lots){
@@ -23,13 +27,19 @@ export function rank(saved,scans,archive,clock){
   for(const l of archive.at(-1).lots)if(!byId.has(l.auction))byId.set(l.auction,{...l,time:archive.at(-1).time})
   return [...byId.values()].map(l=>{
     const pinned=ids.has(l.auction)
-    const ttl=Math.ceil((l.endMs-clock)/1000)
+    const check=checks[l.auction]
+    const direct=full?.active.get(l.auction)
+    const listed=direct?.sku===l.sku&&clock-Date.parse(full.time)<30000
+    const checked=check?.state==='active'&&clock-check.stamp<25000
+    const endMs=(listed&&direct.endMs)||(checked&&check.endMs)||l.endMs
+    if(check?.state==='ended')ended.add(l.auction)
+    const ttl=Math.ceil((endMs-clock)/1000)
     const seen=clock-Date.parse(l.time)
     const expired=ttl<=0||ended.has(l.auction)
-    const tracked=!expired&&ttl>0&&l.time===latest&&seen>=-5000&&seen<=90000
+    const tracked=!expired&&ttl>0&&(listed||checked||(l.time===latest&&seen>=-5000&&seen<=90000))
     const status=ended.has(l.auction)?'Ended':expired?'Time up':tracked?'Tracked':'Unconfirmed'
     const order=tracked?(pinned?0:1):expired?2:3
-    return {...l,pinned,order,status,tracked,ttl}
+    return {...l,endMs,pinned,order,status,tracked,ttl,endedAt:check?.endedAt,verified:checked||listed}
   }).sort((a,b)=>a.order-b.order||(a.tracked?a.endMs-b.endMs:Date.parse(b.time)-Date.parse(a.time)))
 }
 export const countdown=l=>l.tracked?Math.floor(l.ttl/60)+':'+String(l.ttl%60).padStart(2,'0'):''
@@ -66,7 +76,11 @@ export function catalogue(html,now){
     return {...models.get(sku),auction,sku,price:p/100,rrp:r/100,endMs,duration:linear?duration:null}
   })
   if(!lots.length)throw Error('No matching cards')
-  return {time:new Date(stamp).toISOString(),lots}
+  const active=new Map()
+  for(const record of auctionStates(html)){
+    if(record.state==='active'&&record.endMs>stamp)active.set(record.auction,record)
+  }
+  return {time:new Date(stamp).toISOString(),lots,active}
 }
 export function estimate(l,clock){
   if(!l.tracked||!l.duration||clock-Date.parse(l.time)>22000||l.endMs<=clock)return null
@@ -106,4 +120,23 @@ function metadata(html){
     }catch{}
   }
   return out
+}
+
+function* auctionStates(html){
+  const pattern=/id:"([a-f0-9-]{36})",priceAlgorithm:"[^"]+",state:"(active|ended)",duration:(\d+),startAt:"([^"]+)",endedAt:(null|"[^"]+"),.{1,430}?sku:"([a-zA-Z0-9._/-]{3,48})"/g
+  for(const [,auction,state,seconds,start,end,ref] of html.matchAll(pattern)){
+    const endMs=Date.parse(start)+Number(seconds)*1000
+    const endedAt=end==='null'?null:Date.parse(end.slice(1,-1))
+    if(!Number.isFinite(endMs)||(state==='active'?endedAt!==null:!Number.isFinite(endedAt)))continue
+    yield {auction,state,endMs,endedAt,sku:ref.toUpperCase()}
+  }
+}
+export function readStatus(html,lot,clock){
+  for(const r of auctionStates(html)){
+    if(r.auction!==lot.auction||r.sku!==lot.sku)continue
+    const stamp=Number(html.match(/dehydratedAt:(\d{13})/)?.[1])
+    if(r.state==='ended'&&r.endedAt<=clock+5000)return r
+    if(r.state==='active'&&r.endMs>clock&&stamp<=clock+5000&&clock-stamp<25000)return {...r,stamp}
+  }
+  return null
 }
