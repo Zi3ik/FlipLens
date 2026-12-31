@@ -49,7 +49,7 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 
 Of 2317 matched auction IDs across 20 references, 6 had a positive spread before costs, 0 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
 
-Of 30977 asks at or below €182, 12 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
+Of 30997 asks at or below €182, 12 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
 
 [Per-reference figures in cents](economics.json)
 
@@ -71,7 +71,7 @@ Research only. No pooling with direct bids. Prices in EUR, before seller costs. 
 | AR60088 | 350.22 | 190.28 | 242.19 | [Tempus Europa](https://www.catawiki.com/en/l/109293003) | 2026-12-19 | 113.00 |  |
 | ES4319 | 118.62 | 75.16 | 108.33 | [eBay](https://www.ebay.com/itm/326915501391) | 2026-09-11 | 75.04 | New with box and papers |
 | ES5221 | 117.83 | 68.83 | 100.97 | [eBay](https://www.ebay.com/itm/137375716202) | 2026-11-03 | 137.81 | New with box and papers |
-| ES5388 | 142.80 | 67.10 | 98.96 | [eBay](https://www.ebay.co.uk/itm/147391373314) | 2026-08-14 | 46.81 | Pre-owned |
+| ES5388 | 142.80 | 65.56 | 97.17 | [eBay](https://www.ebay.co.uk/itm/147391373314) | 2026-08-14 | 46.81 | Pre-owned |
 | FS5380 | 150.85 | 62.68 | 93.82 | [eBay](https://www.ebay.com/itm/800552458373) | 2026-09-17 | 47.91 | Pre-owned |
 | MK4741 | 163.63 | 111.05 | 150.06 | [eBay](https://www.ebay.com/itm/117226132379) | 2026-07-13 | 109.42 | New with box and papers |
 | MK4742 | 183.85 | 123.96 | 165.07 | [eBay](https://www.ebay.de/itm/188778541428) | 2026-12-14 | 130.14 | New with box and papers |
