@@ -7779,7 +7779,15 @@
    "https://cdn.sweetspot.auction/p/LA680WGA-1/511bb879.webp"
   ]
  },
- "LA680WGA-1B": null,
+ "LA680WGA-1B": {
+  "brand": "Casio",
+  "name": "LA680WGA-1B",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/LA680WGA-1B/091106b2.webp",
+   "https://cdn.sweetspot.auction/p/LA680WGA-1B/eca54d82.webp",
+   "https://cdn.sweetspot.auction/p/LA680WGA-1B/8b87e30b.webp"
+  ]
+ },
  "LA680WGA-4C": {
   "brand": "Casio",
   "name": "LA680WGA-4C",
