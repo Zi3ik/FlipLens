@@ -10666,7 +10666,16 @@
    "https://cdn.sweetspot.auction/p/VT-LSB-001/a690716d.webp"
   ]
  },
- "VT-LSL-001": null,
+ "VT-LSL-001": {
+  "brand": "Valuchi",
+  "name": "Lunar Calendar Silber",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/VT-LSL-001/14ae86d0.webp",
+   "https://cdn.sweetspot.auction/p/VT-LSL-001/e9c060b0.webp",
+   "https://cdn.sweetspot.auction/p/VT-LSL-001/48d82a08.webp",
+   "https://cdn.sweetspot.auction/p/VT-LSL-001/d023f7de.webp"
+  ]
+ },
  "VT-OVAL-BC": {
   "brand": "Valuchi",
   "name": "Ovale Zweifarbig Weiß MOP",
