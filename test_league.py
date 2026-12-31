@@ -48,3 +48,22 @@ class League(unittest.TestCase):
         self.assertEqual(self.s['priced'],0)
         l.play(self.s,[(120,'main',dict(lots=[lot(8)]))])
         self.assertEqual(self.s['priced'],1)
+
+    def test_sold_guard(self):
+        rows=[dict(source='eBay',currency='GBP',cents=10508,buyerFee=358),
+              dict(source='Ricardo',currency='CHF',cents=1500),
+              dict(source='Mercari JP',yen=3700)]
+        limits=l.sale_limits(dict(research={'AAA':rows}))
+        self.assertEqual(limits,{'AAA':10508})
+        self.s.update(limits=limits,limitTime=106)
+        l.tick(self.s,107,[lot(7,80)])
+        self.assertFalse(self.s['accounts']['Experimental']['open'])
+        l.tick(self.s,108,[lot(8,50)])
+        self.assertEqual(self.s['accounts']['Experimental']['open'][0]['target'],10508)
+
+    def test_japan(self):
+        import tracker
+        r=dict(sku='DZ4309',url='https://jp.mercari.com/en/item/m59596209618',yen=3700,checked='2026-12-31')
+        items=list(tracker.mercari(dict(mercari=[r,r,dict(r,url='https://example.com')]),l.datetime(2026,12,31).date()))
+        self.assertEqual(len(items),1)
+        self.assertNotIn('cents',items[0])

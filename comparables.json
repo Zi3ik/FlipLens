@@ -1180,5 +1180,14 @@
       "eur": 112,
       "checked": "2026-12-31"
     }
+  ],
+  "mercari": [
+    {
+      "sku": "DZ4309",
+      "url": "https://jp.mercari.com/en/item/m59596209618",
+      "yen": 3700,
+      "checked": "2026-12-31",
+      "condition": "Used, scratches and wear, running when listed. Battery life unknown"
+    }
   ]
 }

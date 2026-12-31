@@ -12,7 +12,7 @@
 <label>Your cost (€)<input id="cost" type="number" inputmode="decimal" min="0" max="999999" step=".01" value="130"></label>
 <div><small>Break-even</small><output id="target"></output></div></div>
 <small>Assumes a 14% selling fee and €18 in costs. Before tax and labour. Change €130 to your own purchase price.</small>
-<div class="row"><label>Source<select id="source"><option value="">All sources</option><option>Catawiki</option><option>Catawiki Sold</option><option>eBay</option><option>Tempus Europa</option><option>Ricardo</option></select></label><button id="refresh">Refresh ↻</button></div>
+<div class="row"><label>Source<select id="source"><option value="">All sources</option><option>Catawiki</option><option>Catawiki Sold</option><option>eBay</option><option>Tempus Europa</option><option>Ricardo</option><option>Mercari JP</option></select></label><button id="refresh">Refresh ↻</button></div>
 <section class="box2" id="audit" hidden></section>
 <details class="box2" id="discovery" hidden><summary id="coverage"></summary><div id="priorities"></div></details>
 <details id="tracking" class="box2"><summary id="summary">Auction tracking</summary><div id="auctions"></div></details>
@@ -22,7 +22,7 @@
 <p>Final bids and sold labels do not prove settlement. Catawiki medians use at least three distinct bids checked within 30 days. Check dates are not sale dates. Tempus Europa archives Catawiki lots. Condition, shipping and accessories can vary.</p>
 <script>
 const by=id=>document.getElementById(id), euro=n=>(n/100).toLocaleString('en-IE',{style:'currency',currency:'EUR'}), base='https://raw.githubusercontent.com/Zi3ik/FlipLens/main/'
-const money=(source,n)=>source==='Ricardo'?'CHF '+(n/100).toFixed(2):euro(n)
+const money=(source,n)=>source==='Mercari JP'?'¥'+n.toLocaleString('en-US'):source==='Ricardo'?'CHF '+(n/100).toFixed(2):euro(n)
 function discovery(d){
  const q=d.queue,box=by('discovery'),list=by('priorities')
  box.hidden=!q
@@ -86,7 +86,7 @@ function watch(d){
  }
  const check=d.checks?.Catawiki
  if(check)el(area,'small',['403','401'].includes(check.status)?'Direct feed unavailable. Tracking relies on daily public searches.':'Latest direct check · '+new Date(check.at*1000).toLocaleString('en-GB',{timeZone:'Europe/Vienna'})+' Vienna · '+check.status)
- el(area,'small','Ricardo amounts stay in CHF. Only eligible Catawiki bids enter the EUR calculation.')
+ el(area,'small','Mercari JP stays in JPY and Ricardo in CHF. Only eligible Catawiki bids enter the EUR calculation.')
 }
 let data,rows=[],updated=''
 function el(parent,tag,value,cls=''){
@@ -142,7 +142,7 @@ function draw(){
    }
   }
   for(const name of new Set(shown.map(x=>x.source))){
-   const values=shown.filter(x=>x.source===name).map(x=>x.cents)
+   const values=shown.filter(x=>x.source===name).map(x=>x.yen??x.cents)
    el(card,'div',name+' · '+values.length+'  ·  '+money(name,Math.min(...values))+(values.length>1?' – '+money(name,Math.max(...values)):''),'tag')
   }
   const details=el(card,'details','');details.open=open.has(sku)||!!q&&norm(q)===norm(sku)
@@ -150,11 +150,11 @@ function draw(){
   for(const x of shown){
    const line=el(details,'div','','lot'),row=el(line,'div','','row')
    const a=el(row,'a',x.source+' ↗');a.href=x.url;a.target='_blank';a.rel='noopener noreferrer'
-   el(row,'strong',money(x.source,x.cents))
+   el(row,'strong',money(x.source,x.yen??x.cents))
    if(x.source==='Tempus Europa'&&x.archive){
     const archive=el(row,'a','Archive ↗');archive.href=x.archive;archive.target='_blank';archive.rel='noopener noreferrer'
    }
-   el(line,'small',[x.date?(x.dateInferred?'Approx. ':'Sold ')+x.date:(x.source==='Ricardo'?'Sale date unknown · ':'')+'Checked '+x.checked,x.condition||'Condition unknown',x.kit&&x.kit!=='Unknown'?x.kit:(/box|paper|packaging/i.test(x.condition||'')?'':'Box and papers unknown'),x.buyerFee===null?'Includes unknown buyer fee':''].filter(Boolean).join(' · '))
+   el(line,'small',[x.date?(x.dateInferred?'Approx. ':'Sold ')+x.date:(['Ricardo','Mercari JP'].includes(x.source)?'Sale date unknown · ':'')+'Checked '+x.checked,x.condition||'Condition unknown',x.kit&&x.kit!=='Unknown'?x.kit:(/box|paper|packaging/i.test(x.condition||'')?'':'Box and papers unknown'),x.buyerFee===null?'Includes unknown buyer fee':''].filter(Boolean).join(' · '))
   }
  }
  by('status').textContent=count?count+' references · '+total+' records':'No matching sales. Try another reference or source.'

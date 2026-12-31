@@ -132,6 +132,23 @@ def swiss(db, today):
             continue
 
 
+def mercari(db,today):
+    seen=set()
+    for r in db.get('mercari',[]):
+        try:
+            url=r['url']
+            if url in seen or not re.fullmatch(r'https://jp[.]mercari[.]com/en/item/m[0-9]{10,12}',url):
+                continue
+            if type(r['yen'])!=int or not 0<r['yen']<100000000 or date.fromisoformat(r['checked'])>today:
+                continue
+            if not re.fullmatch(r'[A-Z0-9./-]{5,48}',r['sku']):
+                continue
+            seen.add(url)
+            yield dict(r,source='Mercari JP',currency='JPY')
+        except (TypeError,KeyError,ValueError):
+            continue
+
+
 def export(folder,now,catalog=None):
     import results
     db=json.loads(Path("comparables.json").read_text())
@@ -150,6 +167,8 @@ def export(folder,now,catalog=None):
             for field in ("condition","kit"):
                 if field in meta[r["url"]]:
                     r[field]=meta[r["url"]][field]
+    for r in mercari(db,now.date()):
+        extras.setdefault(r['sku'],[]).append(r)
     for r in swiss(db,now.date()):
         extras.setdefault(r["sku"],[]).append(r)
     for uid,r in state["sales"].items():

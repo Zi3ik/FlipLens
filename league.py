@@ -28,7 +28,21 @@ def book(w,t,offers):
         held.add(row['sku'])
     assert w['cash']+sum(x['ask']+1800 for x in w['open'])==100000+w['marks']
 
-def mark(w,t,shops,bids):
+def sale_limits(market):
+    # A single weak result may lower a simulation target, never create a signal.
+    limits={}
+    for sku,rows in market.get('research',{}).items():
+        for source in ('eBay','Tempus Europa','Catawiki Sold','Catawiki'):
+            prices=[r['cents'] for r in rows if r.get('source')==source and
+                    type(r.get('cents'))==int and r['cents']>0 and
+                    r.get('currency','EUR') in ('USD','EUR','GBP') and
+                    (source!='eBay' or r.get('buyerFee') is not None)]
+            if prices:
+                cap=int(median(prices))
+                limits[sku]=min(limits.get(sku,cap),cap)
+    return limits
+
+def mark(w,t,shops,bids,limits=None):
     # Simulated liquidation after 24h only with a newer independent shop observation.
     remaining=[]
     for p in w['open']:
@@ -38,6 +52,7 @@ def mark(w,t,shops,bids):
             remaining.append(p)
             continue
         value=min(price*75//100,bids.get(sku,price))*90//100
+        value=min(value,(limits or {}).get(sku,value))
         net=margin(value,p['ask'])
         w['cash']+=p['ask']+1800+net
         w['marks']+=net
@@ -72,8 +87,9 @@ def tick(s,t,rows):
             p['checks']+=1
             p['best']=min(p['best'],round(current[k]['price']*100))
     bids=s['bids'] if 0<t-s['bidTime']<=DAY else {}
+    limits=s.get('limits',{}) if 0<t-s.get('limitTime',0)<=DAY else {}
     for w in s['accounts'].values():
-        mark(w,t,s['shops'],bids)
+        mark(w,t,s['shops'],bids,limits)
     offers={n:[] for n in NAMES}
     for k,r in current.items():
         uid=r['auction']
@@ -114,6 +130,7 @@ def tick(s,t,rows):
                     continue
                 target=min(shop*70//100,bid or shop) if shop else bid
                 required=round(600+2200*cheaper)
+            target=min(target,limits.get(k,target))
             edge=margin(target,ask)
             if edge<required:
                 continue
@@ -187,6 +204,22 @@ def write(path,d):
     tmp.write_text(json.dumps(d,separators=(',',':'),allow_nan=False))
     tmp.replace(path)
 
+def price_report(folder,live,replay):
+    def read(name):
+        p=folder/name
+        return json.loads(p.read_text()) if p.exists() else {}
+    m=read('marketplace.json')
+    b=read('behavior.json')
+    keys={x['sku'] for block in (live,replay) for w in block['accounts'].values() for x in w['open']}
+    prices={}
+    for k in keys:
+        stats=b.get('models',{}).get(k,{})
+        prices[k]=dict(name=' · '.join(v for v in m.get('catalog',{}).get(k,[])[:2] if v),
+                       low=stats.get('low'),typical=stats.get('median'),count=stats.get('n',0),
+                       bids=[x['eur'] for x in m.get('evidence',{}).get(k,[])],
+                       sales=m.get('research',{}).get(k,[]))
+    return dict(models=prices,observed=b.get('time'),checked=m.get('last'))
+
 def publish(folder,now):
     path=folder/'league_state.json'
     t=int(now.timestamp())
@@ -214,6 +247,12 @@ def publish(folder,now):
             data['bids']={k:round(median(x['eur'] for x in rows)*100)
                           for k,rows in p['evidence'].items() if len(rows)>=3}
             data['bidTime']=p['last']
+    market=folder/'marketplace.json'
+    if market.exists():
+        m=json.loads(market.read_text())
+        if 0<=t-m['last']<DAY:
+            data['limits']=sale_limits(m)
+            data['limitTime']=t
     tracking=json.loads((folder/'tracker.json').read_text())
     known=list(tracking['sales'].values())
     delays=[(datetime.fromisoformat(x['checked']).date()-datetime.fromtimestamp(x['first'],timezone.utc).date()).days
@@ -228,7 +267,8 @@ def publish(folder,now):
                    days=median(delays) if len(delays)>=5 else None,
                    cohorts=cohorts)
     write(path,data)
-    write(folder/'league.json',dict(live=summary(data),replay=json.loads((folder/'league_replay.json').read_text()),
+    replay=json.loads((folder/'league_replay.json').read_text())
+    write(folder/'league.json',dict(live=summary(data),replay=replay,prices=price_report(folder,data,replay),
                                    liquidity=liquidity,updated=t))
 
 if __name__=='__main__':

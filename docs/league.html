@@ -11,6 +11,9 @@ a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}nav,.row{
 <div class="row"><div><button id="live" aria-pressed="true">Forward</button> <button id="replay" aria-pressed="false">24h replay</button></div><small id="status" role="status">Loading observations…</small></div>
 <div id="range"></div><div class="grid" id="accounts"></div>
 <p id="stats"></p>
+<h2>Price check · open positions</h2>
+<p id="sourceTime"></p><div id="prices" class="grid"></div>
+<p>Break-even includes €18 costs and a 14% fee. Sweetspot lows are asking prices from distinct auctions. The comparison uses the latest data even in replay. It does not rewrite earlier decisions. A single sale may differ in condition or accessories.</p>
 <section><div class="row"><b>Forward alerts · Conservative</b><button id="notify">Enable tab alerts</button></div>
 <div id="alerts" aria-live="polite"></div><small id="hint">Checks every minute while this page is open. Verify price and availability.</small></section>
 <h2>How often did waiting help?</h2>
@@ -19,7 +22,7 @@ a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}nav,.row{
 <h2>Resale follow-up</h2><section id="liquidity"></section>
 <p>Each window counts results found during the first 7, 30 or 90 calendar days among tracked lots old enough to observe. Missing outcomes stay in the denominator. This measures archive coverage. Actual time to resale is unknown.</p>
 <h2>Reading the comparison</h2>
-<p>Each entry needs five other auction IDs. The engine reserves €18 per purchase, deducts 14% from the exit estimate and caps each initial cost at €200. Bids use a median of at least three eligible results. Shop prices can overstate resale value.</p>
+<p>Each entry needs five other auction IDs. The engine reserves €18 per purchase, deducts 14% from the exit estimate and caps each initial cost at €200. Bids use a median of at least three eligible results. Shop prices can overstate resale value. New forward targets and simulated exits are capped by the lowest eligible source median in euros, even with one result. Foreign prices without a conversion stay separate.</p>
 <p>After 24 hours a later shop observation may produce a simulated exit with a further discount. Bid-backed entries also require current bid evidence. Model P&amp;L excludes open inventory. No resale by these accounts has been verified.</p>
 <p>Replay uses archived observations in time order at launch. Forward starts with fresh balances and carries over price history and learning. First-page samples target one minute. Wider scans, publishing delays and gaps affect coverage. Repeated quotes count each time.</p>
 <script>
@@ -28,9 +31,38 @@ let mode='live',data,on=false,seen=new Set()
 function add(p,tag,v='',cls=''){let e=document.createElement(tag);e.className=cls;e.textContent=v;p.append(e);return e}
 function row(p,a,b){let r=add(p,'div','','row');add(r,'span',a);add(r,'b',b)}
 const desc={Conservative:'Requires shop and bid evidence. Minimum edge €15 and 10% of cost.',Experimental:'Accepts a shop estimate alone. Minimum edge €10 in the cheaper half.',Autonomous:'Learns when to wait. Minimum edge varies from €6 to €28.'}
+function prices(s){
+let box=$('prices'),p=data.prices
+box.replaceChildren()
+$('sourceTime').textContent=p?.checked?'Resale records checked '+when(p.checked)+' · Sweetspot 24h ending '+(p.observed?new Date(p.observed).toLocaleString():'unknown'):'Waiting for price report'
+let groups=new Map()
+for(let [n,w] of Object.entries(s.accounts))for(let x of w.open){
+let key=x.sku+'|'+x.ask
+if(!groups.has(key))groups.set(key,{x,names:[]})
+groups.get(key).names.push(n)}
+if(!groups.size)add(box,'small','No open positions')
+for(let {x,names} of groups.values()){
+let info=p?.models[x.sku],c=add(box,'article')
+add(c,'small',names.join(' / '));add(c,'h3',x.sku)
+if(info?.name)add(c,'small',info.name)
+row(c,'Ask',eu(x.ask));row(c,'Break-even',eu(Math.ceil((x.ask+1800)*100/86)));row(c,'Model target at entry',eu(x.target))
+if(!info)continue
+let a=add(c,'a','Resale records ↗','line');a.style.display='block';a.href='./resale.html?sku='+encodeURIComponent(x.sku)
+if(!info.sales.length&&!info.bids.length)add(c,'em','No exact resale record')
+if(info.bids.length)row(c,'Final bids × '+info.bids.length,eu(Math.min(...info.bids)*100)+' – '+eu(Math.max(...info.bids)*100))
+for(let src of new Set(info.sales.map(z=>z.source))){
+let records=info.sales.filter(z=>z.source===src),v=records.map(z=>z.yen??z.cents).sort((a,b)=>a-b),mid=(v[Math.floor(v.length/2)]+v[Math.floor((v.length-1)/2)])/2
+let foreign=src==='Mercari JP'||src==='Ricardo'
+row(c,src+(v.length>1?' median × '+v.length:''),src==='Mercari JP'?'¥'+mid.toLocaleString('en-US'):src==='Ricardo'?'CHF '+(mid/100).toFixed(2):eu(mid))
+if(!foreign){let net=Math.round(mid*.86)-1800-x.ask
+add(c,net<0?'em':'div','Net at that price '+eu(net))}
+let r=records[0];add(c,'small',[r.condition,r.date].filter(Boolean).join(' · '))}
+if(info.count){add(c,'div','Sweetspot · '+info.count+' lows','line');row(c,'Lowest ask',eu(info.low*100));row(c,'Median low',eu(info.typical*100))}
+}}
 function render(){
 if(!data)return
 let s=data[mode],a=$('accounts'),learn=$('learning'),liq=$('liquidity'),q=data.liquidity
+prices(s)
 let expanded=[...a.querySelectorAll('details[open]')].map(e=>e.dataset.name)
 a.replaceChildren();learn.replaceChildren();liq.replaceChildren()
 $('range').textContent=when(s.start)+' → '+when(s.last)
