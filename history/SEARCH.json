@@ -10,7 +10,7 @@
   {
     "sku": "A17376A31L1S1",
     "reference": "A17376A31L1S1",
-    "auctions": 67,
+    "auctions": 68,
     "bids_valid_next_week": 2,
     "query": "site:catawiki.com/en/l/ \"A17376A31L1S1\"",
     "alternative": "site:catawiki.com/nl/l/ \"A17376A31L1S1\""
@@ -106,7 +106,7 @@
   {
     "sku": "80120-3NM-NIN",
     "reference": "80120-3NM-NIN",
-    "auctions": 38,
+    "auctions": 39,
     "bids_valid_next_week": 0,
     "query": "site:catawiki.com/en/l/ \"80120-3NM-NIN\"",
     "alternative": "site:catawiki.com/nl/l/ \"80120-3NM-NIN\""
@@ -122,7 +122,7 @@
   {
     "sku": "MK9152",
     "reference": "MK9152",
-    "auctions": 24,
+    "auctions": 25,
     "bids_valid_next_week": 0,
     "query": "site:catawiki.com/en/l/ \"MK9152\"",
     "alternative": "site:catawiki.com/nl/l/ \"MK9152\""
@@ -146,7 +146,7 @@
   {
     "sku": "15140-SA-T-9-NNB",
     "reference": "15140-SA-T-9-NNB",
-    "auctions": 41,
+    "auctions": 42,
     "bids_valid_next_week": 0,
     "query": "site:catawiki.com/en/l/ \"15140-SA-T-9-NNB\"",
     "alternative": "site:catawiki.com/nl/l/ \"15140-SA-T-9-NNB\""
@@ -178,10 +178,18 @@
   {
     "sku": "AI6057-SSL20-330-2",
     "reference": "AI6057-SSL20-330-2",
-    "auctions": 63,
+    "auctions": 64,
     "bids_valid_next_week": 3,
     "query": "site:catawiki.com/en/l/ \"AI6057-SSL20-330-2\"",
     "alternative": "site:catawiki.com/nl/l/ \"AI6057-SSL20-330-2\""
+  },
+  {
+    "sku": "NJ0151-88L",
+    "reference": "NJ0151-88L",
+    "auctions": 62,
+    "bids_valid_next_week": 4,
+    "query": "site:catawiki.com/en/l/ \"NJ0151-88L\"",
+    "alternative": "site:catawiki.com/nl/l/ \"NJ0151-88L\""
   },
   {
     "sku": "AR60092",
@@ -190,13 +198,5 @@
     "bids_valid_next_week": 4,
     "query": "site:catawiki.com/en/l/ \"AR60092\"",
     "alternative": "site:catawiki.com/nl/l/ \"AR60092\""
-  },
-  {
-    "sku": "NJ0151-88L",
-    "reference": "NJ0151-88L",
-    "auctions": 61,
-    "bids_valid_next_week": 4,
-    "query": "site:catawiki.com/en/l/ \"NJ0151-88L\"",
-    "alternative": "site:catawiki.com/nl/l/ \"NJ0151-88L\""
   }
 ]
