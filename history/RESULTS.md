@@ -19,7 +19,7 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 | AB0147101B1X1 | 2 | — | — | 3939.78 | — |
 | AI2008-04010-400-J | 6 | 229.50 | — | 251.97 | -72.60 |
 | AI2008-2992Z-000-0 | 5 | 161.00 | — | 221.81 | -101.35 |
-| AI2008-50050-300-0 | 4 | 177.50 | — | 214.08 | -79.43 |
+| AI2008-50050-300-0 | 4 | 177.50 | — | 208.13 | -73.48 |
 | AI2008-68YZ8-800-0 | 8 | 211.00 | — | 238.44 | -74.98 |
 | AI2008-70070-300-0 | 15 | 205.00 | 600.00 | 179.29 | -20.99 |
 | AI2008-AAAA1-3A0-0 | 5 | 220.00 | 720.00 | 228.19 | -56.99 |
@@ -49,7 +49,7 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 
 Of 2334 matched auction IDs across 20 references, 6 had a positive spread before costs, 0 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
 
-Of 31243 asks at or below €182, 12 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
+Of 31261 asks at or below €182, 12 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
 
 [Per-reference figures in cents](economics.json)
 
@@ -61,7 +61,7 @@ Research only. No pooling with direct bids. Prices in EUR, before seller costs. 
 |---|---:|---:|---:|---|---|---:|---|
 | 1514118 | 319.20 | 115.46 | 155.19 | [eBay](https://www.ebay.co.uk/itm/188699178903) | 2026-08-04 | 105.08 | New with box and papers |
 | 5722364 | 430.00 | 245.50 | 306.40 | [eBay](https://www.ebay.com/itm/277804691483) | 2026-06-12 | 337.16 | New in box |
-| AI2008-50050-300-0 | — | 214.08 | 269.87 | [Tempus Europa](https://www.catawiki.com/en/l/109331050) | ≈ 2026-12-25 | 191.00 |  |
+| AI2008-50050-300-0 | — | 208.13 | 262.95 | [Tempus Europa](https://www.catawiki.com/en/l/109331050) | ≈ 2026-12-25 | 191.00 |  |
 | AR60007 | 350.22 | 223.90 | 281.28 | [Tempus Europa](https://www.catawiki.com/en/l/109396732) | 2026-12-21 | 78.00 |  |
 | AR60007 | 350.22 | 223.90 | 281.28 | [Tempus Europa](https://www.catawiki.com/en/l/109356931) | 2026-12-19 | 45.00 |  |
 | AR60007 | 350.22 | 223.90 | 281.28 | [eBay](https://www.ebay.com/itm/236509693896) | 2026-08-28 | 171.78 | New without box or papers |
@@ -72,7 +72,7 @@ Research only. No pooling with direct bids. Prices in EUR, before seller costs. 
 | ES4319 | 118.62 | 75.16 | 108.33 | [eBay](https://www.ebay.com/itm/326915501391) | 2026-09-11 | 75.04 | New with box and papers |
 | ES5221 | 117.83 | 68.83 | 100.97 | [eBay](https://www.ebay.com/itm/137375716202) | 2026-11-03 | 137.81 | New with box and papers |
 | ES5388 | 142.80 | 65.56 | 97.17 | [eBay](https://www.ebay.co.uk/itm/147391373314) | 2026-08-14 | 46.81 | Pre-owned |
-| FS5380 | 150.85 | 62.68 | 93.82 | [eBay](https://www.ebay.com/itm/800552458373) | 2026-09-17 | 47.91 | Pre-owned |
+| FS5380 | 150.85 | 61.82 | 92.82 | [eBay](https://www.ebay.com/itm/800552458373) | 2026-09-17 | 47.91 | Pre-owned |
 | MK4741 | 163.63 | 111.05 | 150.06 | [eBay](https://www.ebay.com/itm/117226132379) | 2026-07-13 | 109.42 | New with box and papers |
 | MK4742 | 183.85 | 123.96 | 165.07 | [eBay](https://www.ebay.de/itm/188778541428) | 2026-12-14 | 130.14 | New with box and papers |
 | MK4742 | 183.85 | 123.96 | 165.07 | [eBay](https://www.ebay.com/itm/117146703861) | 2026-06-22 | 122.21 | New with box and papers |
