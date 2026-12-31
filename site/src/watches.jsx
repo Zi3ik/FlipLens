@@ -92,7 +92,7 @@ export function Alerts({alerts:a,models,openLot}){
  {fire&&!a.open&&<aside className="notice" role="status"><BellRing size={19}/><button onClick={()=>visit(fire)}>{titleOf(fire)}<small>{fire.sku} · Tracked now{a.notice.count>1?' · +'+(a.notice.count-1)+' more':''}</small></button><button aria-label="Dismiss" onClick={()=>a.notify(null)}><X size={16}/></button></aside>}
  <dialog className="alerts" ref={dialog} onCancel={()=>a.show(false)} aria-label="Auction alerts">
  <div className="ahead"><Bell size={19}/> Auction alerts<button aria-label="Close alerts" onClick={()=>a.show(false)}><X size={20}/></button></div>
- <p>Get a notice here when a matching auction is tracked. Keep FlipLens open. Saved in this browser.</p>
+ <p>Matches appear in Watchlist. Keep FlipLens open for notices. Saved in this browser.</p>
  <div className="modes">{['Models','Brands','Following'].map(t=><button key={t} aria-pressed={tab===t} onClick={()=>{choose(t);search('')}}>{t}{t==='Following'?' '+a.rules.length:''}</button>)}</div>
  <input aria-label="Search alerts" placeholder="Brand, model or reference" value={q} onChange={e=>search(e.target.value)}/>
  <div className="options" key={tab+q}>

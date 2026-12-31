@@ -175,3 +175,29 @@ body:has(.charts[open]){overflow:hidden}
 .periods button[aria-pressed=true]{color:var(--ink);border-color:color-mix(in srgb,var(--ink) 35%,transparent);background:color-mix(in srgb,var(--ink) 9%,transparent)}
 .periodWait{padding:42px 0;color:#b9bac4;font-size:14px}
 @media(max-width:450px){.periods button{flex:1;padding:8px 2px}.chartStats{margin:14px 0}.reading span{text-align:right}.reading strong{flex-shrink:0}}
+.modes .retailOnly{margin-left:auto;color:#b1caff}
+.lot .amt .shopPrice{font:500 11px Inter,sans-serif;letter-spacing:-.02em;color:#acc4e7;max-width:none;overflow:visible}
+.following{display:flex;gap:7px;overflow:auto;max-height:92px;flex-wrap:wrap;padding:4px 14px 10px}
+.following button,.targetBox span,.preset>div{display:flex;align-items:center;gap:8px}
+.following button{color:#ffd591;font-size:12px;background:#ffbc5b0d;border:1px solid #ffc16e27;border-radius:16px;text-align:left;padding:6px 11px;overflow-wrap:anywhere;max-width:100%}
+.following svg{flex-shrink:0}
+.targetBox,.preset{padding:13px 15px;border-radius:15px;background:linear-gradient(115deg,#ab80ff14,#ffffff05);border:1px solid #be9dff29;box-shadow:inset 0 1px #ffffff0f}
+.targetBox{display:grid;justify-items:center;gap:6px;width:100%;margin-top:5px}
+.targetBox span{font-size:13px;color:#dac2ff}
+.targetBox strong{font-size:20px;letter-spacing:-.03em}
+.targetBox em{display:inline-block;font:500 13px Inter,sans-serif;letter-spacing:0;margin-left:6px}
+.targetBox small,.calculator small{font-size:12px;color:#a8a6b0;line-height:1.45}
+.calculator{display:grid;gap:15px;padding:22px;font-size:14px}
+.calculator>strong{font-weight:550;overflow-wrap:anywhere}
+.preset>div{justify-content:space-between;font-size:13px}
+.preset span,.resetTarget{color:#cdb4ff;font-size:12px}
+.preset input[type=range]{accent-color:#ba90ff;flex:1;min-width:0;height:32px;cursor:pointer}
+#salePercent{width:63px;background:#ffffff0b;border:var(--line);border-radius:8px;font-size:16px;padding:6px;text-align:center;margin:8px 0}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 14px}
+.fields label,.profit{font-size:13px;color:#cbc9d3}
+.palette .fields input{color:white;font-size:16px}
+.resetTarget{grid-column:span 2;text-align:right}
+.profit strong{display:block;margin-top:12px;font-size:20px;font-variant-numeric:tabular-nums;letter-spacing:-.03em;overflow-wrap:anywhere}
+@media(max-width:520px){.calculator{padding:14px;gap:10px}.preset{padding:10px}.preset span,.preset small,.calculator small{font-size:11px}.lot .amt .shopPrice{font-size:9px}.watchrow .amt:has(.shopPrice){max-width:86px}.fields label{font-size:12px}.modes .retailOnly{font-size:11px}}
+@media(max-width:360px){.modes .retailOnly{font-size:10px}.modes{flex-wrap:wrap}.watchrow .amt:has(.shopPrice){max-width:76px}.lot .amt .shopPrice{font-size:8px}}
+.frame{scroll-margin-top:94px}.frame .search button[aria-label=Back]{padding:6px;flex-shrink:0}
