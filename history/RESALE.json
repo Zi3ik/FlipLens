@@ -60,7 +60,7 @@
       "break_even": 75.77,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 78,
+      "affordable": 77,
       "reason": "Retail gap",
       "brand": "Daniel Wellington",
       "model": "Classic Mesh Onyx Black",
@@ -128,7 +128,7 @@
       "break_even": 90.2,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 133,
+      "affordable": 134,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -196,7 +196,7 @@
       "break_even": 79.87,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 25,
+      "affordable": 24,
       "reason": "Daily rotation",
       "brand": "Ice-Watch",
       "model": "ICE Power Sunset Violet Night Pink",
@@ -205,5 +205,5 @@
     }
   ],
   "eligible": 835,
-  "targetLots": 889
+  "targetLots": 888
 }
