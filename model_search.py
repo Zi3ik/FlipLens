@@ -21,6 +21,7 @@ TERMS = {
 
 
 def clean(value):
+    value=re.sub(r"(?<=\d),(?=\d)", ".", str(value or ""))
     return " ".join(re.sub(r"[^\w .+/-]", " ", str(value or "")).split())[:110]
 
 

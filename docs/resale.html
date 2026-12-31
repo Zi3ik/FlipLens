@@ -8,7 +8,7 @@
 <body><nav><a href="./">← FlipLens<em>.</em></a><a href="https://github.com/Zi3ik/FlipLens/blob/main/history/RESULTS.md">Full report ↗</a></nav>
 <h1>Resale prices<em>.</em></h1>
 <p>Compare final bids with individual sold listings. Each source stays separate.</p>
-<div class="box"><label>Watch reference<input type="search" id="query" placeholder="Search e.g. AR60087" autocomplete="off"></label>
+<div class="box"><label>Watch reference<input type="search" id="query" placeholder="Brand, model, size or SKU" autocomplete="off"></label>
 <label>Your cost (€)<input id="cost" type="number" inputmode="decimal" min="0" max="999999" step=".01" value="130"></label>
 <div><small>Break-even</small><output id="target"></output></div></div>
 <small>Assumes a 14% selling fee and €18 in costs. Before tax and labour. Change €130 to your own purchase price.</small>
@@ -32,8 +32,10 @@ function discovery(d){
  el(list,'small','Last 24h · '+q.eligible+' searchable references with fewer than three eligible bids. Counts show auction IDs with asks of €182 or less, including repeat models. These are research targets, not confirmed sales.')
  for(const r of q.models){
   const line=el(list,'div','','row lot')
-  el(line,'strong',r.sku)
+  const ref=el(line,'button',r.sku+' ↓')
+  ref.onclick=()=>{by('source').value='';by('query').value=r.sku;draw();by('status').scrollIntoView()}
   el(line,'span',r.affordable+' auctions · '+r.bids+'/3 bids')
+  el(list,'small',[r.brand,r.model].filter(Boolean).join(' · '))
   el(list,'small',r.reason+' · Low '+euro(Math.round(r.ask*100))+' · Break-even resale '+euro(Math.round(r.break_even*100)))
  }
 }
@@ -79,6 +81,15 @@ let data,rows=[],updated=''
 function el(parent,tag,value,cls=''){
  const e=document.createElement(tag);e.className=cls;e.textContent=value;parent.append(e);return e
 }
+const norm=s=>s.toUpperCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^A-Z0-9]/g,'')
+function matchesRef(sku,q){
+ const fields=data.catalog?.[sku]||[]
+ const words=q.split(/\s+/).filter(x=>norm(x))
+ if(!words.length)return !q
+ if(data.catalog?.[q])return sku===q
+ if(norm(sku).includes(norm(q)))return true
+ return words.every(w=>[sku,...fields].some(f=>norm(f).includes(norm(w))))
+}
 function draw(){
  const cost=by('cost'),n=cost.validity.valid&&cost.value!==''?Math.round(cost.valueAsNumber*100):null
  by('target').textContent=n==null?'—':euro(Math.ceil((n+1800)*100/86))
@@ -89,10 +100,12 @@ function draw(){
  let count=0,total=0
  for(const [sku,items] of rows){
   const shown=items.filter(x=>!source||x.source===source)
-  if(!sku.replaceAll('.','-').includes(q)||!shown.length)continue
+  if(!matchesRef(sku,q)||!shown.length)continue
   total+=shown.length;count++
   const card=el(list,'article','');card.dataset.sku=sku
   const head=el(card,'div','','row');el(head,'h2',sku)
+  const names=data.catalog?.[sku]
+  if(names)el(card,'div',names.filter(Boolean).join(' · '),'tag')
   const bids=shown.filter(x=>x.source==='Catawiki'&&!x.tracked).map(x=>x.cents).sort((a,b)=>a-b)
   if(bids.length>=3){
    const half=bids.length/2,mid=(bids[Math.floor(half)]+bids[Math.ceil(half)-1])/2
@@ -121,6 +134,21 @@ function draw(){
   }
  }
  by('status').textContent=count?count+' references · '+total+' records':'No matching sales. Try another reference or source.'
+ if(q&&!source&&data.catalog){
+  const sold=new Set(rows.map(([k])=>k))
+  const found=Object.keys(data.catalog).filter(k=>!sold.has(k)&&matchesRef(k,q))
+  if(found.length){
+   if(!count)by('status').textContent='No sale records yet · '+found.length+' matching references'
+   const panel=el(list,'section','','box2')
+   el(panel,'h2','Catalog matches without sales')
+   for(const sku of found.slice(0,20)){
+    const row=el(panel,'div','','lot')
+    el(row,'strong',sku)
+    el(row,'small',data.catalog[sku].filter(Boolean).join(' · '))
+   }
+   if(found.length>20)el(panel,'small','Showing the first 20. Add a size, colour or reference to narrow results.')
+  }
+ }
  by('stamp').textContent=updated
 }
 async function load(){
