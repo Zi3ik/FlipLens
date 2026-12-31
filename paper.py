@@ -221,7 +221,7 @@ def step(state, t, rows, retail, fresh, bids, past, archive=False, scanned=None)
     return sorted(picks,key=lambda r:(r["action"]!="Paper buy",-r["estimate"])),events
 
 
-def publish(folder, now, rows, candidates, fresh, medians, closed, scanned=None, evidence=None):
+def publish(folder, now, rows, candidates, fresh, medians, closed, scanned=None, evidence=None, research=None):
     root = folder/"paper"
     root.mkdir(exist_ok=True)
     file = root/"state.json"
@@ -243,6 +243,7 @@ def publish(folder, now, rows, candidates, fresh, medians, closed, scanned=None,
     report = {k:v for k,v in state.items() if k not in ("pending","positions","adaptive")}
     evidence=evidence or {}
     report["evidence"]=evidence
+    report["research"]=research or {}
     report["coverage"]={"bids":sum(map(len,evidence.values())),"models":len(evidence),
                         "usable":sum(len(v)>=3 for v in evidence.values()),
                         "matched":sum(r["bid"] is not None for r in picks)}

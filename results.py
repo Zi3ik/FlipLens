@@ -116,3 +116,65 @@ def discovery(history, now, best, path=Path("comparables.json")):
              "query":f'site:catawiki.com/en/l/ "{reference(s)}"',
              "alternative":f'site:catawiki.com/{page if page!="en" else "de"}/l/ "{reference(s)}"'} for s in models]
     (history/"SEARCH.json").write_text(json.dumps(rows,indent=2)+"\n")
+
+
+def research(now, path=Path("comparables.json")):
+    """Supplementary prices never count as verified bids for portfolio eligibility."""
+    from decimal import Decimal, ROUND_HALF_UP
+    from math import isfinite
+    if not path.exists():
+        return {}
+    db=json.loads(path.read_text())
+    seen={("lot",m[1]) for items in db["lots"].values() for entry in items
+          if (m:=LINK.fullmatch(entry["url"]))}
+    out={}
+    for item in db.get("research",[]):
+        try:
+            sku=item["sku"]
+            if not re.fullmatch(r"[A-Z0-9._/-]{5,48}",sku):
+                continue
+            sold=date.fromisoformat(item["date"])
+            checked=date.fromisoformat(item["checked"])
+            if not sold<=checked<=now.date() or (now.date()-sold).days>365:
+                continue
+            if item["source"]=="eBay":
+                m=re.fullmatch(r"https://www\.ebay\.(?:de|com|co\.uk|it|fr|es)/itm/(\d{10,14})",item["url"])
+                kind="ebay"
+                if item.get("offer") or item.get("ambiguous") or item.get("archive"):
+                    continue
+            elif item["source"]=="Tempus Europa":
+                m=LINK.fullmatch(item["url"])
+                kind="lot"
+                if not re.fullmatch(r"https://tempuseuropa\.com/en/used/[a-z0-9-]+/[a-z0-9-]+",item["archive"]):
+                    continue
+                if item["currency"]!="EUR":
+                    continue
+            else:
+                continue
+            if not m or (kind,m[1]) in seen:
+                continue
+            amount=item["amount"]
+            fee=item.get("buyerFee",0)
+            if type(amount)!=int or not 0<amount<10000000:
+                continue
+            if fee is not None and (type(fee)!=int or not 0<=fee<amount):
+                continue
+            if item["currency"]=="EUR":
+                rate=1
+            elif item["currency"] in ("USD","GBP"):
+                rate=item["fx"]
+                fxday=date.fromisoformat(item["fxDate"])
+                if not 0<rate<10 or not isfinite(rate) or not 0<=(sold-fxday).days<=7:
+                    continue
+            else:
+                continue
+            cents=int((Decimal(amount-(fee or 0))/Decimal(str(rate))).quantize(Decimal(1),rounding=ROUND_HALF_UP))
+            if not 0<cents<10000000:
+                continue
+            seen.add((kind,m[1]))
+            out.setdefault(sku,[]).append(dict(item,cents=cents))
+        except (ValueError,TypeError,KeyError,OverflowError):
+            continue
+    for rows in out.values():
+        rows.sort(key=lambda r:r["date"], reverse=True)
+    return out
