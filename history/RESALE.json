@@ -45,7 +45,7 @@
       "break_even": 192.71,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 13,
+      "affordable": 14,
       "reason": "Near 3 bids",
       "brand": "Hugo Boss",
       "model": "Candor Automatic Herrenuhr Edelstahl",
@@ -111,7 +111,7 @@
       "break_even": 94.35,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 142,
+      "affordable": 141,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -146,7 +146,7 @@
       "break_even": 87.8,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 132,
+      "affordable": 133,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Roségold",
@@ -205,5 +205,5 @@
     }
   ],
   "eligible": 833,
-  "targetLots": 890
+  "targetLots": 891
 }
