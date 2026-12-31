@@ -1,12 +1,12 @@
 {
   "counts": {
     "afterFee": 0,
-    "budget": 30264,
+    "budget": 30350,
     "budgetMatched": 11,
     "budgetPositive": 0,
     "gross": 5,
-    "matched": 2277,
-    "observed": 64752,
+    "matched": 2282,
+    "observed": 64933,
     "positive": 0
   },
   "models": {
@@ -14,7 +14,7 @@
       "affordable": 0,
       "auction": "01a2c811-ea9d-7183-99e9-bd7087b4b8e5",
       "ceiling": 256200,
-      "lots": 134,
+      "lots": 135,
       "low": 310716,
       "median": 300000,
       "net": -54516,
@@ -84,7 +84,7 @@
       "affordable": 0,
       "auction": "01a2cba8-d20e-75a3-9f70-8b0f3aca3064",
       "ceiling": 13938,
-      "lots": 123,
+      "lots": 124,
       "low": 27743,
       "median": 18300,
       "net": -13805,
@@ -114,7 +114,7 @@
       "affordable": 0,
       "auction": "01a2ca8f-965a-7eb0-8668-c4a6afb97cfd",
       "ceiling": 92800,
-      "lots": 142,
+      "lots": 143,
       "low": 99388,
       "median": 110000,
       "net": -6588,
@@ -134,7 +134,7 @@
       "affordable": 0,
       "auction": "01a2cc67-c99b-7e51-8d38-82c4032951cb",
       "ceiling": 7660,
-      "lots": 115,
+      "lots": 116,
       "low": 18201,
       "median": 11000,
       "net": -10541,
@@ -164,7 +164,7 @@
       "affordable": 8,
       "auction": "01a2cb3f-c37a-7243-a87f-f1ac2467f16c",
       "ceiling": 10541,
-      "lots": 125,
+      "lots": 126,
       "low": 15814,
       "median": 14350,
       "net": -5273,
@@ -174,7 +174,7 @@
       "affordable": 0,
       "auction": "01a2c89f-bfca-7c22-b58e-cdd7a175ffc5",
       "ceiling": 30880,
-      "lots": 106,
+      "lots": 105,
       "low": 43552,
       "median": 38000,
       "net": -12672,
@@ -204,12 +204,12 @@
       "affordable": 1,
       "auction": "01a2c9d2-e20f-7bc2-a84d-42f221a7a639",
       "ceiling": 13680,
-      "lots": 132,
+      "lots": 133,
       "low": 17627,
       "median": 18000,
       "net": -3947,
       "time": "2026-12-31T02:08:19.046000+00:00"
     }
   },
-  "through": "2026-12-31T17:10:38.045866+00:00"
+  "through": "2026-12-31T17:15:36.413128+00:00"
 }
