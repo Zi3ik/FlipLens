@@ -33,7 +33,8 @@ def load(now, path=Path("comparables.json"), evidence=None):
 
 
 def publish(history, now, best, quotes, surplus):
-    listings, typical, checked = load(now)
+    evidence = {}
+    listings, typical, checked = load(now,evidence=evidence)
     discovery(history,now,best)
     path = Path("comparables.json")
     metadata = {e["url"]:e for rows in json.loads(path.read_text())["lots"].values() for e in rows} if path.exists() else {}
@@ -59,6 +60,7 @@ def publish(history, now, best, quotes, surplus):
         price,mid = actual.get(sku),typical.get(sku)
         net = surplus(mid,price,100)/100 if mid and price else None
         lines.append(f"| {sku} | {len(entries)} | {fmt(mid)} | {fmt(quotes.get(sku))} | {fmt(price)} | {fmt(net)} |")
+    lines += [""] + resale_queue(history,now,actual,quotes,evidence,research(now))
     lines += ["","## Individual final bids","",
               "Condition and accessories are seller descriptions where available. Missing details are unknown. Shipping is excluded. Separate lots can share a seller.",""]
     def describe(value,url):
@@ -178,3 +180,50 @@ def research(now, path=Path("comparables.json")):
     for rows in out.values():
         rows.sort(key=lambda r:r["date"], reverse=True)
     return out
+
+
+
+def resale_queue(history, now, actual, quotes, evidence, extra):
+    """Daily rotation independent of the weekly Catawiki queue. Prices in euros."""
+    from hashlib import sha256
+    from decimal import Decimal, ROUND_CEILING
+    day = now.date().isoformat()
+    def rotation(s):
+        return sha256((day+s).encode()).hexdigest()
+    def breakeven(price):
+        return float(((Decimal(str(price))+18)/Decimal("0.86")).quantize(
+            Decimal("0.01"), rounding=ROUND_CEILING))
+    eligible = [s for s,p in actual.items() if 0 < p <= 182 and
+                re.fullmatch(r"[A-Z0-9._/-]{5,48}",s) and re.search(r"\d",s)]
+    def missing(s):
+        return len(evidence.get(s, [])) < 3
+    def gap(s):
+        return quotes.get(s,0)/breakeven(actual[s])
+    high = sorted((s for s in eligible if gap(s)>1 and missing(s)),
+                  key=lambda s:(-gap(s),s))[:4]
+    near = sorted((s for s in eligible if s not in high and
+                   0<len(evidence.get(s,[]))<3),key=rotation)[:3]
+    rest = sorted(set(eligible)-set(high+near),key=lambda s:(
+        not missing(s), len(extra.get(s,[]))>=3, rotation(s)))
+    queue = [dict(sku=s,reference=reference(s),ask=actual[s],shop=quotes.get(s),
+                  break_even=breakeven(actual[s]),bids=len(evidence.get(s,[])),
+                  supplementary=len(extra.get(s,[]))) for s in (high+near+rest)[:12]]
+    (history/"RESALE.json").write_text(json.dumps(dict(day=day,models=queue),indent=2)+"\n")
+    lines = ["## Supplementary sales by source", "",
+             "Research only. No pooling with direct bids. Prices in EUR, before seller costs. "
+             "An asterisk marks a buyer total with an unknown fee. An ≈ sign marks an inferred year. "
+             "Break-even uses (lowest daily ask + €18) / 0.86, rounded up. "
+             "A sold label does not prove payment.", "",
+             "| SKU | Shop | Ask | Break-even | Source | Sale date | EUR | Condition |",
+             "|---|---:|---:|---:|---|---|---:|---|"]
+    for s,rows in sorted(extra.items()):
+        for r in rows:
+            price = actual.get(s)
+            amounts = [quotes.get(s),price,breakeven(price) if price else None]
+            values = " | ".join("—" if v is None else f"{v:.2f}" for v in amounts)
+            condition = re.sub(r"[^a-zA-Z0-9 /().,-]", "", str(r.get("condition","")))[:80]
+            mark = " (∗)" if r.get("buyerFee",0) is None else ""
+            inferred = "≈ " if r.get("dateInferred") else ""
+            lines.append(f"| {s} | {values} | [{r['source']}]({r['url']}) | "
+                         f"{inferred}{r['date']} | {r['cents']/100:.2f}{mark} | {condition} |")
+    return lines
