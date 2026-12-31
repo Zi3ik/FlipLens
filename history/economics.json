@@ -1,12 +1,12 @@
 {
   "counts": {
     "afterFee": 1,
-    "budget": 31291,
+    "budget": 31274,
     "budgetMatched": 14,
     "budgetPositive": 0,
     "gross": 7,
-    "matched": 2330,
-    "observed": 66643,
+    "matched": 2328,
+    "observed": 66610,
     "positive": 0
   },
   "models": {
@@ -74,7 +74,7 @@
       "affordable": 0,
       "auction": "01a2cdab-f5d8-7bc2-a858-bd5898623fc1",
       "ceiling": 17120,
-      "lots": 124,
+      "lots": 123,
       "low": 22676,
       "median": 22000,
       "net": -5556,
@@ -94,7 +94,7 @@
       "affordable": 0,
       "auction": "01a2cd77-2101-7072-9c69-f12910d75066",
       "ceiling": 14239,
-      "lots": 126,
+      "lots": 125,
       "low": 27820,
       "median": 18650,
       "net": -13581,
@@ -114,7 +114,7 @@
       "affordable": 0,
       "auction": "01a2ca8f-965a-7eb0-8668-c4a6afb97cfd",
       "ceiling": 92800,
-      "lots": 143,
+      "lots": 142,
       "low": 99388,
       "median": 110000,
       "net": -6588,
@@ -144,7 +144,7 @@
       "affordable": 0,
       "auction": "01a2cb27-9d0f-7212-af2e-c6c7c05bee6e",
       "ceiling": 7574,
-      "lots": 121,
+      "lots": 122,
       "low": 20842,
       "median": 10900,
       "net": -13268,
@@ -164,7 +164,7 @@
       "affordable": 8,
       "auction": "01a2cb3f-c37a-7243-a87f-f1ac2467f16c",
       "ceiling": 10541,
-      "lots": 127,
+      "lots": 126,
       "low": 15814,
       "median": 14350,
       "net": -5273,
@@ -194,7 +194,7 @@
       "affordable": 0,
       "auction": "01a2c975-ed36-7b03-a8a2-93165914e7f2",
       "ceiling": 30450,
-      "lots": 99,
+      "lots": 100,
       "low": 33793,
       "median": 37500,
       "net": -3343,
@@ -211,5 +211,5 @@
       "time": "2026-12-31T21:15:41.540456+00:00"
     }
   },
-  "through": "2026-12-31T23:15:37.905695+00:00"
+  "through": "2026-12-31T23:20:41.272741+00:00"
 }
