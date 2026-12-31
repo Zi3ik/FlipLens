@@ -1,6 +1,7 @@
+import PaperBot from './Bot.jsx'
 import Charts from './Charts.jsx'
 import {Gallery,Alerts,Follow,useModels,useAlerts,matches,titleOf} from './watches.jsx'
-import {Bell} from 'lucide-react'
+import {Bell,Bot} from 'lucide-react'
 import {validOffers,readStatus,catalogue,estimate,evidence,rank, readBuffer, countdown} from './tracking.js'
 import React,{useEffect,useRef,useState} from 'react'
 import {createRoot} from 'react-dom/client'
@@ -18,6 +19,7 @@ const commands=[
  ['Manage alerts',Bell,'#659cff','Alerts','alerts'],
  ['Calculate resale margin',Calculator,'#aa7bff','Tool','calc'],
  ['Open watchlist',Bookmark,'#ffaf48','Collection','saved'],
+ ['Paper Bot',Bot,'#45bda4','Simulation','paper'],
  ['Market report',FileText,'#8e98ab','GitHub ↗','report']
 ]
 function Mark(){return <svg viewBox="0 0 32 32" width="29" height="29" aria-hidden="true"><path fill="#ff6464" d="M10 3H32L27 10H5ZM5 13H24L19 20H0ZM5 23H14L9 30H0Z"/></svg>}
@@ -98,6 +100,7 @@ function Patterns({lot,data,clock}){
 }
 
 function App(){
+ const [bot,openBot]=useState(false)
  const [pct,setPct]=useState(initialPercent),[stored,storage]=useState(true)
  function changePercent(value){
    setPct(value)
@@ -249,6 +252,7 @@ function App(){
  function go(page='main',target=null,scroll=false){
  toggle(false)
  if(page==='scan'&&view!=='detail'){retailOnly(false);byBrand('')}
+ if(page==='paper'){openBot(true);return}
  if(page==='alerts'){alerts.show(true);return}
  if(page==='detail'&&view!=='detail'&&view!=='calc')originPage.current=view
  if(page==='report'){window.open(report,'_blank','noopener');return}
@@ -325,7 +329,7 @@ function App(){
  function run(row){row?.[4]()}
  useEffect(()=>{
  function handle(e){
- if(viewer||alerts.open||document.querySelector('.charts[open]'))return
+ if(bot||viewer||alerts.open||document.querySelector('.charts[open]'))return
  if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();go('main',null,true);return}
  if(e.key==='Escape'){toggle(false);if(view==='main'&&!q)input.current?.blur();else back();return}
  if(document.activeElement!==input.current||!filtered.length)return
@@ -337,8 +341,9 @@ function App(){
  const links=<><a href="#features" onClick={()=>toggle(false)}>Features</a><button onClick={()=>go('scan',null,true)}>Auctions</button><button onClick={()=>go('saved',null,true)}>Watchlist</button><a href={report} target="_blank" rel="noreferrer">Reports</a><a href={repo} target="_blank" rel="noreferrer">GitHub</a></>
  return <div id="top">
  <div className="scene" aria-hidden="true"><div className="glow"/><div className="rays"/><div className="strands"/><div className="mist"/></div>
- <header className="glass flex items-center justify-between"><Logo/><nav className="hidden md:flex gap-7">{links}</nav><div className="flex gap-3 items-center"><button className="white small" disabled={!now.time} onClick={download}>Download <Download size={14}/></button><button className="md:hidden" aria-label="Menu" aria-expanded={menu} onClick={()=>toggle(!menu)}>{menu?<X/>:<Menu/>}</button></div>{menu&&<nav className="mobile glass md:hidden">{links}</nav>}</header>
+ <header className="glass flex items-center justify-between"><Logo/><nav className="hidden md:flex gap-7">{links}</nav><div className="flex gap-3 items-center"><button className="botLaunch" onClick={()=>go("paper")}><Bot size={17}/> Paper Bot</button><button className="white small exportData" aria-label="Download" disabled={!now.time} onClick={download}><span>Download</span><Download size={14}/></button><button className="md:hidden" aria-label="Menu" aria-expanded={menu} onClick={()=>toggle(!menu)}>{menu?<X/>:<Menu/>}</button></div>{menu&&<nav className="mobile glass md:hidden">{links}</nav>}</header>
  <main>
+ {bot&&<PaperBot models={models} feed={feed} repo={repo} close={()=>openBot(false)}/>}
  <Alerts alerts={alerts} models={models} openLot={l=>go('detail',l,true)}/>
  {viewer&&<Viewer src={viewer} close={()=>show(null)}/>}
  <section className="hero text-center">
