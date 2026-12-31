@@ -20,6 +20,15 @@
       "supplementary": 0
     },
     {
+      "sku": "DW00100805",
+      "reference": "DW00100805",
+      "ask": 54.27,
+      "shop": 179.0,
+      "break_even": 84.04,
+      "bids": 0,
+      "supplementary": 0
+    },
+    {
       "sku": "DW00100626",
       "reference": "DW00100626",
       "ask": 51.65,
@@ -27,15 +36,6 @@
       "break_even": 80.99,
       "bids": 0,
       "supplementary": 0
-    },
-    {
-      "sku": "1514118",
-      "reference": "1514118",
-      "ask": 115.46,
-      "shop": 319.2,
-      "break_even": 155.19,
-      "bids": 0,
-      "supplementary": 1
     },
     {
       "sku": "1514117",
