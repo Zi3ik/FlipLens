@@ -9,7 +9,7 @@
       "break_even": 167.73,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 76,
+      "affordable": 75,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -60,7 +60,7 @@
       "break_even": 75.77,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 78,
+      "affordable": 79,
       "reason": "Retail gap",
       "brand": "Daniel Wellington",
       "model": "Classic Mesh Onyx Black",
@@ -146,7 +146,7 @@
       "break_even": 87.8,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 132,
+      "affordable": 133,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Roségold",
@@ -205,5 +205,5 @@
     }
   ],
   "eligible": 833,
-  "targetLots": 893
+  "targetLots": 894
 }
