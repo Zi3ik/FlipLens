@@ -41,9 +41,19 @@ publish_snapshot
 if [[ ${GITHUB_EVENT_NAME:-} == workflow_dispatch ]]; then
   for offset in 60 120 180 240; do
     wait_for=$((start + offset - SECONDS))
-    if (( wait_for < -25 )); then continue; fi
+    if (( wait_for < -25 )); then publish_snapshot; continue; fi
     if (( wait_for > 0 )); then sleep "$wait_for"; fi
     timeout 42s python3 league.py
-    publish_snapshot
+    # Leave Pages time to deploy. Publish strict signals without batching.
+    if (( offset % 120 == 0 )) || python3 - <<'PYTHON'
+import json, time
+from pathlib import Path
+p=Path('history/league.json')
+alerts=json.loads(p.read_text())['live']['alerts'] if p.exists() else []
+raise SystemExit(0 if alerts and time.time()-alerts[-1]['t']<75 else 1)
+PYTHON
+    then
+      publish_snapshot
+    fi
   done
 fi
