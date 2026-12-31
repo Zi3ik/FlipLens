@@ -10,7 +10,7 @@
   {
     "sku": "A17376A31L1S1",
     "reference": "A17376A31L1S1",
-    "auctions": 84,
+    "auctions": 85,
     "bids_valid_next_week": 2,
     "query": "site:catawiki.com/en/l/ \"A17376A31L1S1\"",
     "alternative": "site:catawiki.com/nl/l/ \"A17376A31L1S1\""
@@ -18,7 +18,7 @@
   {
     "sku": "AB0147101B1X1",
     "reference": "AB0147101B1X1",
-    "auctions": 80,
+    "auctions": 81,
     "bids_valid_next_week": 2,
     "query": "site:catawiki.com/en/l/ \"AB0147101B1X1\"",
     "alternative": "site:catawiki.com/nl/l/ \"AB0147101B1X1\""
@@ -34,7 +34,7 @@
   {
     "sku": "A24315101B1A1",
     "reference": "A24315101B1A1",
-    "auctions": 70,
+    "auctions": 71,
     "bids_valid_next_week": 2,
     "query": "site:catawiki.com/en/l/ \"A24315101B1A1\"",
     "alternative": "site:catawiki.com/nl/l/ \"A24315101B1A1\""
@@ -82,7 +82,7 @@
   {
     "sku": "AX4191",
     "reference": "AX4191",
-    "auctions": 48,
+    "auctions": 49,
     "bids_valid_next_week": 0,
     "query": "site:catawiki.com/en/l/ \"AX4191\"",
     "alternative": "site:catawiki.com/nl/l/ \"AX4191\""
@@ -98,7 +98,7 @@
   {
     "sku": "AR11708",
     "reference": "AR11708",
-    "auctions": 40,
+    "auctions": 41,
     "bids_valid_next_week": 0,
     "query": "site:catawiki.com/en/l/ \"AR11708\"",
     "alternative": "site:catawiki.com/nl/l/ \"AR11708\""
@@ -122,7 +122,7 @@
   {
     "sku": "MK9152",
     "reference": "MK9152",
-    "auctions": 29,
+    "auctions": 30,
     "bids_valid_next_week": 0,
     "query": "site:catawiki.com/en/l/ \"MK9152\"",
     "alternative": "site:catawiki.com/nl/l/ \"MK9152\""
@@ -154,7 +154,7 @@
   {
     "sku": "T139.207.16.111.00",
     "reference": "T139.207.16.111.00",
-    "auctions": 45,
+    "auctions": 46,
     "bids_valid_next_week": 0,
     "query": "site:catawiki.com/en/l/ \"T139.207.16.111.00\"",
     "alternative": "site:catawiki.com/nl/l/ \"T139.207.16.111.00\""
@@ -178,7 +178,7 @@
   {
     "sku": "AI6057-SSL20-330-2",
     "reference": "AI6057-SSL20-330-2",
-    "auctions": 80,
+    "auctions": 81,
     "bids_valid_next_week": 3,
     "query": "site:catawiki.com/en/l/ \"AI6057-SSL20-330-2\"",
     "alternative": "site:catawiki.com/nl/l/ \"AI6057-SSL20-330-2\""
