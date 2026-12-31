@@ -5392,7 +5392,15 @@
    "https://cdn.sweetspot.auction/p/DW-5600BBR-1/8cae625f.webp"
   ]
  },
- "DW-5600UBB-1": null,
+ "DW-5600UBB-1": {
+  "brand": "Casio",
+  "name": "DW-5600UBB-1",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/DW-5600UBB-1/6b47eb4f.webp",
+   "https://cdn.sweetspot.auction/p/DW-5600UBB-1/c6087afa.webp",
+   "https://cdn.sweetspot.auction/p/DW-5600UBB-1/738d3770.webp"
+  ]
+ },
  "DW-5600UE-1": {
   "brand": "Casio",
   "name": "DW-5600UE-1",
