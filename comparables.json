@@ -381,6 +381,11 @@
         "eur": 99,
         "condition": "Seller rated 9/10",
         "checked": "2026-12-30"
+      },
+      {
+        "url": "https://www.catawiki.com/en/l/106549335-emporio-armani-meccanico-no-reserve-price-ar60007-men-2020-2025",
+        "eur": 95,
+        "checked": "2026-12-31"
       }
     ],
     "NJ0151-88L": [
@@ -542,6 +547,11 @@
         "eur": 112,
         "condition": "Seller rated 9/10",
         "checked": "2026-12-30"
+      },
+      {
+        "url": "https://www.catawiki.com/en/l/106175549-emporio-armani-sea-explorer-automatic-no-reserve-price-ar60087-men-2020-2025",
+        "eur": 154,
+        "checked": "2026-12-31"
       }
     ],
     "M005-430-22-031-80": [
@@ -909,6 +919,22 @@
       "currency": "EUR",
       "date": "2026-12-19",
       "checked": "2026-12-31"
+    },
+    {
+      "sku": "MK8281",
+      "source": "eBay",
+      "url": "https://www.ebay.co.uk/itm/398444065760",
+      "date": "2026-09-30",
+      "dateInferred": true,
+      "checked": "2026-12-31",
+      "amount": 4500,
+      "buyerFee": null,
+      "priceBasis": "Includes buyer protection, fee unknown",
+      "currency": "GBP",
+      "fx": 0.85463,
+      "fxDate": "2026-09-30",
+      "fxSource": "https://eur-lex.europa.eu/eli/C/2026/4617/oj/eng",
+      "condition": "Pre-owned - Good"
     }
   ]
 }
