@@ -160,8 +160,7 @@ export default function PaperBot({models,close,feed,repo}){
  <p role="status">{err?'Refresh failed. ':''}{d?(Date.now()/1000-d.last>1200?'Delayed · ':'Last scan · ')+stamp(d.last)+' Vienna':busy?'Loading simulation…':'Report unavailable. Try refresh.'}</p>
  <div className="botTabs">{['Decisions','Portfolio','Learning','Sales'].map((name,i)=><button key={i} aria-pressed={tab===i} onClick={()=>{choose(i);dialog.current.scrollTop=0}}>{name}</button>)}</div>
  {d&&<>
- {tab===0&&<><Stats items={[['Models seen',d.models],['With retail',d.picks.length],['Paper buys',d.picks.filter(x=>x.action==='Paper buy').length]]}/>
- <p>{d.coverage?.matched??0} of {list.length} retail matches have 3+ final bids. Open a row to check the sources and risk limits.</p></>}
+ {tab===0&&paperActivity(d,React.createElement,Stats,stamp)}
  {tab===1?<Portfolio d={d} models={models}/>:tab===2?<Learning d={d}/>:tab===3?<Sales d={d} models={models}/>:<div className="botList">{list.length?list.map(r=><Trade item={r} key={r.id+'-'+r.t} model={models[r.sku]} evidence={d.evidence?.[r.sku]}/>):<p className="botEmpty">No retail matches in this scan.</p>}</div>}
  <details className="botRules"><summary>Simulation rules</summary>
  <p>Shared target of 80% of retail, capped at the median of eligible final bids when available. Retail quotes can be up to 7 days old. Personal calculator settings stay in your browser.</p>
@@ -170,4 +169,22 @@ export default function PaperBot({models,close,feed,repo}){
  <div className="botFoot">Since {stamp(d.start)} · {d.decisions} decisions <a href={repo+'/tree/main/history/paper'} target="_blank" rel="noreferrer">Log ↗</a></div>
  </>}
  </div></dialog>
+}
+
+function paperActivity(d,h,stats,format){
+ const s=d.accountStats,day=s?.day
+ const grid=items=>h(stats,{items})
+ const line=t=>h('p',null,t)
+ const reasons=obj=>Object.entries(obj).sort((a,b)=>b[1]-a[1]).map(([why,n])=>h('p',{key:why},n+' · '+why))
+ return h('section',null,
+  grid([['Models now',d.models],['Priced now',d.picks.length],['Buys now',d.picks.filter(x=>x.funded).length]]),
+  line('Latest scan · '+d.active+' live lots. '+(d.coverage?.matched??0)+' priced models with 3+ final bids.'),
+  s&&h('details',{className:'botRules'},h('summary',null,'Latest scan · skipped models'),
+    line(s.unpriced+' without a shop price, including '+s.bidOnly+' with a bid median. Only the lowest live ask per priced model is evaluated.'),...reasons(s.current)),
+  day&&line('24h · '+day.observed.toLocaleString('en-GB')+' unique auction IDs including backup scans. '+day.budgetMatched+' of '+day.budget.toLocaleString('en-GB')+' within budget had a bid median. '+day.budgetPositive+' positive after costs.'),
+  s&&h('details',{className:'botRules'},h('summary',null,'Account · '+s.decisions.toLocaleString('en-GB')+' decisions · '+d.wallet.buys+' buys'),
+   line('Since '+format(s.start)+' Vienna. Repeated checks count separately. Backup observations are historical only.'),
+   line(s.inBudget+' within budget · '+s.withBids+' with 3+ bids · '+s.both+' met both. '+s.signals+' entry signals before account checks.'),
+   ...reasons(s.reasons)),
+  line('All runs including legacy · '+d.decisions.toLocaleString('en-GB')+' decisions since '+format(d.start)))
 }
