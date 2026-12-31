@@ -62,7 +62,7 @@ def publish(history, now, best, quotes, surplus):
         net = surplus(mid,price,100)/100 if mid and price else None
         lines.append(f"| {sku} | {len(entries)} | {fmt(mid)} | {fmt(quotes.get(sku))} | {fmt(price)} | {fmt(net)} |")
     lines += [""] + economics.publish(history,now,best,typical,surplus)
-    lines += [""] + resale_queue(history,now,actual,quotes,evidence,research(now))
+    lines += [""] + resale_queue(history,now,actual,quotes,evidence,research(now),budget_volume(best))
     lines += ["","## Individual final bids","",
               "Condition and accessories are seller descriptions where available. Missing details are unknown. Shipping is excluded. Separate lots can share a seller.",""]
     def describe(value,url):
@@ -78,13 +78,20 @@ def publish(history, now, best, quotes, surplus):
                      f"{positive} positive scenarios among {len(checked_lots)} comparable auctions")
 
 
+def budget_volume(best):
+    from collections import Counter
+    return Counter(sku for ask,_,sku in best.values() if 0 < ask <= 182)
+
+
 def discovery(history, now, best, path=Path("comparables.json")):
     """Prioritize near-threshold references and rotate the long tail each week."""
     from collections import Counter
     from hashlib import sha256
     volume = Counter(sku for _, _, sku in best.values()
                      if re.fullmatch(r"[A-Z0-9._/-]{5,48}", sku) and re.search(r"\d", sku))
+    affordable = budget_volume(best)
     if not volume:
+        (history/"SEARCH.json").write_text("[]\n")
         return
     recent = Counter()
     if path.exists():
@@ -95,8 +102,8 @@ def discovery(history, now, best, path=Path("comparables.json")):
                 if 0 <= age < 23:
                     recent[sku] += 1
     week = now.strftime("%G-W%V")
-    pool = [s for s in volume if recent[s]<3]
-    top = sorted(pool,key=lambda s:(-recent[s],-volume[s],s))[:10]
+    pool = [s for s in volume if recent[s]<3 and affordable[s]]
+    top = sorted(pool,key=lambda s:(-recent[s],-affordable[s],s))[:10]
     others = sorted(set(pool)-set(top),key=lambda s:sha256((week+s).encode()).hexdigest())
     # Direct part of the existing weekly search to unverified portfolio ideas.
     demand=Counter()
@@ -113,10 +120,10 @@ def discovery(history, now, best, path=Path("comparables.json")):
         return sha256((week+s).encode()).hexdigest()
     focus=sorted(set(demand)-set(top),key=lambda s:(-recent[s],-demand[s],rotation(s)))[:8]
     rest=[s for s in others if s not in focus]
-    models = top+focus+rest[:12-len(focus)]+sorted((s for s in volume if recent[s]>=3),key=lambda s:-volume[s])[:3]
+    models = top+focus+rest[:22-len(top)-len(focus)]+sorted((s for s in volume if recent[s]>=3 and affordable[s]),key=lambda s:-affordable[s])[:3]
     languages = ["en","de","fr","it","es","nl"]
     page = languages[int(now.strftime("%V"))%len(languages)]
-    rows = [{"sku":s,"reference":reference(s),"auctions":volume[s],"bids_valid_next_week":recent[s],"paper_priority":s in demand,
+    rows = [{"sku":s,"reference":reference(s),"auctions":volume[s],"affordable":affordable[s],"bids_valid_next_week":recent[s],"paper_priority":s in demand,
              "query":f'site:catawiki.com/en/l/ "{reference(s)}"',
              "alternative":f'site:catawiki.com/{page if page!="en" else "de"}/l/ "{reference(s)}"'} for s in models]
     (history/"SEARCH.json").write_text(json.dumps(rows,indent=2)+"\n")
@@ -185,7 +192,7 @@ def research(now, path=Path("comparables.json")):
 
 
 
-def resale_queue(history, now, actual, quotes, evidence, extra):
+def resale_queue(history, now, actual, quotes, evidence, extra, volume=None):
     """Daily rotation independent of the weekly Catawiki queue. Prices in euros."""
     from hashlib import sha256
     from decimal import Decimal, ROUND_CEILING
@@ -201,16 +208,25 @@ def resale_queue(history, now, actual, quotes, evidence, extra):
         return len(evidence.get(s, [])) < 3
     def gap(s):
         return quotes.get(s,0)/breakeven(actual[s])
-    high = sorted((s for s in eligible if gap(s)>1 and missing(s)),
-                  key=lambda s:(-gap(s),s))[:4]
-    near = sorted((s for s in eligible if s not in high and
-                   0<len(evidence.get(s,[]))<3),key=rotation)[:3]
-    rest = sorted(set(eligible)-set(high+near),key=lambda s:(
-        not missing(s), len(extra.get(s,[]))>=3, rotation(s)))
+    if volume is None:
+        volume = dict.fromkeys(eligible,1)
+    pool={s for s in eligible if missing(s) and volume.get(s,0)>0}
+    selected={}
+    def take(candidates,n,reason):
+        for s in [x for x in candidates if x not in selected][:n]:
+            selected[s]=reason
+    take(sorted((s for s in pool if evidence.get(s)),
+                key=lambda s:(-len(evidence[s]),-volume[s],rotation(s))),3,"Near 3 bids")
+    # Keep two retail leads and reserve slots for references without shop quotes.
+    take(sorted((s for s in pool if gap(s)>1),key=lambda s:(-gap(s),rotation(s))),2,"Retail gap")
+    take(sorted(pool,key=lambda s:(-volume[s],rotation(s))),4,"High volume")
+    take(sorted(pool,key=rotation),12-len(selected),"Daily rotation")
     queue = [dict(sku=s,reference=reference(s),ask=actual[s],shop=quotes.get(s),
                   break_even=breakeven(actual[s]),bids=len(evidence.get(s,[])),
-                  supplementary=len(extra.get(s,[]))) for s in (high+near+rest)[:12]]
-    (history/"RESALE.json").write_text(json.dumps(dict(day=day,models=queue),indent=2)+"\n")
+                  supplementary=len(extra.get(s,[])),affordable=volume[s],reason=reason)
+             for s,reason in selected.items()]
+    payload=dict(day=day,models=queue,eligible=len(pool),targetLots=sum(volume[s] for s in selected))
+    (history/"RESALE.json").write_text(json.dumps(payload,indent=2)+"\n")
     lines = ["## Supplementary sales by source", "",
              "Research only. No pooling with direct bids. Prices in EUR, before seller costs. "
              "An asterisk marks a buyer total with an unknown fee. An ≈ sign marks an inferred year. "

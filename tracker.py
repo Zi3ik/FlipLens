@@ -165,6 +165,9 @@ def export(folder,now):
     data=dict(evidence=evidence,research=extras,last=int(now.timestamp()),
               watching=state["watching"],unresolved=len(state.get("unresolved",{})),
               checks=state.get("checks",{}),followed=sum(bool(r.get("first")) for r in state["sales"].values()))
+    queue=folder/"RESALE.json"
+    if queue.exists():
+        data["queue"]=json.loads(queue.read_text())
     audit=folder/"economics.json"
     if audit.exists():
         data["audit"]=json.loads(audit.read_text())
