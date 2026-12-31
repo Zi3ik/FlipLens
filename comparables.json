@@ -1006,6 +1006,17 @@
       "date": "2026-12-25",
       "dateInferred": true,
       "checked": "2026-12-31"
+    },
+    {
+      "sku": "AR60087",
+      "url": "https://www.catawiki.com/en/l/109669644",
+      "archive": "https://tempuseuropa.com/en/used/emporio-armani",
+      "source": "Tempus Europa",
+      "amount": 13600,
+      "currency": "EUR",
+      "date": "2026-12-31",
+      "dateInferred": true,
+      "checked": "2026-12-31"
     }
   ],
   "ricardo": [

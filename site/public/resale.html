@@ -66,7 +66,18 @@ function watch(d){
  const lots=Object.entries(d.watching||{}),area=by('auctions')
  area.replaceChildren()
  by('summary').textContent=lots.length+' awaiting results · '+d.followed+' tracked to close'
- el(area,'small','Open at last observation. Initial bids are not sales. '+d.unresolved+' unresolved after 14 days.')
+ for(const [id,r] of Object.entries(d.closed||{}).sort((a,b)=>b[1].first-a[1].first)){
+  const line=el(area,'div','','row lot')
+  const a=el(line,'a',r.sku+' · #'+id+' ↗')
+  a.href='https://www.catawiki.com/en/l/'+id;a.target='_blank';a.rel='noopener noreferrer'
+  el(line,'strong',euro(r.amount)+' · '+(r.archive?'Archived result':'Final bid'))
+  el(area,'small',(r.initialBid?'First bid seen '+euro(r.initialBid)+' · ':'')+'Checked '+r.checked+' · Payment unverified')
+  if(r.archive){
+   const link=el(area,'a','Tempus Europa archive ↗')
+   link.href=r.archive;link.target='_blank';link.rel='noopener noreferrer'
+  }
+ }
+ el(area,'small','Awaiting results · Open at last observation. Initial bids are not sales. '+d.unresolved+' unresolved after 14 days.')
  for(const [id,r] of lots){
   const line=el(area,'div','','row lot')
   const a=el(line,'a',r.sku+' · #'+id+' ↗')
@@ -140,6 +151,9 @@ function draw(){
    const line=el(details,'div','','lot'),row=el(line,'div','','row')
    const a=el(row,'a',x.source+' ↗');a.href=x.url;a.target='_blank';a.rel='noopener noreferrer'
    el(row,'strong',money(x.source,x.cents))
+   if(x.source==='Tempus Europa'&&x.archive){
+    const archive=el(row,'a','Archive ↗');archive.href=x.archive;archive.target='_blank';archive.rel='noopener noreferrer'
+   }
    el(line,'small',[x.date?(x.dateInferred?'Approx. ':'Sold ')+x.date:(x.source==='Ricardo'?'Sale date unknown · ':'')+'Checked '+x.checked,x.condition||'Condition unknown',x.kit&&x.kit!=='Unknown'?x.kit:(/box|paper|packaging/i.test(x.condition||'')?'':'Box and papers unknown'),x.buyerFee===null?'Includes unknown buyer fee':''].filter(Boolean).join(' · '))
   }
  }

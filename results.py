@@ -156,7 +156,7 @@ def research(now, path=Path("comparables.json")):
             elif item["source"]=="Tempus Europa":
                 m=LINK.fullmatch(item["url"])
                 kind="lot"
-                if not re.fullmatch(r"https://tempuseuropa\.com/en/used/[a-z0-9-]+/[a-z0-9-]+",item["archive"]):
+                if not re.fullmatch(r"https://tempuseuropa\.com/en/used/[a-z0-9-]+(?:/[a-z0-9-]+)?",item["archive"]):
                     continue
                 if item["currency"]!="EUR":
                     continue

@@ -512,9 +512,11 @@ def collect():
                                  {**{k:v[2] for k,v in cached.items()}, **links})]
     md[10:10] = google_info
     try:
+        # Archive outcomes and direct bids have different evidence levels.
         tracker.run(HISTORY,now,get)
         catalog=model_search.enrich(HISTORY)
-        tracker.export(HISTORY,now,catalog)
+        tracked,waiting=tracker.export(HISTORY,now,catalog)
+        md[5:5] = ["",f"[Tracked auctions](history/tracker.json) · {tracked} with an outcome · {waiting} awaiting results. Includes archive reports."]
         queue=json.loads((HISTORY/"RESALE.json").read_text())
         md[5:5] = ["", "[Resale search queue](history/RESALE.json) · "
                    f"{len(queue['models'])} references covering {queue['targetLots']} auction IDs "

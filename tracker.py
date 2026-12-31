@@ -72,6 +72,8 @@ def run(folder,now,fetch):
                 prior=state["watching"].get(m[1]) or state["unresolved"].get(m[1])
                 if prior and r["date"]>=datetime.fromtimestamp(prior["first"],timezone.utc).date().isoformat():
                     resolve(state,m[1],sku,r["amount"],r["checked"],r["source"])
+                    if m[1] in state["sales"]:
+                        state["sales"][m[1]].update(archive=r["archive"],date=r["date"])
     stamp=int(now.timestamp())
     due=sorted((r.get("attempt",0),uid) for uid,r in state["watching"].items()
                if stamp-r.get("attempt",0)>=21600)
@@ -163,7 +165,7 @@ def export(folder,now,catalog=None):
             extras.setdefault(r["sku"],[]).append(dict(r,source="Catawiki Sold",cents=r["eur"]*100,
                 tracked=True,condition="Sold label only, no explicit final bid"))
     data=dict(catalog=catalog or {},evidence=evidence,research=extras,last=int(now.timestamp()),
-              watching=state["watching"],unresolved=len(state.get("unresolved",{})),
+              closed=state["sales"],watching=state["watching"],unresolved=len(state.get("unresolved",{})),
               checks=state.get("checks",{}),followed=sum(bool(r.get("first")) for r in state["sales"].values()))
     queue=folder/"RESALE.json"
     if queue.exists():
@@ -172,3 +174,4 @@ def export(folder,now,catalog=None):
     if audit.exists():
         data["audit"]=json.loads(audit.read_text())
     (folder/"marketplace.json").write_text(json.dumps(data,sort_keys=True,separators=(",",":"))+"\n")
+    return data["followed"],len(data["watching"])

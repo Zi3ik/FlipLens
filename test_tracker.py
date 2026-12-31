@@ -36,3 +36,31 @@ class Follow(TestCase):
         self.assertEqual(len(list(tracker.swiss(dict(ricardo=rows),self.now.date()))),1)
         for change in (dict(currency='EUR'),dict(checked='2030-01-01'),dict(amount=-1)):
             self.assertFalse(list(tracker.swiss(dict(ricardo=[dict(r,**change)]),self.now.date())))
+
+    def test_brand_archive_reconciles_once_without_trading_signal(self):
+        import json,results
+        from tempfile import TemporaryDirectory
+        from pathlib import Path
+        from unittest.mock import patch
+        db=self.db
+        r=dict(sku='AR60087',source='Tempus Europa',url='https://www.catawiki.com/en/l/109669644',
+               archive='https://tempuseuropa.com/en/used/emporio-armani',date='2026-12-30',
+               checked='2026-12-30',amount=13600,currency='EUR')
+        db['research']=[r,r]
+        with TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            path=root/'comparables.json'
+            path.write_text(json.dumps(db))
+            (root/'tracker.json').write_text(json.dumps(self.state))
+            self.assertFalse(results.load(self.now,path)[1])
+            self.assertEqual(len(results.research(self.now,path)['AR60087']),1)
+            with patch('tracker.Path',return_value=path),patch('results.research',return_value=results.research(self.now,path)):
+                for _ in range(2):
+                    tracker.run(root,self.now,lambda url:self.fail(url))
+            saved=json.loads((root/'tracker.json').read_text())
+            self.assertFalse(saved['watching'])
+            self.assertEqual(len(saved['sales']),1)
+            self.assertEqual(saved['sales']['109669644']['amount'],13600)
+            db['research']=[dict(r,archive=r['archive']+'/a/b')]
+            path.write_text(json.dumps(db))
+            self.assertEqual(results.research(self.now,path),{})
