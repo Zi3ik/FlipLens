@@ -94,7 +94,7 @@
       "break_even": 85.42,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 145,
+      "affordable": 144,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -111,7 +111,7 @@
       "break_even": 94.35,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 144,
+      "affordable": 143,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -128,7 +128,7 @@
       "break_even": 90.2,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 136,
+      "affordable": 135,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -164,7 +164,7 @@
       "break_even": 118.45,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 18,
+      "affordable": 17,
       "reason": "Daily rotation",
       "brand": "Fossil",
       "model": "Carraway 30mm Drei-Zeiger Braunes Lederarmband Uhr Braun",
@@ -205,5 +205,5 @@
     }
   ],
   "eligible": 834,
-  "targetLots": 895
+  "targetLots": 891
 }
