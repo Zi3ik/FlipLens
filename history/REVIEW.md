@@ -1,10 +1,10 @@
 # FlipLens · 24-hour price review
 
-Through 31 Dec 2026 10:35 UTC · [Current report](../MARKET.md)
+Through 31 Dec 2026 10:40 UTC · [Current report](../MARKET.md)
 
-**50388 unique auctions** · 32981 seen only by Google · 10584 with a retail reference
+**50615 unique auctions** · 33130 seen only by Google · 10637 with a retail reference
 
-[Catawiki results](RESULTS.md) · 112 historical final bids · 19 models with 3+ usable results · 0 positive scenarios among 1660 comparable auctions
+[Catawiki results](RESULTS.md) · 112 historical final bids · 19 models with 3+ usable results · 0 positive scenarios among 1666 comparable auctions
 
 Each auction is counted once at its lowest observed ask. Prices may have changed before checkout. These are hypothetical results using the latest available shop quotes, including cached offers up to seven days old. The quote may postdate the auction. There is no evidence here of a purchase or resale.
 
@@ -12,13 +12,13 @@ The scenarios deduct a 14% selling fee and €18 total costs. They exclude taxes
 
 | Resale price as % of shop | Positive scenarios | Median surplus € | Best surplus € |
 |---|---:|---:|---:|
-| 70% | 701 of 10584 | -48.34 | 252.26 |
-| 80% | 1734 of 10584 | -33.83 | 322.78 |
-| 90% | 3233 of 10584 | -20.55 | 393.30 |
+| 70% | 704 of 10637 | -48.31 | 252.26 |
+| 80% | 1739 of 10637 | -33.82 | 322.78 |
+| 90% | 3245 of 10637 | -20.53 | 393.30 |
 
 ## Lower-price check
 
-**1615 of 10584** remain positive at 80% of the lowest retail quote observed in the last seven days. Median surplus **€-35.86**.
+**1620 of 10637** remain positive at 80% of the lowest retail quote observed in the last seven days. Median surplus **€-35.86**.
 
 This sensitivity check includes older offers and the dated [German reference snapshot](../reference.json) while in range. Those prices may no longer be available. A single observed price gives no independent confirmation.
 
@@ -29,6 +29,7 @@ This sensitivity check includes older offers and the dated [German reference sna
 | [C034-453-36-057-02](https://sweetspot.auction/de/auctions/01a2c9b0-52d4-7e62-b7d7-942034303752) | 223.38 | 820.00 | 322.78 | 820.00 | 322.78 | — | — | 31 Dec 01:31 | GitHub + Google |
 | [C034-453-36-057-02](https://sweetspot.auction/de/auctions/01a2cb56-7ae9-7361-b1b7-7990d7020a51) | 234.37 | 820.00 | 311.79 | 820.00 | 311.79 | — | — | 31 Dec 09:12 | GitHub + Google |
 | [C034-453-36-057-02](https://sweetspot.auction/de/auctions/01a2c86e-46df-7920-a708-9e1b6b80e2ec) | 247.48 | 820.00 | 298.68 | 820.00 | 298.68 | — | — | 30 Dec 19:39 | Google |
+| [C034-453-36-057-02](https://sweetspot.auction/de/auctions/01a2cba4-8fe1-7b43-979e-4d046735d6b5) | 263.01 | 820.00 | 283.15 | 820.00 | 283.15 | — | — | 31 Dec 10:37 | GitHub + Google |
 | [C034-453-36-057-02](https://sweetspot.auction/de/auctions/01a2c922-2910-7e90-8c6e-84da046f2b72) | 295.04 | 820.00 | 251.12 | 820.00 | 251.12 | — | — | 30 Dec 22:55 | GitHub + Google |
 | [AI2008-AAAA1-3A0-0](https://sweetspot.auction/de/auctions/01a2c9ae-3d09-7c72-ad8f-25325b52bebc) | 228.19 | 720.00 | 249.17 | 720.00 | 249.17 | 188.00 | -84.51 | 31 Dec 01:28 | Google |
 | [C034-453-36-057-02](https://sweetspot.auction/de/auctions/01a2cb60-37da-7471-99fc-1c33e739bb5c) | 297.55 | 820.00 | 248.61 | 820.00 | 248.61 | — | — | 31 Dec 09:22 | GitHub + Google |
@@ -75,4 +76,3 @@ This sensitivity check includes older offers and the dated [German reference sna
 | [C034-453-36-057-02](https://sweetspot.auction/de/auctions/01a2c89e-3732-7c01-9642-1f8264de245f) | 381.59 | 820.00 | 164.57 | 820.00 | 164.57 | — | — | 30 Dec 20:30 | Google |
 | [C034-453-36-057-02](https://sweetspot.auction/de/auctions/01a2cade-ffd9-7861-9454-91e40394b0b0) | 382.15 | 820.00 | 164.01 | 820.00 | 164.01 | — | — | 31 Dec 07:00 | Google |
 | [AI2008-FFFF1-3A0-0](https://sweetspot.auction/de/auctions/01a2ca3a-c619-7c51-a219-ab273cd62d64) | 316.04 | 720.00 | 161.32 | 720.00 | 161.32 | 157.00 | -199.02 | 31 Dec 04:01 | GitHub + Google |
-| [C034-453-36-057-02](https://sweetspot.auction/de/auctions/01a2c7ea-51fb-70f0-8232-41f0326571ca) | 385.24 | 820.00 | 160.92 | 820.00 | 160.92 | — | — | 30 Dec 17:13 | Google |
