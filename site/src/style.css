@@ -246,3 +246,14 @@ body:has(.paper[open]){overflow:hidden}
 @media(max-width:520px){.paperBody{padding:15px;font-size:13px}.botTabs button{font-size:12px}.botStats{font-size:11px}.botStats strong{font-size:16px}.botStats div+div{padding-left:7px}.trade{padding:11px}.botHead h2{font-size:18px}.botHead span{font-size:10px}.botHead{gap:5px}.botHead button{width:30px;height:30px}.trade small{font-size:10px}}
 .botTabs{position:sticky;top:0;z-index:1;background:#101115;box-shadow:0 6px 12px #10111566}
 .paperBody{overflow-wrap:anywhere}
+.labHead,.ruleRow>div:first-child,.lossRow{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.labHead span{background:#65d5b611;color:#90e8cb;padding:5px 9px;border-radius:20px;font-size:11px}
+.lab .botSwitch{margin-top:15px}
+.ruleRow,.botTrace{padding:10px 12px;border:var(--line);border-radius:11px;margin:9px 0;background:#10111780;font-size:12px;line-height:1.55;color:#b9bac6}
+.ruleRow b,.botTrace strong{color:#8ce4cb;font-weight:550}
+.ruleRow small{font-size:10px;white-space:nowrap;margin:0}
+.lab summary{padding:10px 0;cursor:pointer}
+.lossRow{font-size:12px;margin:7px 0}
+.lossRow span,.lossRow b{width:63px;font-weight:450}
+.lossRow>div{flex:1;background:#ffffff0b}
+.lossRow i{display:block;height:4px;background:#ae98ff}
