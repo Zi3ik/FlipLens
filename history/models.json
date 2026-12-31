@@ -6425,7 +6425,14 @@
    "https://cdn.sweetspot.auction/p/EW2318-90E/94e1f1a3.webp"
   ]
  },
- "EW5620-55A": null,
+ "EW5620-55A": {
+  "brand": "Citizen",
+  "name": "L Bianca",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/EW5620-55A/cda3b7aa.webp",
+   "https://cdn.sweetspot.auction/p/EW5620-55A/eec68a16.webp"
+  ]
+ },
  "EW5620-55N": {
   "brand": "Citizen",
   "name": "L Bianca",
