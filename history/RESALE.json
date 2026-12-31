@@ -2,58 +2,15 @@
   "day": "2026-12-31",
   "models": [
     {
-      "sku": "DW00100632",
-      "reference": "DW00100632",
-      "ask": 47.16,
-      "shop": 170.05,
-      "break_even": 75.77,
-      "bids": 0,
-      "supplementary": 0
-    },
-    {
-      "sku": "MK4986",
-      "reference": "MK4986",
-      "ask": 80.79,
-      "shop": 249.0,
-      "break_even": 114.88,
-      "bids": 0,
-      "supplementary": 0
-    },
-    {
-      "sku": "DW00100805",
-      "reference": "DW00100805",
-      "ask": 54.27,
-      "shop": 179.0,
-      "break_even": 84.04,
-      "bids": 0,
-      "supplementary": 0
-    },
-    {
-      "sku": "DW00100626",
-      "reference": "DW00100626",
-      "ask": 51.65,
-      "shop": 169.0,
-      "break_even": 80.99,
-      "bids": 0,
-      "supplementary": 0
-    },
-    {
-      "sku": "1514117",
-      "reference": "1514117",
-      "ask": 147.73,
-      "shop": 319.2,
-      "break_even": 192.71,
-      "bids": 1,
-      "supplementary": 0
-    },
-    {
       "sku": "RA-AA0C01B39B",
       "reference": "RA-AA0C01B39B",
       "ask": 126.24,
       "shop": null,
       "break_even": 167.73,
       "bids": 1,
-      "supplementary": 0
+      "supplementary": 0,
+      "affordable": 73,
+      "reason": "Near 3 bids"
     },
     {
       "sku": "RA-AC0F04S30B",
@@ -62,7 +19,86 @@
       "shop": null,
       "break_even": 178.92,
       "bids": 1,
-      "supplementary": 0
+      "supplementary": 0,
+      "affordable": 49,
+      "reason": "Near 3 bids"
+    },
+    {
+      "sku": "1514117",
+      "reference": "1514117",
+      "ask": 147.73,
+      "shop": 319.2,
+      "break_even": 192.71,
+      "bids": 1,
+      "supplementary": 0,
+      "affordable": 11,
+      "reason": "Near 3 bids"
+    },
+    {
+      "sku": "DW00100632",
+      "reference": "DW00100632",
+      "ask": 47.16,
+      "shop": 170.05,
+      "break_even": 75.77,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 77,
+      "reason": "Retail gap"
+    },
+    {
+      "sku": "MK4986",
+      "reference": "MK4986",
+      "ask": 80.79,
+      "shop": 249.0,
+      "break_even": 114.88,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 87,
+      "reason": "Retail gap"
+    },
+    {
+      "sku": "FS6032",
+      "reference": "FS6032",
+      "ask": 57.84,
+      "shop": 126.5,
+      "break_even": 88.19,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 144,
+      "reason": "High volume"
+    },
+    {
+      "sku": "FS6030",
+      "reference": "FS6030",
+      "ask": 63.14,
+      "shop": 146.2,
+      "break_even": 94.35,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 139,
+      "reason": "High volume"
+    },
+    {
+      "sku": "BRO-BLU-S45",
+      "reference": "BRO-BLU-S45",
+      "ask": 59.57,
+      "shop": null,
+      "break_even": 90.2,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 134,
+      "reason": "High volume"
+    },
+    {
+      "sku": "BRO-ROS-S43",
+      "reference": "BRO-ROS-S43",
+      "ask": 57.5,
+      "shop": null,
+      "break_even": 87.8,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 132,
+      "reason": "High volume"
     },
     {
       "sku": "FS6012",
@@ -71,7 +107,9 @@
       "shop": 118.49,
       "break_even": 118.45,
       "bids": 0,
-      "supplementary": 0
+      "supplementary": 0,
+      "affordable": 16,
+      "reason": "Daily rotation"
     },
     {
       "sku": "97B225",
@@ -80,7 +118,9 @@
       "shop": null,
       "break_even": 223.07,
       "bids": 0,
-      "supplementary": 0
+      "supplementary": 0,
+      "affordable": 1,
+      "reason": "Daily rotation"
     },
     {
       "sku": "024761",
@@ -89,25 +129,11 @@
       "shop": null,
       "break_even": 79.87,
       "bids": 0,
-      "supplementary": 0
-    },
-    {
-      "sku": "F-91WB-7A",
-      "reference": "F-91WB-7A",
-      "ask": 17.9,
-      "shop": null,
-      "break_even": 41.75,
-      "bids": 0,
-      "supplementary": 0
-    },
-    {
-      "sku": "H-88867734",
-      "reference": "H-88867734",
-      "ask": 31.09,
-      "shop": null,
-      "break_even": 57.09,
-      "bids": 0,
-      "supplementary": 0
+      "supplementary": 0,
+      "affordable": 25,
+      "reason": "Daily rotation"
     }
-  ]
+  ],
+  "eligible": 834,
+  "targetLots": 888
 }
