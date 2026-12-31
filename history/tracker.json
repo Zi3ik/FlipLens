@@ -24,7 +24,20 @@
   "next": 1798731395,
   "retry": 1798731549,
   "robotsAt": 1798727795,
-  "sales": {},
+  "sales": {
+    "109669644": {
+      "amount": 13600,
+      "archive": "https://tempuseuropa.com/en/used/emporio-armani",
+      "checked": "2026-12-31",
+      "date": "2026-12-31",
+      "first": 1798727708,
+      "initialBid": 13600,
+      "last": 1798727708,
+      "result": "Tempus Europa",
+      "sku": "AR60087",
+      "source": "emporio-armani"
+    }
+  },
   "unresolved": {},
   "watching": {
     "109651711": {
@@ -40,13 +53,6 @@
       "initialBid": 4900,
       "last": 1798727708,
       "sku": "AR60090",
-      "source": "emporio-armani"
-    },
-    "109669644": {
-      "first": 1798727708,
-      "initialBid": 13600,
-      "last": 1798727708,
-      "sku": "AR60087",
       "source": "emporio-armani"
     },
     "109698677": {
