@@ -8,6 +8,49 @@ import adaptive
 
 HOUR = 3600
 DAY = HOUR * 24
+START = 100000
+LIMIT = 20000
+COST = 1800
+
+
+def wallet(state,t):
+    # Pre-budget experiments keep their own history and never fund this ledger.
+    return state.setdefault("wallet",dict(start=t,initial=START,cash=START,limit=LIMIT,
+                                          spent=0,proceeds=0,buys=0,exits=0,pnl=0))
+
+
+def allocate(state,picks,t):
+    account=wallet(state,t)
+    for r in picks:
+        r["stress"] = profit(r["ask"],r["sale"]*90//100)
+        r["reserve"] = r["ask"]+COST
+    for r in sorted(picks,key=lambda v:-v["stress"]/v["reserve"]):
+        if r["action"]!="Paper buy":
+            continue
+        r["signal"]="Paper buy"
+        # Limits apply after model selection, including in Adaptive mode.
+        if r["bid"] is None:
+            reason="Research only · need 3 distinct final bids"
+        elif r["stress"] < max(1500,(r["reserve"]+9)//10):
+            reason="Insufficient profit after a 10% price drop"
+        elif r["reserve"]>account["limit"]:
+            reason="Above the €200 position limit"
+        elif r["reserve"]>account["cash"]:
+            reason="Not enough free cash"
+        else:
+            r["funded"]=True
+            state["positions"].append(r.copy())
+            account["cash"]-=r["reserve"]
+            account["spent"]+=r["reserve"]
+            account["buys"]+=1
+            state["buys"]+=1
+            continue
+        r.update(action="Blocked",reason=reason)
+    locked=sum(p["reserve"] for p in state["positions"] if p.get("funded"))
+    if account["cash"]<0 or account["cash"]+locked!=account["initial"]+account["pnl"]:
+        raise ValueError("Paper wallet did not reconcile")
+    account["locked"]=locked
+
 
 
 def initial(t):
@@ -69,6 +112,23 @@ def resolve(state, t, rows, fresh, bids, archive=False, scanned=None):
     for trade in state["positions"]:
         age = t-trade["t"]
         sku = trade["sku"]
+        if trade.get("funded"):
+            # Never release funds on disappearance, expired evidence or a stale quote.
+            if age<DAY or not fresh.get(sku) or not bids.get(sku):
+                positions.append(trade)
+                continue
+            account=state["wallet"]
+            retail=round(fresh[sku]*100)
+            mark=value(retail,bids[sku])*90//100
+            net=profit(trade["ask"],mark)
+            trade.update(mark=mark,reviewed=t,reviewRetail=retail,reviewBid=bids[sku],net=net)
+            account["cash"]+=net+trade["reserve"]
+            account["proceeds"]+=net+trade["reserve"]
+            account["pnl"]+=net
+            account["exits"]+=1
+            state["settled"].insert(0,trade)
+            events.append(dict(event="paper_exit",**trade))
+            continue
         if age < DAY or (age <= 7*DAY and not fresh.get(sku)):
             positions.append(trade)
             continue
@@ -99,7 +159,7 @@ def step(state, t, rows, retail, fresh, bids, past, archive=False, scanned=None)
         adaptive.update(a,t)
     state["last"] = t
     watching = {x["sku"] for x in state["pending"]}
-    held = {x["sku"] for x in state["positions"]}
+    held = {x["sku"] for x in state["positions"] if x.get("funded")}
     picks, seen = [], set()
     for row in sorted(rows,key=lambda r:r["price"]):
         sku, uid = row["sku"], row["auction"]
@@ -151,16 +211,17 @@ def step(state, t, rows, retail, fresh, bids, past, archive=False, scanned=None)
                 action = "Paper buy" if record["buy"] else "Wait"
                 reason = "Learned rule favors entry" if record["buy"] else "Learned rule favors waiting"
             record.update(action=action,reason=reason)
-            if action=="Paper buy":
-                state["positions"].append(record.copy())
-                state["buys"] += 1
+
         state["decisions"] += 1
         picks.append(record)
-        events.append(dict(event="decision",**record))
+
+    if not archive:
+        allocate(state,picks,t)
+        events.extend(dict(event="decision",**r) for r in picks)
     return sorted(picks,key=lambda r:(r["action"]!="Paper buy",-r["estimate"])),events
 
 
-def publish(folder, now, rows, candidates, fresh, medians, closed, scanned=None):
+def publish(folder, now, rows, candidates, fresh, medians, closed, scanned=None, evidence=None):
     root = folder/"paper"
     root.mkdir(exist_ok=True)
     file = root/"state.json"
@@ -180,6 +241,11 @@ def publish(folder, now, rows, candidates, fresh, medians, closed, scanned=None)
         return {k:round(v*100) for k,v in values.items() if v>0}
     picks, events = step(state,t,active,cents(candidates),fresh,cents(medians),past,scanned=int((scanned or now).timestamp()))
     report = {k:v for k,v in state.items() if k not in ("pending","positions","adaptive")}
+    evidence=evidence or {}
+    report["evidence"]=evidence
+    report["coverage"]={"bids":sum(map(len,evidence.values())),"models":len(evidence),
+                        "usable":sum(len(v)>=3 for v in evidence.values()),
+                        "matched":sum(r["bid"] is not None for r in picks)}
     report.update(learning=adaptive.summary(state["adaptive"]),pending=len(state["pending"]),positions=state["positions"][::-1],
                   active=len(active),picks=picks,models=len({x["sku"] for x in active}))
     journal = root/(now.date().isoformat()+".jsonl")

@@ -420,7 +420,8 @@ def collect():
     candidates = {k: v[0] for k, v in cached.items()}
     candidates.update(shops)
     matched = sum(r["sku"] in candidates for r in rows)
-    _, bid_medians, _ = results.load(now)
+    evidence = {}
+    _, bid_medians, _ = results.load(now,evidence=evidence)
     def scenario(row):
         retail = candidates.get(row["sku"])
         return 0.8 * retail * 0.86 - 18 - row["price"] if retail else None
@@ -514,7 +515,7 @@ def collect():
         print("Auction analysis skipped",type(exc).__name__)
         md[5:5] = ["","Auction pattern update unavailable."]
     try:
-        paper.publish(HISTORY, datetime.now(timezone.utc), rows, candidates, shops, bid_medians, closed, scanned=now)
+        paper.publish(HISTORY, datetime.now(timezone.utc), rows, candidates, shops, bid_medians, closed, scanned=now,evidence=evidence)
     except (ValueError,TypeError,KeyError,OSError,ArithmeticError) as exc:
         print("Paper simulation skipped",type(exc).__name__)
         md[5:5] = ["","Paper simulation unavailable."]

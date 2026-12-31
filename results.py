@@ -7,7 +7,7 @@ import re
 from statistics import median
 
 
-def load(now, path=Path("comparables.json")):
+def load(now, path=Path("comparables.json"), evidence=None):
     if not path.exists():
         return {}, {}, ""
     data = json.loads(path.read_text())
@@ -24,6 +24,9 @@ def load(now, path=Path("comparables.json")):
             listings.setdefault(sku,[]).append((item["eur"],item["url"]))
             if 0 <= age < 30:
                 fresh.append(item["eur"])
+                if evidence is not None:
+                    evidence.setdefault(sku,[]).append(dict(eur=item["eur"],url=item["url"],
+                        checked=item.get("checked",data["checked"])))
         if len(fresh)>=3:
             typical[sku] = median(fresh)
     return listings, typical, data["checked"]
@@ -91,10 +94,25 @@ def discovery(history, now, best, path=Path("comparables.json")):
     pool = [s for s in volume if recent[s]<3]
     top = sorted(pool,key=lambda s:(-recent[s],-volume[s],s))[:10]
     others = sorted(set(pool)-set(top),key=lambda s:sha256((week+s).encode()).hexdigest())
-    models = top+others[:12]+sorted((s for s in volume if recent[s]>=3),key=lambda s:-volume[s])[:3]
+    # Direct part of the existing weekly search to unverified portfolio ideas.
+    demand=Counter()
+    report=history/"paper.json"
+    if report.exists():
+        try:
+            d=json.loads(report.read_text())
+            for r in d["positions"]+d["settled"]+d["picks"]:
+                if r["sku"] in pool and r["estimate"]>0:
+                    demand[r["sku"]]+=r["estimate"]
+        except (ValueError,TypeError,KeyError,OSError):
+            demand.clear()
+    def rotation(s):
+        return sha256((week+s).encode()).hexdigest()
+    focus=sorted(set(demand)-set(top),key=lambda s:(-recent[s],-demand[s],rotation(s)))[:8]
+    rest=[s for s in others if s not in focus]
+    models = top+focus+rest[:12-len(focus)]+sorted((s for s in volume if recent[s]>=3),key=lambda s:-volume[s])[:3]
     languages = ["en","de","fr","it","es","nl"]
     page = languages[int(now.strftime("%V"))%len(languages)]
-    rows = [{"sku":s,"reference":reference(s),"auctions":volume[s],"bids_valid_next_week":recent[s],
+    rows = [{"sku":s,"reference":reference(s),"auctions":volume[s],"bids_valid_next_week":recent[s],"paper_priority":s in demand,
              "query":f'site:catawiki.com/en/l/ "{reference(s)}"',
              "alternative":f'site:catawiki.com/{page if page!="en" else "de"}/l/ "{reference(s)}"'} for s in models]
     (history/"SEARCH.json").write_text(json.dumps(rows,indent=2)+"\n")

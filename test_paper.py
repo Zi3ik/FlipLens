@@ -9,7 +9,7 @@ class Bot(unittest.TestCase):
         self.past = {"XYZ":[7000,8000,9000,10000,11000]}
     def run_step(self,t,rows=None,fresh=None):
         return paper.step(self.s,t,[self.row] if rows is None else rows,
-                          {"XYZ":20000},fresh or {},{},self.past)[0]
+                          {"XYZ":20000},fresh or {},{"XYZ":18000},self.past)[0]
     def test_math_and_duplicates(self):
         first=self.run_step(100,[self.row,dict(self.row,auction="B",price=80)])
         self.assertEqual(len(first),1)
@@ -44,8 +44,8 @@ class Bot(unittest.TestCase):
         self.run_step(100+86400,[])
         self.assertEqual(self.s["marks"],0)
         self.run_step(200+86400,[],{"XYZ":80})
-        self.assertEqual(self.s["marks"],1)
-        self.assertEqual(self.s["pnl"],-2296)
+        self.assertEqual(self.s["wallet"]["exits"],1)
+        self.assertEqual(self.s["wallet"]["pnl"],-2846)
         self.assertEqual(self.s["settled"][0]["estimate"],5960)
     def test_missing_and_late(self):
         self.past={}
@@ -53,7 +53,7 @@ class Bot(unittest.TestCase):
         self.setUp()
         self.run_step(100)
         self.run_step(100+86400*8,[],{"XYZ":200})
-        self.assertEqual(self.s["unpriced"],1)
+        self.assertEqual(self.s["wallet"]["exits"],1)
         self.assertEqual(self.s["marks"],0)
     def test_storage(self):
         with tempfile.TemporaryDirectory() as d:

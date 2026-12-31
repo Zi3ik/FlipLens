@@ -1,7 +1,14 @@
 {
-  "checked": "2026-12-30",
+  "checked": "2026-12-31",
   "market": "Catawiki",
   "lots": {
+    "1514117": [
+      {
+        "url": "https://www.catawiki.com/en/l/104198407-boss-no-reserve-price-boss-1514117-candor-automatic-41-mm-men-2020",
+        "eur": 101,
+        "checked": "2026-12-31"
+      }
+    ],
     "AI2008-CCCC1-3A0-0": [
       {
         "url": "https://www.catawiki.com/en/l/107183333",
@@ -653,6 +660,20 @@
         "eur": 180,
         "kit": "Full set",
         "checked": "2026-12-30"
+      }
+    ],
+    "80120-3NM-NIN": [
+      {
+        "url": "https://www.catawiki.com/en/l/108740173",
+        "eur": 607,
+        "checked": "2026-12-31"
+      }
+    ],
+    "80128-3BUM-BUIO": [
+      {
+        "url": "https://www.catawiki.com/es/l/105326902-edox-hydro-sub-80128-3bum-buio-hombre-posterior-a-2020",
+        "eur": 850,
+        "checked": "2026-12-31"
       }
     ]
   }
