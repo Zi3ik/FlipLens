@@ -65,7 +65,7 @@
   {
     "sku": "M016-430-16-031-80",
     "reference": "M016.430.16.031.80",
-    "auctions": 102,
+    "auctions": 103,
     "bids_valid_next_week": 1,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"M016.430.16.031.80\"",
@@ -99,15 +99,6 @@
     "alternative": "site:catawiki.com/nl/l/ \"C034.453.36.057.02\""
   },
   {
-    "sku": "C034-654-16-087-01",
-    "reference": "C034.654.16.087.01",
-    "auctions": 83,
-    "bids_valid_next_week": 0,
-    "paper_priority": true,
-    "query": "site:catawiki.com/en/l/ \"C034.654.16.087.01\"",
-    "alternative": "site:catawiki.com/nl/l/ \"C034.654.16.087.01\""
-  },
-  {
     "sku": "1514118",
     "reference": "1514118",
     "auctions": 103,
@@ -124,6 +115,15 @@
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"MK4980\"",
     "alternative": "site:catawiki.com/nl/l/ \"MK4980\""
+  },
+  {
+    "sku": "C034-654-16-087-01",
+    "reference": "C034.654.16.087.01",
+    "auctions": 83,
+    "bids_valid_next_week": 0,
+    "paper_priority": true,
+    "query": "site:catawiki.com/en/l/ \"C034.654.16.087.01\"",
+    "alternative": "site:catawiki.com/nl/l/ \"C034.654.16.087.01\""
   },
   {
     "sku": "AX1720",

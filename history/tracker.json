@@ -1,0 +1,52 @@
+{
+  "allowed": [
+    "emporio-armani",
+    "maurice-lacroix/aikon",
+    "orient",
+    "citizen",
+    "emporio-armani/sea-explorer-automatic",
+    "maurice-lacroix",
+    "emporio-armani/explorer",
+    "emporio-armani/meccanico"
+  ],
+  "checks": {
+    "emporio-armani": {
+      "at": 1798727795,
+      "status": "401"
+    }
+  },
+  "cursor": 1,
+  "next": 1798731395,
+  "robotsAt": 1798727795,
+  "sales": {},
+  "watching": {
+    "109651711": {
+      "first": 1798727708,
+      "initialBid": 25000,
+      "last": 1798727708,
+      "sku": "RA-AK0313Y30B",
+      "source": "orient"
+    },
+    "109669225": {
+      "first": 1798727708,
+      "initialBid": 4900,
+      "last": 1798727708,
+      "sku": "AR60090",
+      "source": "emporio-armani"
+    },
+    "109669644": {
+      "first": 1798727708,
+      "initialBid": 13600,
+      "last": 1798727708,
+      "sku": "AR60087",
+      "source": "emporio-armani"
+    },
+    "109698677": {
+      "first": 1798727708,
+      "initialBid": 4400,
+      "last": 1798727708,
+      "sku": "AR60086",
+      "source": "emporio-armani/explorer"
+    }
+  }
+}
