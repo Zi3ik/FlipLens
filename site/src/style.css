@@ -257,3 +257,13 @@ body:has(.paper[open]){overflow:hidden}
 .lossRow span,.lossRow b{width:63px;font-weight:450}
 .lossRow>div{flex:1;background:#ffffff0b}
 .lossRow i{display:block;height:4px;background:#ae98ff}
+.wallet{background:linear-gradient(130deg,#6fe8b810,#9cfed801);border:1px solid #78f3b92b;border-radius:15px;margin:12px 0;padding:8px 14px}
+.wallet .botStats{margin:12px 0}
+.cashBar{height:5px;border-radius:8px;overflow:hidden;background:#7de8c4}
+.cashBar i{display:block;height:100%;background:#c4a4fd}
+.bidSearch{width:100%;font-size:16px;border:var(--line);border-radius:11px;padding:10px 12px;background:#ffffff06;margin:8px 0 15px}
+.bidLinks{display:flex;flex-wrap:wrap;gap:7px}
+.bidLinks a{display:block;border-radius:9px;background:#ffffff07;border:var(--line);padding:7px;text-align:left}
+.trade .bidLinks small{font-size:10px}
+.trade summary [data-state=Blocked]{color:#ffb19b;background:#ff733413}
+@media(max-width:455px){.paper .botTabs{gap:1px}.paper .botTabs button{font-size:11px}.wallet .botStats strong{font-size:clamp(12px,3.55vw,16px)}.wallet .botStats div+div{padding-left:4px}.wallet{padding:7px 9px}.botSwitch{flex-wrap:wrap}}

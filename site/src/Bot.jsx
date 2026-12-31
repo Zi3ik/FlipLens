@@ -10,17 +10,60 @@ const groupName=k=>k.split('-').map(x=>({low:'Bottom 25%',middle:'25–50%',high
 function Stats({items}){
  return <div className="botStats">{items.map(([name,value])=><div key={name}>{name}<strong>{value}</strong></div>)}</div>
 }
-function Trade({item:r,model,portfolio}){
+function BidLinks({rows=[]}){
+ return <div className="bidLinks">{rows.map(x=><a href={x.url} key={x.url} target="_blank" rel="noopener noreferrer">{cash(Math.round(x.eur*100))} ↗<small>Checked {x.checked}</small></a>)}</div>
+}
+function Sales({d,models}){
+ const [q,set]=useState('')
+ const c=d.coverage
+ if(!c)return <p>Waiting for the next evidence update.</p>
+ const keys=Object.keys(d.evidence).filter(k=>(k+' '+titleOf({...models[k],sku:k})).toLowerCase().includes(q.toLowerCase().trim())).sort((a,b)=>d.evidence[b].length-d.evidence[a].length||a.localeCompare(b))
+ return <>
+ <Stats items={[['Final bids',c.bids],['Models',c.models],['3+ bids',c.usable]]}/>
+ <p>Exact references on Catawiki lots marked sold. Each link shows the final bid and review date. Payment, sale date, condition and seller payout are not verified.</p>
+ <input className="bidSearch" placeholder="Search brand or reference" aria-label="Search final bids" value={q} onChange={e=>set(e.target.value)}/>
+ {!keys.length&&<p>No final bids on file for this search.</p>}
+ {keys.map(k=>{
+ const rows=d.evidence[k],n=rows.length,amounts=rows.map(e=>e.eur).sort((a,b)=>a-b)
+ const median=(amounts[Math.floor(n/2)]+amounts[Math.floor((n-1)/2)])/2
+ return <details key={k} className="trade">
+ <summary><div><b>{titleOf({...models[k],sku:k})}</b><small>{models[k]?.brand?k+' · ':''}{n} {n===1?'bid':'bids'}</small></div><span>{n>=3?'Median '+cash(Math.round(100*median)):'Research only'}</span><ChevronDown size={15}/></summary>
+ <BidLinks rows={rows}/>
+ </details>
+ })}
+ </>
+}
+function Portfolio({d,models}){
+ const [view,set]=useState(0)
+ const w=d.wallet
+ if(!w)return <p>Waiting for the budget report.</p>
+ const lists=[d.positions.filter(r=>r.funded),d.settled.filter(r=>r.funded),[...d.positions,...d.settled].filter(r=>!r.funded)]
+ return <>
+ <div className="wallet">
+ <p>Paper account · {cash(w.initial)} starting cash</p>
+ <Stats items={[['Available',cash(w.cash)],['Reserved',cash(w.locked)],['Exit P/L',w.exits?cash(w.pnl):'—']]}/>
+ <div className="cashBar"><i style={{width:pct(w.locked/Math.max(1,w.locked+w.cash))}}/></div>
+ <p>{w.buys} entries · {w.exits} simulated exits · {cash(w.limit)} max per model</p>
+ </div>
+ <div className="botSwitch">{['Open','Exits','Legacy'].map((name,i)=><button key={i} aria-pressed={i===view} onClick={()=>set(i)}>{name} · {lists[i].length}</button>)}</div>
+ <p>{view===2?'Earlier unlimited simulations. These do not affect the account.':view===1?'Exits are simulated with a fresh retail quote and eligible bids after 24 hours, with a 10% haircut. No actual sales.':'Funds stay reserved until a simulated exit. Each position includes €18 costs.'} The journal retains the full 60-day log.</p>
+ {lists[view].length?lists[view].map(r=><Trade item={r} key={r.id+'-'+r.t} model={models[r.sku]} portfolio evidence={d.evidence?.[r.sku]}/>):<p className="botEmpty">{view===0?'No open positions. Cash is available for qualifying lots.':'No entries in this view yet.'}</p>}
+ </>
+}
+function Trade({item:r,model,portfolio,evidence=[]}){
  const closed=r.reviewed!=null
- const label=closed?(r.mark==null?'Unpriced':'Repriced'):portfolio?'Open':r.action
+ const label=closed&&r.funded?'Paper exit':closed?(r.mark==null?'Unpriced':'Repriced'):portfolio?'Open':r.action
  const profit=closed?r.net:r.estimate
  return <details className="trade">
  <summary><div><b>{titleOf({...model,sku:r.sku})}</b><small>{model?.brand?r.sku+' · ':''}{stamp(r.t)}</small></div>
  <span data-state={label}>{label}</span><ChevronDown size={15}/></summary>
- <p>{portfolio?'Virtual entry':'Ask'} {cash(r.ask)} · {closed?'Revised':'Est.'} profit <b className={profit==null?'':profit>0?'plus':'minus'}>{cash(profit)}</b></p>
+ <p>{portfolio?'Virtual entry':'Ask'} {cash(r.ask)} · {closed?'Revised':r.bid?'Est.':'Retail scenario'} P/L <b className={profit==null?'':profit>0?'plus':'minus'}>{cash(profit)}</b></p>
  <div className="why">
  <strong>{r.reason}</strong>
  <p>Retail {cash(r.retail)}{r.bid!=null?' · Median bid '+cash(r.bid):''} · Target {cash(r.sale)}</p>
+ {r.stress!=null&&<p>With 10% lower resale · {cash(r.stress)} after fees and costs</p>}
+ <p>{evidence.length} final bids on file · {evidence.length>=3?'Eligible sample':'Insufficient for a new entry'}</p>
+ <BidLinks rows={evidence}/>
  <p>{r.n} prior lows · Median {cash(r.typical)}</p>
  {r.forecast!=null&&<div className="botTrace">
  <strong>Learned forecast · v{r.version}</strong>
@@ -48,7 +91,7 @@ function LearnedRules({a}){
  return <>
  <section className="lab">
  <div className="labHead"><h3>Learned rules</h3><span>{a.mode} · v{a.version}</span></div>
- <p>{a.mode==='Shadow'?'The challenger is testing decisions alongside the original strategy. Only the original controls paper buys.':'Learned rules control paper entries. The original strategy still runs for comparison.'}</p>
+ <p>{a.mode==='Shadow'?'The challenger is testing decisions alongside the original strategy. Only the original controls paper buys.':'Learned rules control paper entries. Budget and evidence checks can block any signal.'}</p>
  <div className="botSwitch"><button aria-pressed={!entry} onClick={()=>toggle(false)}>Cheaper lot</button><button aria-pressed={entry} onClick={()=>toggle(true)}>Buy vs wait</button></div>
  {m?<><Stats items={[['Examples',m.trained],['Validation',m.validation],['Depth',m.depth]]}/>
  <p>{entry?'Estimated advantage of buying now, in percentage points of the current ask.':'Estimated chance of seeing a different auction at least 5% cheaper within an hour.'}</p>
@@ -92,7 +135,7 @@ function Learning({d}){
 export default function PaperBot({models,close,feed,repo}){
  const dialog=useRef()
  const [tab,choose]=useState(0),[d,update]=useState(null),[err,fail]=useState(false),[busy,loading]=useState(true),[attempt,retry]=useState(0)
- const [reviewed,review]=useState(false)
+
  useEffect(()=>{const el=dialog.current;el.showModal();return()=>el.close()},[])
  useEffect(()=>{
    let active=true
@@ -109,24 +152,21 @@ export default function PaperBot({models,close,feed,repo}){
    load();const timer=setInterval(load,300000)
    return()=>{active=false;clearInterval(timer)}
  },[feed,attempt])
- const list=d?(tab===0?d.picks:reviewed?d.settled:d.positions):[]
+ const list=d?.picks||[]
  return <dialog ref={dialog} className="paper" aria-label="Paper Bot" onCancel={close} onClick={e=>{if(e.target===dialog.current)close()}}>
  <div className="paperBody">
  <div className="botHead"><Bot size={24}/><h2>Paper Bot</h2><span>Simulation</span>
  <button aria-label="Refresh bot" disabled={busy} onClick={()=>retry(x=>x+1)}><RefreshCw size={16}/></button><button aria-label="Close bot" onClick={close}><X size={19}/></button></div>
  <p role="status">{err?'Refresh failed. ':''}{d?(Date.now()/1000-d.last>1200?'Delayed · ':'Last scan · ')+stamp(d.last)+' Vienna':busy?'Loading simulation…':'Report unavailable. Try refresh.'}</p>
- <div className="botTabs">{['Decisions','Portfolio','Learning'].map((name,i)=><button key={i} aria-pressed={tab===i} onClick={()=>{choose(i);dialog.current.scrollTop=0}}>{name}</button>)}</div>
+ <div className="botTabs">{['Decisions','Portfolio','Learning','Sales'].map((name,i)=><button key={i} aria-pressed={tab===i} onClick={()=>{choose(i);dialog.current.scrollTop=0}}>{name}</button>)}</div>
  {d&&<>
  {tab===0&&<><Stats items={[['Models seen',d.models],['With retail',d.picks.length],['Paper buys',d.picks.filter(x=>x.action==='Paper buy').length]]}/>
- <p>Latest scan · Lowest active ask per matched model. Open a row for the reasoning. Auctions can end between scans.</p></>}
- {tab===1&&<><Stats items={[['All buys',d.buys],['Repriced',d.marks],['Revised P/L',cash(d.marks?d.pnl:null)]]}/>
- <div className="botSwitch"><button aria-pressed={!reviewed} onClick={()=>review(false)}>Open · {d.positions.length}</button><button aria-pressed={reviewed} onClick={()=>review(true)}>Reviewed · {d.marks+d.unpriced}</button></div>
- <p>{reviewed?'Latest 60 reviews. Total P/L uses all repriced entries.':'One open position per model. No real money or inventory.'} Reprice using a new shop quote after 24h. Without one by day 7 the position is unpriced. No sales are assumed to have occurred.</p></>}
- {tab===2?<Learning d={d}/>:<div className="botList">{list.length?list.map(r=><Trade item={r} key={tab+r.id+'-'+r.t} model={models[r.sku]} portfolio={tab===1}/>):<p className="botEmpty">{tab===0?'No active retail matches in this scan.':reviewed?'No positions reviewed yet.':'No open positions yet.'}</p>}</div>}
+ <p>{d.coverage?.matched??0} of {list.length} retail matches have 3+ final bids. Open a row to check the sources and risk limits.</p></>}
+ {tab===1?<Portfolio d={d} models={models}/>:tab===2?<Learning d={d}/>:tab===3?<Sales d={d} models={models}/>:<div className="botList">{list.length?list.map(r=><Trade item={r} key={r.id+'-'+r.t} model={models[r.sku]} evidence={d.evidence?.[r.sku]}/>):<p className="botEmpty">No retail matches in this scan.</p>}</div>}
  <details className="botRules"><summary>Simulation rules</summary>
  <p>Shared target of 80% of retail, capped at the median of eligible final bids when available. Retail quotes can be up to 7 days old. Personal calculator settings stay in your browser.</p>
  <p>Assume 14% fees and €18 costs before tax and labour. Both strategies require five prior lows and a positive profit estimate. The original requires at least €15 and 10% estimated profit on cost and an ask at or below their median. Original early trades must be in the bottom quarter. After 10 scored examples in a group, wait if the predicted chance of a lower price is at least 55%.</p>
- <p>Independent paper entries assume a fill at the observed ask, with no capital limit. Estimates may be negative after repricing. A shop price does not confirm resale value.</p></details>
+ <p>The account requires 3 distinct final bids reviewed in the last 30 days. After a further 10% drop in resale price, profit must still reach €15 and 10% of reserved cash. Entries are ranked by this return. One position per model, €200 maximum including costs. All fills and exits are hypothetical.</p></details>
  <div className="botFoot">Since {stamp(d.start)} · {d.decisions} decisions <a href={repo+'/tree/main/history/paper'} target="_blank" rel="noreferrer">Log ↗</a></div>
  </>}
  </div></dialog>
