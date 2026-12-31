@@ -513,6 +513,10 @@ def collect():
     try:
         tracker.run(HISTORY,now,get)
         tracker.export(HISTORY,now)
+        queue=json.loads((HISTORY/"RESALE.json").read_text())
+        md[5:5] = ["", "[Resale search queue](history/RESALE.json) · "
+                   f"{len(queue['models'])} references covering {queue['targetLots']} auction IDs "
+                   "with observed asks up to €182 in the last 24h. Search targets only."]
     except (OSError,ValueError,KeyError,TypeError) as exc:
         print("Resale tracker unavailable",type(exc).__name__)
     try:

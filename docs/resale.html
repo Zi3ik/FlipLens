@@ -14,6 +14,7 @@
 <small>Assumes a 14% selling fee and €18 in costs. Before tax and labour. Change €130 to your own purchase price.</small>
 <div class="row"><label>Source<select id="source"><option value="">All sources</option><option>Catawiki</option><option>Catawiki Sold</option><option>eBay</option><option>Tempus Europa</option><option>Ricardo</option></select></label><button id="refresh">Refresh ↻</button></div>
 <section class="box2" id="audit" hidden></section>
+<details class="box2" id="discovery" hidden><summary id="coverage"></summary><div id="priorities"></div></details>
 <details id="tracking" class="box2"><summary id="summary">Auction tracking</summary><div id="auctions"></div></details>
 <p id="status" role="status">Loading sales…</p>
 <small id="stamp"></small>
@@ -22,6 +23,20 @@
 <script>
 const by=id=>document.getElementById(id), euro=n=>(n/100).toLocaleString('en-IE',{style:'currency',currency:'EUR'}), base='https://raw.githubusercontent.com/Zi3ik/FlipLens/main/'
 const money=(source,n)=>source==='Ricardo'?'CHF '+(n/100).toFixed(2):euro(n)
+function discovery(d){
+ const q=d.queue,box=by('discovery'),list=by('priorities')
+ box.hidden=!q
+ if(!q)return
+ list.replaceChildren()
+ by('coverage').textContent='Search queue · '+q.models.length+' references · '+q.targetLots.toLocaleString('en-GB')+' auctions'
+ el(list,'small','Last 24h · '+q.eligible+' searchable references with fewer than three eligible bids. Counts show auction IDs with asks of €182 or less, including repeat models. These are research targets, not confirmed sales.')
+ for(const r of q.models){
+  const line=el(list,'div','','row lot')
+  el(line,'strong',r.sku)
+  el(line,'span',r.affordable+' auctions · '+r.bids+'/3 bids')
+  el(list,'small',r.reason+' · Low '+euro(Math.round(r.ask*100))+' · Break-even resale '+euro(Math.round(r.break_even*100)))
+ }
+}
 function economics(d){
  const panel=by('audit'),audit=d.audit
  panel.replaceChildren();panel.hidden=!audit
@@ -118,7 +133,7 @@ async function load(){
   for(const [name,items] of Object.entries(d.research))groups.set(name,[...(groups.get(name)||[]),...items])
   rows=[...groups].sort(([a],[b])=>a.localeCompare(b))
   updated='Snapshot · '+new Date(d.last*1000).toLocaleString('en-GB',{timeZone:'Europe/Vienna'})+' Vienna'
-  economics(d);watch(d);data=d;draw()
+  discovery(d);economics(d);watch(d);data=d;draw()
  }catch{by('status').textContent=data?'Refresh failed. Showing previous snapshot.':'Sales unavailable. Retry or open the full report.'}
  finally{by('refresh').disabled=false}
 }
