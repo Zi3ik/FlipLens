@@ -94,7 +94,7 @@
       "break_even": 85.42,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 145,
+      "affordable": 144,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -111,7 +111,7 @@
       "break_even": 94.35,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 143,
+      "affordable": 142,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -205,5 +205,5 @@
     }
   ],
   "eligible": 834,
-  "targetLots": 893
+  "targetLots": 891
 }
