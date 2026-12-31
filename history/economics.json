@@ -1,12 +1,12 @@
 {
   "counts": {
     "afterFee": 0,
-    "budget": 28417,
+    "budget": 28503,
     "budgetMatched": 11,
     "budgetPositive": 0,
     "gross": 5,
-    "matched": 2137,
-    "observed": 60907,
+    "matched": 2144,
+    "observed": 61081,
     "positive": 0
   },
   "models": {
@@ -54,7 +54,7 @@
       "affordable": 0,
       "auction": "01a2c87e-7e36-77e1-9f00-37dc10e39124",
       "ceiling": 16346,
-      "lots": 112,
+      "lots": 113,
       "low": 23844,
       "median": 21100,
       "net": -7498,
@@ -64,7 +64,7 @@
       "affordable": 1,
       "auction": "01a2cb4b-1387-7341-a609-52854289d1e0",
       "ceiling": 15830,
-      "lots": 94,
+      "lots": 95,
       "low": 17945,
       "median": 20500,
       "net": -2115,
@@ -74,7 +74,7 @@
       "affordable": 0,
       "auction": "01a2c9ae-3d09-7c72-ad8f-25325b52bebc",
       "ceiling": 17120,
-      "lots": 110,
+      "lots": 111,
       "low": 22819,
       "median": 22000,
       "net": -5699,
@@ -94,7 +94,7 @@
       "affordable": 0,
       "auction": "01a2ca36-f3b3-7121-a83d-6372f2742da2",
       "ceiling": 14239,
-      "lots": 115,
+      "lots": 116,
       "low": 28150,
       "median": 18650,
       "net": -13911,
@@ -104,7 +104,7 @@
       "affordable": 0,
       "auction": "01a2cc72-fa4f-7b93-90f7-cc655afb1fc9",
       "ceiling": 11530,
-      "lots": 110,
+      "lots": 111,
       "low": 24886,
       "median": 15500,
       "net": -13356,
@@ -154,7 +154,7 @@
       "affordable": 1,
       "auction": "01a2c886-1955-7872-b66c-87d5e59b4712",
       "ceiling": 7660,
-      "lots": 112,
+      "lots": 113,
       "low": 18178,
       "median": 11000,
       "net": -10518,
@@ -204,12 +204,12 @@
       "affordable": 1,
       "auction": "01a2c9d2-e20f-7bc2-a84d-42f221a7a639",
       "ceiling": 13680,
-      "lots": 124,
+      "lots": 125,
       "low": 17627,
       "median": 18000,
       "net": -3947,
       "time": "2026-12-31T02:08:19.046000+00:00"
     }
   },
-  "through": "2026-12-31T15:20:58.779165+00:00"
+  "through": "2026-12-31T15:25:42.447087+00:00"
 }

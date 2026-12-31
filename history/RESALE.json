@@ -2,15 +2,6 @@
   "day": "2026-12-31",
   "models": [
     {
-      "sku": "DW00100873",
-      "reference": "DW00100873",
-      "ask": 83.12,
-      "shop": 279.0,
-      "break_even": 117.59,
-      "bids": 0,
-      "supplementary": 0
-    },
-    {
       "sku": "DW00100632",
       "reference": "DW00100632",
       "ask": 47.16,
@@ -36,6 +27,15 @@
       "break_even": 80.99,
       "bids": 0,
       "supplementary": 0
+    },
+    {
+      "sku": "1514118",
+      "reference": "1514118",
+      "ask": 115.46,
+      "shop": 319.2,
+      "break_even": 155.19,
+      "bids": 0,
+      "supplementary": 1
     },
     {
       "sku": "1514117",
