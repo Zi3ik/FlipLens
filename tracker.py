@@ -130,7 +130,7 @@ def swiss(db, today):
             continue
 
 
-def export(folder,now):
+def export(folder,now,catalog=None):
     import results
     db=json.loads(Path("comparables.json").read_text())
     state=json.loads((folder/"tracker.json").read_text())
@@ -162,7 +162,7 @@ def export(folder,now):
             seen.add(m[1])
             extras.setdefault(r["sku"],[]).append(dict(r,source="Catawiki Sold",cents=r["eur"]*100,
                 tracked=True,condition="Sold label only, no explicit final bid"))
-    data=dict(evidence=evidence,research=extras,last=int(now.timestamp()),
+    data=dict(catalog=catalog or {},evidence=evidence,research=extras,last=int(now.timestamp()),
               watching=state["watching"],unresolved=len(state.get("unresolved",{})),
               checks=state.get("checks",{}),followed=sum(bool(r.get("first")) for r in state["sales"].values()))
     queue=folder/"RESALE.json"

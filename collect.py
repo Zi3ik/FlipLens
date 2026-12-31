@@ -4,6 +4,7 @@ import math
 import backup
 import behavior
 import tracker
+import model_search
 import paper
 import replay
 import results
@@ -512,7 +513,8 @@ def collect():
     md[10:10] = google_info
     try:
         tracker.run(HISTORY,now,get)
-        tracker.export(HISTORY,now)
+        catalog=model_search.enrich(HISTORY)
+        tracker.export(HISTORY,now,catalog)
         queue=json.loads((HISTORY/"RESALE.json").read_text())
         md[5:5] = ["", "[Resale search queue](history/RESALE.json) · "
                    f"{len(queue['models'])} references covering {queue['targetLots']} auction IDs "
