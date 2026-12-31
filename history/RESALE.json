@@ -60,7 +60,7 @@
       "break_even": 75.77,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 77,
+      "affordable": 78,
       "reason": "Retail gap",
       "brand": "Daniel Wellington",
       "model": "Classic Mesh Onyx Black",
@@ -94,7 +94,7 @@
       "break_even": 88.19,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 145,
+      "affordable": 144,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -128,7 +128,7 @@
       "break_even": 90.2,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 133,
+      "affordable": 134,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -204,5 +204,5 @@
     }
   ],
   "eligible": 834,
-  "targetLots": 891
+  "targetLots": 892
 }
