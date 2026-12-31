@@ -20,16 +20,30 @@ PY
     exit 0
   fi
 fi
+start=$SECONDS
 python3 collect.py
+python3 league.py --main
 git config user.name "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+publish_snapshot() {
 git add observations.json MARKET.md
 git add -A -- history
-if git diff --cached --quiet; then exit 0; fi
+if git diff --cached --quiet; then return 0; fi
 git commit -m 'Update FlipLens observations'
 for delay in 2 6 12; do
-  if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
-  if [[ -d .git/rebase-merge || -d .git/rebase-apply ]]; then exit 1; fi
+  if git pull --rebase origin main && git push origin HEAD:main; then return 0; fi
+  if [[ -d .git/rebase-merge || -d .git/rebase-apply ]]; then return 1; fi
   sleep "$delay"
 done
-exit 1
+return 1
+}
+publish_snapshot
+if [[ ${GITHUB_EVENT_NAME:-} == workflow_dispatch ]]; then
+  for offset in 60 120 180 240; do
+    wait_for=$((start + offset - SECONDS))
+    if (( wait_for < -25 )); then continue; fi
+    if (( wait_for > 0 )); then sleep "$wait_for"; fi
+    timeout 42s python3 league.py
+    publish_snapshot
+  done
+fi

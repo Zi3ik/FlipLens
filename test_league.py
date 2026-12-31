@@ -1,0 +1,50 @@
+import league as l
+import unittest
+
+def lot(i,p=70):
+    return dict(auction=str(i),sku='AAA',price=p)
+
+class League(unittest.TestCase):
+    def setUp(self):
+        self.s=l.new(100)
+        for i in range(5):
+            l.tick(self.s,101+i,[lot(i,100)])
+        self.s['shops']['AAA']=[105,20000]
+
+    def test_isolation_and_repeats(self):
+        l.tick(self.s,106,[lot(6)])
+        l.tick(self.s,106,[lot(7)])
+        a,b,c=self.s['accounts'].values()
+        self.assertEqual((a['cash'],b['cash'],c['cash']),(100000,91200,91200))
+        self.assertEqual(self.s['frames'],6)
+        l.tick(self.s,106+l.DAY,[])
+        self.assertEqual(len(b['open']),1)
+        self.s['shops']['AAA']=[107+l.DAY,19000]
+        l.tick(self.s,108+l.DAY,[])
+        self.assertEqual(b['cash'],100000+b['marks'])
+        self.assertEqual(len(b['closed']),1)
+
+    def test_evidence_timing(self):
+        l.play(self.s,[(110,'evidence',dict(sku='AAA',bid=18000)),(109,'minute',dict(lots=[lot(6)]))])
+        self.assertFalse(self.s['alerts'])
+        l.tick(self.s,111,[lot(6)])
+        l.tick(self.s,112,[lot(6)])
+        self.assertEqual(len(self.s['alerts']),1)
+
+    def test_limit(self):
+        w=l.wallet()
+        l.book(w,1,[dict(sku=str(i),ask=18200,edge=2000) for i in range(10)])
+        self.assertEqual((w['cash'],w['entries']),(0,5))
+
+    def test_learning(self):
+        l.tick(self.s,106,[lot(6)])
+        for i in range(1,61):
+            l.tick(self.s,106+i*60,[lot(7,60)])
+        self.assertEqual(self.s['learn']['low-cheap'],[1,1])
+
+    def test_delayed(self):
+        self.s['shops'].clear()
+        l.play(self.s,[(110,'main',dict(lots=[lot(6)],shops={'AAA':200})),(111,'minute',dict(lots=[lot(7)]))])
+        self.assertEqual(self.s['priced'],0)
+        l.play(self.s,[(120,'main',dict(lots=[lot(8)]))])
+        self.assertEqual(self.s['priced'],1)
