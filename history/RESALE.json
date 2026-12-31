@@ -60,7 +60,7 @@
       "break_even": 75.77,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 78,
+      "affordable": 79,
       "reason": "Retail gap",
       "brand": "Daniel Wellington",
       "model": "Classic Mesh Onyx Black",
@@ -77,7 +77,7 @@
       "break_even": 114.88,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 85,
+      "affordable": 84,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -89,9 +89,9 @@
     {
       "sku": "FS6032",
       "reference": "FS6032",
-      "ask": 57.84,
+      "ask": 55.46,
       "shop": 126.5,
-      "break_even": 88.19,
+      "break_even": 85.42,
       "bids": 0,
       "supplementary": 0,
       "affordable": 144,
@@ -128,7 +128,7 @@
       "break_even": 90.2,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 134,
+      "affordable": 135,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -204,5 +204,5 @@
     }
   ],
   "eligible": 834,
-  "targetLots": 892
+  "targetLots": 893
 }
