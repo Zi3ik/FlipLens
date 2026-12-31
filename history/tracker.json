@@ -9,7 +9,12 @@
     "emporio-armani/explorer",
     "emporio-armani/meccanico"
   ],
+  "blocked": true,
   "checks": {
+    "Catawiki": {
+      "at": 1798727949,
+      "status": "403"
+    },
     "emporio-armani": {
       "at": 1798727795,
       "status": "401"
@@ -17,10 +22,13 @@
   },
   "cursor": 1,
   "next": 1798731395,
+  "retry": 1798731549,
   "robotsAt": 1798727795,
   "sales": {},
+  "unresolved": {},
   "watching": {
     "109651711": {
+      "attempt": 1798727949,
       "first": 1798727708,
       "initialBid": 25000,
       "last": 1798727708,
