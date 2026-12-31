@@ -1,6 +1,6 @@
 # Auction results · Catawiki
 
-115 reported final bids · 34 exact references · Last review 2026-12-31 UTC
+117 reported final bids · 34 exact references · Last review 2026-12-31 UTC
 
 The linked lots were marked sold. Dates of sale, condition, box, papers and delivery were not standardized. The check date is when this sample was reviewed. It is not a sale date. Bids exclude buyer fees and do not establish settlement or seller payout.
 
@@ -25,12 +25,12 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 | AI2008-AAAA1-3A0-0 | 4 | 188.00 | 720.00 | 228.19 | -84.51 |
 | AI2008-CCCC1-3A0-0 | 6 | 183.00 | 720.00 | 277.43 | -138.05 |
 | AI2008-EEEE1-3A0-0 | 6 | 186.50 | 720.00 | 281.50 | -139.11 |
-| AI2008-FFFF1-3A0-0 | 5 | 157.00 | 720.00 | 250.72 | -133.70 |
+| AI2008-FFFF1-3A0-0 | 5 | 157.00 | 720.00 | 248.86 | -131.84 |
 | AI6057-SSL20-330-2 | 3 | 1100.00 | — | 993.88 | -65.88 |
 | AI6057-SSL50-630-5 | 2 | — | — | 1054.10 | — |
-| AR60007 | 4 | 98.50 | 350.22 | 223.90 | -157.19 |
+| AR60007 | 5 | 98.00 | 350.22 | 223.90 | -157.62 |
 | AR60086 | 2 | — | — | 192.10 | — |
-| AR60087 | 5 | 110.00 | 449.00 | 182.01 | -105.41 |
+| AR60087 | 6 | 110.00 | 449.00 | 182.01 | -105.41 |
 | AR60088 | 2 | — | 350.22 | 190.28 | — |
 | AR60090 | 3 | 110.00 | — | 181.78 | -105.18 |
 | AR60092 | 4 | 143.50 | — | 158.14 | -52.73 |
@@ -44,6 +44,34 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 | RA-AA0C01B39B | 1 | — | — | 126.24 | — |
 | RA-AC0F04S30B | 1 | — | — | 135.87 | — |
 | T075.220.11.106.00 | 1 | — | — | 540.57 | — |
+
+## Supplementary sales by source
+
+Research only. No pooling with direct bids. Prices in EUR, before seller costs. An asterisk marks a buyer total with an unknown fee. An ≈ sign marks an inferred year. Break-even uses (lowest daily ask + €18) / 0.86, rounded up. A sold label does not prove payment.
+
+| SKU | Shop | Ask | Break-even | Source | Sale date | EUR | Condition |
+|---|---:|---:|---:|---|---|---:|---|
+| 1514118 | 319.20 | 115.46 | 155.19 | [eBay](https://www.ebay.co.uk/itm/188699178903) | 2026-08-04 | 105.08 | New with box and papers |
+| 5722364 | 430.00 | 245.50 | 306.40 | [eBay](https://www.ebay.com/itm/277804691483) | 2026-06-12 | 337.16 | New in box |
+| AR60007 | 350.22 | 223.90 | 281.28 | [Tempus Europa](https://www.catawiki.com/en/l/109396732) | 2026-12-21 | 78.00 |  |
+| AR60007 | 350.22 | 223.90 | 281.28 | [Tempus Europa](https://www.catawiki.com/en/l/109356931) | 2026-12-19 | 45.00 |  |
+| AR60007 | 350.22 | 223.90 | 281.28 | [eBay](https://www.ebay.com/itm/236509693896) | 2026-08-28 | 171.78 | New without box or papers |
+| AR60087 | 449.00 | 182.01 | 232.57 | [eBay](https://www.ebay.co.uk/itm/227413241350) | 2026-07-25 | 237.74 (∗) | New with box and papers |
+| AR60088 | 350.22 | 190.28 | 242.19 | [Tempus Europa](https://www.catawiki.com/en/l/109641644) | 2026-12-29 | 100.00 |  |
+| AR60088 | 350.22 | 190.28 | 242.19 | [Tempus Europa](https://www.catawiki.com/en/l/109290205) | 2026-12-20 | 114.00 |  |
+| AR60088 | 350.22 | 190.28 | 242.19 | [Tempus Europa](https://www.catawiki.com/en/l/109293003) | 2026-12-19 | 113.00 |  |
+| ES4319 | 118.62 | 75.16 | 108.33 | [eBay](https://www.ebay.com/itm/326915501391) | 2026-09-11 | 75.04 | New with box and papers |
+| ES5221 | 125.90 | 68.83 | 100.97 | [eBay](https://www.ebay.com/itm/137375716202) | 2026-11-03 | 137.81 | New with box and papers |
+| ES5388 | 124.02 | 67.10 | 98.96 | [eBay](https://www.ebay.co.uk/itm/147391373314) | 2026-08-14 | 46.81 | Pre-owned |
+| FS5380 | 120.68 | 62.68 | 93.82 | [eBay](https://www.ebay.com/itm/800552458373) | 2026-09-17 | 47.91 | Pre-owned |
+| MK4741 | 163.63 | 111.05 | 150.06 | [eBay](https://www.ebay.com/itm/117226132379) | 2026-07-13 | 109.42 | New with box and papers |
+| MK4742 | — | 123.96 | 165.07 | [eBay](https://www.ebay.de/itm/188778541428) | 2026-12-14 | 130.14 | New with box and papers |
+| MK4742 | — | 123.96 | 165.07 | [eBay](https://www.ebay.com/itm/117146703861) | 2026-06-22 | 122.21 | New with box and papers |
+| MK4826 | 186.60 | 123.47 | 164.50 | [eBay](https://www.ebay.de/itm/298153060069) | 2026-10-23 | 114.99 | New with box and papers |
+| MK4826 | 186.60 | 123.47 | 164.50 | [eBay](https://www.ebay.co.uk/itm/358253433311) | 2026-09-24 | 126.76 (∗) | New with box and papers |
+| MK4843 | 180.22 | 116.16 | 156.00 | [eBay](https://www.ebay.co.uk/itm/267612557391) | 2026-08-21 | 157.58 | New without box or papers |
+| MK4999 | 214.45 | 90.42 | 126.07 | [eBay](https://www.ebay.com/itm/137376037339) | 2026-11-03 | 195.01 | New with box and papers |
+| MK8281 | — | 140.14 | 183.89 | [eBay](https://www.ebay.co.uk/itm/398444065760) | ≈ 2026-09-30 | 52.65 (∗) | Pre-owned - Good |
 
 ## Individual final bids
 
@@ -67,9 +95,9 @@ Condition and accessories are seller descriptions where available. Missing detai
 - **AI2008-FFFF1-3A0-0** · [€123](https://www.catawiki.com/en/l/104941766-maurice-lacroix-aikon-tide-pink-edition-diamonds-no-reserve-price-ai2008-ffff1-3a0-0-unisex-2020) · [€153](https://www.catawiki.com/en/l/105428167) · [€157](https://www.catawiki.com/en/l/104629573-maurice-lacroix-aikon-tide-pink-edition-diamonds-no-reserve-price-ai2008-ffff1-3a0-0-unisex-2020) · [€160](https://www.catawiki.com/en/l/106342524-maurice-lacroix-aikon-tide-no-reserve-price-ai2008-ffff1-3a0-0-unisex-2020-2025) · [€228](https://www.catawiki.com/en/l/106651510-maurice-lacroix-aikon-tide-ai2008-unisex-2020-2025)
 - **AI6057-SSL20-330-2** · [€990](https://www.catawiki.com/en/l/105032503-maurice-lacroix-aikon-venturer-automatic-ai6057-ssl20-330-2-men-2020) · [€1100](https://www.catawiki.com/en/l/104753497) · [€1200](https://www.catawiki.com/en/l/106502002-maurice-lacroix-aikon-venturer-automatic-no-reserve-price-ai6057-ssl20-330-2-men)
 - **AI6057-SSL50-630-5** · [€1150](https://www.catawiki.com/en/l/104893170) · [€1200](https://www.catawiki.com/en/l/104630943)
-- **AR60007** · [€80](https://www.catawiki.com/en/l/107408313-emporio-armani-meccanico-no-reserve-price-ar60007-men-2020-2025) · [€98](https://www.catawiki.com/en/l/102953471-emporio-armani-meccanico-no-reserve-price-ar60007-men-2020) · [€99](https://www.catawiki.com/es/l/107436422-emporio-armani-meccanico-sin-precio-de-reserva-ar60007-hombre-2020-2025) (Seller rated 9/10) · [€171](https://www.catawiki.com/en/l/104339748-emporio-armani-meccanico-ar60007-automatic-skeleton-no-reserve-price-men-2010-2020)
+- **AR60007** · [€80](https://www.catawiki.com/en/l/107408313-emporio-armani-meccanico-no-reserve-price-ar60007-men-2020-2025) · [€95](https://www.catawiki.com/en/l/106549335-emporio-armani-meccanico-no-reserve-price-ar60007-men-2020-2025) · [€98](https://www.catawiki.com/en/l/102953471-emporio-armani-meccanico-no-reserve-price-ar60007-men-2020) · [€99](https://www.catawiki.com/es/l/107436422-emporio-armani-meccanico-sin-precio-de-reserva-ar60007-hombre-2020-2025) (Seller rated 9/10) · [€171](https://www.catawiki.com/en/l/104339748-emporio-armani-meccanico-ar60007-automatic-skeleton-no-reserve-price-men-2010-2020)
 - **AR60086** · [€99](https://www.catawiki.com/it/l/107066264-emporio-armani-explorer-senza-prezzo-di-riserva-ar60086-uomo-2020-2025) (Seller rated 9/10) · [€121](https://www.catawiki.com/en/l/106256631-emporio-armani-explorer-no-reserve-price-ar60086-men-2020-2025)
-- **AR60087** · [€98](https://www.catawiki.com/en/l/105677887-emporio-armani-sea-explorer-automatic-no-reserve-price-ar60087-men-2020) (Seller rated 9/10) · [€103](https://www.catawiki.com/en/l/106576806-emporio-armani-sea-explorer-automatic-no-reserve-price-ar60087-men-2020-2025) (Seller rated 9/10) · [€110](https://www.catawiki.com/en/l/107701994-emporio-armani-sea-explorer-automatic-no-reserve-price-ar60087-men-2020-2025) · [€110](https://www.catawiki.com/fr/l/105942867-emporio-armani-sea-explorer-automatic-sans-prix-de-reserve-ar60087-homme-2020-et-apres) (Seller rated 9/10) · [€112](https://www.catawiki.com/ja/l/106943505-emporio-armani-sea-explorer-automatic-no-reserve-price-ar60087-men-2020-2025) (Seller rated 9/10)
+- **AR60087** · [€98](https://www.catawiki.com/en/l/105677887-emporio-armani-sea-explorer-automatic-no-reserve-price-ar60087-men-2020) (Seller rated 9/10) · [€103](https://www.catawiki.com/en/l/106576806-emporio-armani-sea-explorer-automatic-no-reserve-price-ar60087-men-2020-2025) (Seller rated 9/10) · [€110](https://www.catawiki.com/en/l/107701994-emporio-armani-sea-explorer-automatic-no-reserve-price-ar60087-men-2020-2025) · [€110](https://www.catawiki.com/fr/l/105942867-emporio-armani-sea-explorer-automatic-sans-prix-de-reserve-ar60087-homme-2020-et-apres) (Seller rated 9/10) · [€112](https://www.catawiki.com/ja/l/106943505-emporio-armani-sea-explorer-automatic-no-reserve-price-ar60087-men-2020-2025) (Seller rated 9/10) · [€154](https://www.catawiki.com/en/l/106175549-emporio-armani-sea-explorer-automatic-no-reserve-price-ar60087-men-2020-2025)
 - **AR60088** · [€109](https://www.catawiki.com/en/l/106943655-emporio-armani-sea-explorer-automatic-no-reserve-price-ar60088-women-2020-2025) · [€152](https://www.catawiki.com/de/l/106546811-emporio-armani-sea-explorer-automatic-ohne-mindestpreis-ar60088-damen-2020-2025) (Seller rated 9/10)
 - **AR60090** · [€100](https://www.catawiki.com/en/l/106020934-emporio-armani-sea-explorer-no-reserve-price-ar60090-men-2020-2025) (Seller rated 9/10) · [€110](https://www.catawiki.com/de/l/106313198-emporio-armani-sea-explorer-ohne-mindestpreis-ar60090-herren-2020-2025) (Seller rated 9/10) · [€150](https://www.catawiki.com/en/l/107635435-emporio-armani-sea-explorer-no-reserve-price-ar60090-men-2020-2025)
 - **AR60092** · [€90](https://www.catawiki.com/it/l/106313187-emporio-armani-two-tone-stainless-steel-watch-senza-prezzo-di-riserva-ar60092-uomo-2020-2025) (Seller rated 9/10) · [€102](https://www.catawiki.com/en/l/104722347-emporio-armani-two-tone-stainless-steel-watch-no-reserve-price-ar60092-men-2020) · [€185](https://www.catawiki.com/it/l/105882999-emporio-armani-meccanico-ar60092-automatic-skeleton-senza-prezzo-di-riserva-uomo-2010-2020) (New) · [€212](https://www.catawiki.com/en/l/107872438-emporio-armani-two-tone-stainless-steel-watch-no-reserve-price-ar60092-men-2020-2025)

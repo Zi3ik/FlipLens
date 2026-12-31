@@ -1,0 +1,113 @@
+{
+  "day": "2026-12-31",
+  "models": [
+    {
+      "sku": "DW00100873",
+      "reference": "DW00100873",
+      "ask": 83.12,
+      "shop": 279.0,
+      "break_even": 117.59,
+      "bids": 0,
+      "supplementary": 0
+    },
+    {
+      "sku": "DW00100632",
+      "reference": "DW00100632",
+      "ask": 47.16,
+      "shop": 170.05,
+      "break_even": 75.77,
+      "bids": 0,
+      "supplementary": 0
+    },
+    {
+      "sku": "MK4986",
+      "reference": "MK4986",
+      "ask": 80.79,
+      "shop": 249.0,
+      "break_even": 114.88,
+      "bids": 0,
+      "supplementary": 0
+    },
+    {
+      "sku": "DW00100626",
+      "reference": "DW00100626",
+      "ask": 51.65,
+      "shop": 169.0,
+      "break_even": 80.99,
+      "bids": 0,
+      "supplementary": 0
+    },
+    {
+      "sku": "1514117",
+      "reference": "1514117",
+      "ask": 147.73,
+      "shop": 319.2,
+      "break_even": 192.71,
+      "bids": 1,
+      "supplementary": 0
+    },
+    {
+      "sku": "RA-AA0C01B39B",
+      "reference": "RA-AA0C01B39B",
+      "ask": 126.24,
+      "shop": null,
+      "break_even": 167.73,
+      "bids": 1,
+      "supplementary": 0
+    },
+    {
+      "sku": "RA-AC0F04S30B",
+      "reference": "RA-AC0F04S30B",
+      "ask": 135.87,
+      "shop": null,
+      "break_even": 178.92,
+      "bids": 1,
+      "supplementary": 0
+    },
+    {
+      "sku": "FS6012",
+      "reference": "FS6012",
+      "ask": 83.86,
+      "shop": 118.49,
+      "break_even": 118.45,
+      "bids": 0,
+      "supplementary": 0
+    },
+    {
+      "sku": "97B225",
+      "reference": "97B225",
+      "ask": 173.84,
+      "shop": null,
+      "break_even": 223.07,
+      "bids": 0,
+      "supplementary": 0
+    },
+    {
+      "sku": "024761",
+      "reference": "024761",
+      "ask": 50.68,
+      "shop": null,
+      "break_even": 79.87,
+      "bids": 0,
+      "supplementary": 0
+    },
+    {
+      "sku": "F-91WB-7A",
+      "reference": "F-91WB-7A",
+      "ask": 17.9,
+      "shop": null,
+      "break_even": 41.75,
+      "bids": 0,
+      "supplementary": 0
+    },
+    {
+      "sku": "H-88867734",
+      "reference": "H-88867734",
+      "ask": 31.09,
+      "shop": null,
+      "break_even": 57.09,
+      "bids": 0,
+      "supplementary": 0
+    }
+  ]
+}
