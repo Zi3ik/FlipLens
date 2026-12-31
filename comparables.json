@@ -346,6 +346,12 @@
         "eur": 152,
         "condition": "Seller rated 9/10",
         "checked": "2026-12-30"
+      },
+      {
+        "url": "https://www.catawiki.com/en/l/106371134-emporio-armani-sea-explorer-automatic-no-reserve-price-ar60088-women-2020-2025",
+        "eur": 94,
+        "checked": "2026-12-31",
+        "condition": "Seller rated 9/10"
       }
     ],
     "AI6057-SSL50-630-5": [
@@ -386,6 +392,24 @@
         "url": "https://www.catawiki.com/en/l/106549335-emporio-armani-meccanico-no-reserve-price-ar60007-men-2020-2025",
         "eur": 95,
         "checked": "2026-12-31"
+      },
+      {
+        "url": "https://www.catawiki.com/nl/l/106020619-emporio-armani-meccanico-zonder-minimumprijs-ar60007-heren-2020-2025",
+        "eur": 91,
+        "checked": "2026-12-31",
+        "condition": "Seller rated 9/10"
+      },
+      {
+        "url": "https://www.catawiki.com/de/l/106231948-emporio-armani-meccanico-ohne-mindestpreis-ar60007-herren-2020-2025",
+        "eur": 100,
+        "checked": "2026-12-31",
+        "condition": "Seller rated 9/10"
+      },
+      {
+        "url": "https://www.catawiki.com/it/l/105890142-emporio-armani-meccanico-senza-prezzo-di-riserva-ar60007-uomo-2020",
+        "eur": 78,
+        "checked": "2026-12-31",
+        "condition": "Seller rated 9/10"
       }
     ],
     "NJ0151-88L": [
@@ -408,6 +432,11 @@
         "url": "https://www.catawiki.com/en/l/107023433-citizen-automatic-tsuyosa-textured-blue-no-reserve-price-nj0151-88l-men-2020-2025",
         "eur": 180,
         "checked": "2026-12-30"
+      },
+      {
+        "url": "https://www.catawiki.com/es/l/106640426-citizen-automatic-tsuyosa-textured-blue-sin-precio-de-reserva-nj0151-88l-hombre-2020-2025",
+        "eur": 160,
+        "checked": "2026-12-31"
       }
     ],
     "AI2008-04010-400-J": [
@@ -435,6 +464,12 @@
         "url": "https://www.catawiki.com/en/l/105139320-maurice-lacroix-aikon-tide-no-reserve-price-ai2008-04010-400-j-unisex-2020",
         "eur": 212,
         "checked": "2026-12-30"
+      },
+      {
+        "url": "https://www.catawiki.com/en/l/104629604-maurice-lacroix-aikon-tide-black-red-and-white-special-edition-no-reserve-price-ai2008-04010-400-j-men-2020",
+        "eur": 200,
+        "checked": "2026-12-31",
+        "kit": "Extra red strap"
       }
     ],
     "A17376211L2S1": [
@@ -935,6 +970,69 @@
       "fxDate": "2026-09-30",
       "fxSource": "https://eur-lex.europa.eu/eli/C/2026/4617/oj/eng",
       "condition": "Pre-owned - Good"
+    },
+    {
+      "sku": "AI2008-50050-300-0",
+      "url": "https://www.catawiki.com/en/l/109331050",
+      "archive": "https://tempuseuropa.com/en/used/maurice-lacroix/aikon",
+      "source": "Tempus Europa",
+      "amount": 19100,
+      "currency": "EUR",
+      "date": "2026-12-25",
+      "dateInferred": true,
+      "checked": "2026-12-31"
+    }
+  ],
+  "ricardo": [
+    {
+      "sku": "NJ0151-88L",
+      "url": "https://www.ricardo.ch/de/a/citizen-tsuyosa-blue-mechanical-1293625888/",
+      "amount": 10100,
+      "currency": "CHF",
+      "checked": "2026-12-31",
+      "date": null,
+      "condition": "Used, scratches on clasp",
+      "kit": "No box or papers"
+    },
+    {
+      "sku": "NJ0151-88L",
+      "url": "https://www.ricardo.ch/de/a/citizen-tsuyosa-automatik-dunkelblau-nj0151-88l-1250610920/",
+      "amount": 22900,
+      "currency": "CHF",
+      "checked": "2026-12-31",
+      "date": "2024-04-20",
+      "condition": "New, original packaging",
+      "kit": "Original packaging and warranty card"
+    },
+    {
+      "sku": "AR60007",
+      "url": "https://www.ricardo.ch/de/a/emporio-armani-luigi-skeleton-armbanduhr-ab-1-franken%21%21-1279434586/",
+      "amount": 6100,
+      "currency": "CHF",
+      "checked": "2026-12-31",
+      "date": null,
+      "condition": "Used, strap wear",
+      "kit": "Unknown"
+    },
+    {
+      "sku": "MK8281",
+      "url": "https://www.ricardo.ch/de/a/michael-kors-chronograph-lexington-mk8281-1271912390/",
+      "amount": 5000,
+      "currency": "CHF",
+      "checked": "2026-12-31",
+      "date": null,
+      "condition": "Used, very good",
+      "kit": "Unknown"
+    },
+    {
+      "sku": "DZ4344",
+      "url": "https://www.ricardo.ch/de/a/diesel-uhr-herrenuhr-gold-schwarz-neu-top-zustand%21-1301163082/",
+      "amount": 8000,
+      "currency": "CHF",
+      "checked": "2026-12-31",
+      "date": "2026-03-01",
+      "condition": "Tried on once",
+      "kit": "Original packaging"
     }
   ]
 }

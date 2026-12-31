@@ -1,139 +1,161 @@
-"""Read one public Tempus Europa catalogue at a time. Never follow referral links."""
-from datetime import date, timedelta
-from html import unescape
+"""Reconcile live observations with independent, exact-ID sale evidence."""
+from datetime import date, datetime, timezone
 from pathlib import Path
-from urllib.parse import unquote
 from urllib.robotparser import RobotFileParser
-import calendar
+from html import unescape
 import json
 import re
+from bid_search import LINK, reference
 
-BASE = "https://tempuseuropa.com"
-PAGES = ("emporio-armani", "maurice-lacroix/aikon", "orient", "citizen",
-         "emporio-armani/sea-explorer-automatic", "maurice-lacroix",
-         "emporio-armani/explorer", "emporio-armani/meccanico")
-LINK = re.compile(r'https://www\.catawiki\.com/en/l/(\d{7,10})-([a-z0-9-]+)')
-ROW = re.compile(r'<tr\b[^>]*>(.*?)</tr\s*>', re.I | re.S)
-HREF = re.compile(r"""\bhref\s*=\s*["']([^"']+)["']""", re.I)
+BASE="https://www.catawiki.com"
 
 
-def plain(raw):
-    return " ".join(unescape(re.sub(r"<[^>]*>", " ", raw)).split())
+def final(page,uid,sku):
+    # Only the main, numbered lot with an explicit unambiguous English result.
+    title=re.search(r"<title[^>]*>(.*?)</title>",page,re.I|re.S)
+    code=rf"(?<![A-Z0-9._/-])(?:{re.escape(sku)}|{re.escape(reference(sku))})(?![A-Z0-9._/-])"
+    if not title or not re.search(code,unescape(title[1]).upper()):
+        return None
+    page=re.sub(r"<(script|style|noscript)\b[^>]*>.*?</\1>"," ",page,flags=re.I|re.S)
+    text=" ".join(unescape(re.sub("<[^>]+>"," ",page)).split())
+    if not re.search(rf"\bNo\.\s*{uid}\s+Sold\b",text) or re.search(
+            r"\b(current bid|not sold|reserve price not met|for parts|replica|damaged|broken|bundle)\b",text,re.I):
+        return None
+    if re.findall(r"\bNo\.\s*(\d{7,10})\b",text)!=[uid]:
+        return None
+    prices=re.findall(r"\bFinal bid\s*€\s*([\d.,]+)",text)
+    if len(set(prices))!=1 or not re.fullmatch(r"[1-9]\d{0,4}|[1-9]\d?,\d{3}",prices[0]):
+        return None
+    return int(prices[0].replace(",",""))*100
 
 
-def targets(raw):
-    for href in HREF.findall(raw):
-        href = unescape(href)
-        redirect = re.fullmatch(r'(?:https://tempuseuropa\.com)?/ir/([a-z-]+)l(\d+)\?u=([^&]+)',href)
-        if redirect:
-            link = LINK.fullmatch(unquote(redirect[3]))
-            if link and link[1] == redirect[2]:
-                yield redirect[1], link[1], link[2]
-
-
-def parse(page, known, today):
-    # A model in a related link must not leak into another row.
-    refs = {s.lower().replace(".", "-"):s for s in known if
-            re.fullmatch(r"[A-Z0-9.-]{5,48}",s) and re.search(r"\d",s)}
-    def match(slug):
-        found = [s for key,s in refs.items() if "-"+key+"-" in "-"+slug+"-"]
-        return found[0] if len(found)==1 else None
-    opened, closed = {}, {}
-    parts = re.split("latest sales",page,flags=re.I)
-    for tag,uid,slug in targets(parts[0]):
-        sku = match(slug)
-        if tag=="en-usado-" and sku:
-            opened[uid]=sku
-    if len(parts)<2:
-        return opened, closed
-    for raw in ROW.findall(parts[-1]):
-        links=set(targets(raw))
-        if len(links)!=1:
-            continue
-        tag,uid,slug=links.pop()
-        sku=match(slug)
-        if not sku or tag!="precio-":
-            continue
-        cells=[plain(c) for c in re.findall(r"<td\b[^>]*>(.*?)</td\s*>",raw,re.I|re.S)]
-        dates=[m for c in cells if (m:=re.fullmatch(r"(\d{1,2}) ([A-Z][a-z]{2})",c))]
-        amounts=[m for c in cells if (m:=re.fullmatch(r"€\s*([1-9]\d{0,4})",c))]
-        codes=re.findall(r"\bRef\.\s*([A-Za-z0-9.-]+)", " ".join(cells),re.I)
-        if len(dates)!=1 or len(amounts)!=1 or len(codes)!=1 or codes[0].upper().replace(".","-")!=sku.replace(".","-"):
-            continue
-        if not re.search(r"\bno reserve\b",plain(raw),re.I) or re.search(
-            r"\b(?:damaged|broken|parts|replica|defect|bundle|repair|lot of|current bid)\b",plain(raw),re.I):
-            continue
-        try:
-            month=list(calendar.month_abbr).index(dates[0][2])
-            day=date(today.year,month,int(dates[0][1]))
-            if day>today:
-                day=day.replace(year=today.year-1)
-        except ValueError:
-            continue
-        if (today-day).days<=31:
-            closed[uid]=dict(sku=sku,date=day.isoformat(),amount=int(amounts[0][1])*100)
-    return opened, closed
-
-
-def apply(state, page, known, now, source):
-    opened,closed=parse(page,known,now.date())
+def reconcile(state,db,now):
+    import results
     stamp=int(now.timestamp())
     watching=state["watching"]
-    sales=state["sales"]
-    for uid,sku in opened.items():
-        if uid not in sales and uid not in closed:
-            watching.setdefault(uid,dict(sku=sku,first=stamp,source=source))["last"]=stamp
-    for uid,row in closed.items():
-        prior=watching.get(uid)
-        if prior and (prior["sku"]!=row["sku"] or date.fromisoformat(row["date"]) <
-                      now.date()-timedelta(days=(stamp-prior["first"])//86400+1)):
+    pending=state.setdefault("unresolved",{})
+    done=state["sales"]
+    for uid,r in db.get("tracked",{}).items():
+        if not re.fullmatch(r"\d{7,10}",uid) or uid in done or uid in watching or uid in pending:
             continue
-        sales.setdefault(uid,dict(**row,archive=source,checked=now.date().isoformat(),
-                                   first=prior["first"] if prior else None))
-        watching.pop(uid,None)
-    for uid in list(watching):
-        if stamp-watching[uid]["last"]>14*86400:
-            state.setdefault("unresolved",{})[uid]=watching.pop(uid)
-    for uid in sales:
-        state.get("unresolved",{}).pop(uid,None)
-    return len(opened),len(closed)
+        if not re.fullmatch(r"[A-Z0-9./-]{5,48}",r.get("sku","")):
+            continue
+        if type(r.get("first")) is int and 0<r["first"]<=stamp:
+            watching[uid]=dict(sku=r["sku"],first=r["first"],last=r["first"],source="public search")
+    records=[(sku,r,r["eur"]*100) for sku,rows in db["lots"].items() for r in rows]
+    for sku,r,amount in records:
+        if m:=LINK.fullmatch(r["url"]):
+            resolve(state,m[1],sku,amount,r.get("checked",db["checked"]),"Catawiki")
+    for uid,r in list(watching.items()):
+        if stamp-r["first"]>14*86400:
+            pending[uid]=watching.pop(uid)
+
+
+def resolve(state,uid,sku,amount,checked,source):
+    for group in ("watching","unresolved"):
+        prior=state.get(group,{}).get(uid)
+        if prior and prior["sku"]==sku and date.fromisoformat(checked)>=datetime.fromtimestamp(prior["first"],timezone.utc).date():
+            state["sales"][uid]=dict(**prior,amount=amount,checked=checked,result=source)
+            del state[group][uid]
+            return
 
 
 def run(folder,now,fetch):
+    import results
     path=folder/"tracker.json"
     state=json.loads(path.read_text()) if path.exists() else json.loads(Path("tracker_seed.json").read_text())
+    db=json.loads(Path("comparables.json").read_text())
+    reconcile(state,db,now)
+    for sku,rows in results.research(now).items():
+        for r in rows:
+            if m:=LINK.fullmatch(r["url"]):
+                prior=state["watching"].get(m[1]) or state["unresolved"].get(m[1])
+                if prior and r["date"]>=datetime.fromtimestamp(prior["first"],timezone.utc).date().isoformat():
+                    resolve(state,m[1],sku,r["amount"],r["checked"],r["source"])
     stamp=int(now.timestamp())
-    if stamp<state.get("next",0):
-        return
-    index=state.get("cursor",0)%len(PAGES)
-    source=PAGES[index]
-    url=BASE+"/en/used/"+source
-    known=set(re.findall(r"^\| ([A-Z0-9.-]{5,48}) \|",(folder/"LOOKUP.md").read_text(),re.M))
-    known.update(json.loads(Path("comparables.json").read_text())["lots"])
-    state["next"]=stamp+1500
-    state["cursor"]=(index+1)%len(PAGES)
-    status=dict(at=stamp)
-    try:
-        if stamp-state.get("robotsAt",0)>86400:
-            try:
-                policy=fetch(BASE+"/robots.txt")
-            except OSError as e:
-                if getattr(e,"code",0)!=404:
-                    raise
-                policy=""
-            rules=RobotFileParser()
-            rules.parse(policy.splitlines())
-            state["allowed"]=[p for p in PAGES if rules.can_fetch("FlipLens",BASE+"/en/used/"+p)]
-            state["robotsAt"]=stamp
-        if source not in state["allowed"]:
-            status["status"]="policy"
-        else:
-            page=fetch(url)
-            live,closed=apply(state,page,known,now,source)
-            status.update(status="ok" if live+closed else "no matches",live=live,closed=closed,
-                          links=sum(1 for _ in targets(page)),rows=len(ROW.findall(page)))
-    except (OSError,ValueError,TimeoutError) as e:
-        status["status"]=str(getattr(e,"code",type(e).__name__))
-        state["next"]=stamp+(86400 if status["status"] in ("403","429") else 3600)
-    state.setdefault("checks",{})[source]=status
+    due=sorted((r.get("attempt",0),uid) for uid,r in state["watching"].items()
+               if stamp-r.get("attempt",0)>=21600)
+    if due and not state.get("blocked") and stamp>=state.get("retry",0):
+        _,uid=due[0]
+        row=state["watching"][uid]
+        url=BASE+"/en/l/"+uid
+        row["attempt"]=stamp
+        status="no explicit result"
+        try:
+            if stamp-state.get("policyAt",0)>86400 or uid not in state.get("permitted",{}):
+                try:
+                    policy=fetch(BASE+"/robots.txt")
+                except OSError as e:
+                    if getattr(e,"code",0)!=404:
+                        raise
+                    policy=""
+                if "<html" in policy.lower() or len(policy)>300000:
+                    raise ValueError("Invalid policy")
+                rules=RobotFileParser()
+                rules.parse(policy.splitlines())
+                state.update(policyAt=stamp,permitted={key:rules.can_fetch("FlipLens",BASE+"/en/l/"+key)
+                                                       for key in state["watching"]})
+            if not state["permitted"][uid]:
+                status="policy"
+                state["retry"]=stamp+86400
+            else:
+                value=final(fetch(url),uid,row["sku"])
+                if value:
+                    resolve(state,uid,row["sku"],value,now.date().isoformat(),"Catawiki")
+                    status="final bid"
+        except (OSError,ValueError,TimeoutError) as e:
+            status=str(getattr(e,"code",type(e).__name__))
+            if status in ("401","403"):
+                state["blocked"]=True
+            state["retry"]=stamp+(86400 if status=="429" else 3600)
+        state.setdefault("checks",{})["Catawiki"]=dict(at=stamp,status=status)
     path.write_text(json.dumps(state,sort_keys=True,indent=2)+"\n")
+def swiss(db, today):
+    seen=set()
+    for r in db.get("ricardo",[]):
+        try:
+            link=re.fullmatch(r"https://www\.ricardo\.ch/de/a/[a-z0-9%.-]+-(\d{10})/",r["url"])
+            checked=date.fromisoformat(r["checked"])
+            if not link or link[1] in seen or checked>today or r["currency"]!="CHF":
+                continue
+            if r.get("date") and date.fromisoformat(r["date"])>checked:
+                continue
+            if not re.fullmatch(r"[A-Z0-9./-]{5,48}",r["sku"]):
+                continue
+            if type(r["amount"])!=int or not 0<r["amount"]<10000000:
+                continue
+            seen.add(link[1])
+            yield dict(r,source="Ricardo",cents=r["amount"])
+        except (ValueError,TypeError,KeyError):
+            continue
+
+
+def export(folder,now):
+    import results
+    db=json.loads(Path("comparables.json").read_text())
+    state=json.loads((folder/"tracker.json").read_text())
+    evidence={}
+    results.load(now,evidence=evidence)
+    extras=results.research(now)
+    meta={x["url"]:x for rows in db["lots"].values() for x in rows}
+    seen={m[1] for url in meta if (m:=results.LINK.fullmatch(url))}
+    for rows in extras.values():
+        for r in rows:
+            if m:=results.LINK.fullmatch(r["url"]):
+                seen.add(m[1])
+    for sku,rows in evidence.items():
+        for r in rows:
+            for field in ("condition","kit"):
+                if field in meta[r["url"]]:
+                    r[field]=meta[r["url"]][field]
+    for r in swiss(db,now.date()):
+        extras.setdefault(r["sku"],[]).append(r)
+    for uid,r in state["sales"].items():
+        if uid not in seen and re.fullmatch(r"\d{7,10}",uid) and r["result"]=="Catawiki":
+            extras.setdefault(r["sku"],[]).append(dict(r,source="Catawiki",
+                url="https://www.catawiki.com/en/l/"+uid,tracked=True,
+                cents=r["amount"],condition="Observed final bid, research only"))
+    data=dict(evidence=evidence,research=extras,last=int(now.timestamp()),
+              watching=state["watching"],unresolved=len(state.get("unresolved",{})),
+              checks=state.get("checks",{}),followed=sum(bool(r.get("first")) for r in state["sales"].values()))
+    (folder/"marketplace.json").write_text(json.dumps(data,sort_keys=True,separators=(",",":"))+"\n")

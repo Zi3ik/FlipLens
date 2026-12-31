@@ -512,6 +512,7 @@ def collect():
     md[10:10] = google_info
     try:
         tracker.run(HISTORY,now,get)
+        tracker.export(HISTORY,now)
     except (OSError,ValueError,KeyError,TypeError) as exc:
         print("Resale tracker unavailable",type(exc).__name__)
     try:
