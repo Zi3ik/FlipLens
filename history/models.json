@@ -6078,7 +6078,15 @@
    "https://cdn.sweetspot.auction/p/EFV-C110D-1A4V/873cc430.webp"
   ]
  },
- "EM0990-81A": null,
+ "EM0990-81A": {
+  "brand": "Citizen",
+  "name": "L Classic White 27,7mm",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/EM0990-81A/c16a9304.webp",
+   "https://cdn.sweetspot.auction/p/EM0990-81A/6686e81a.webp",
+   "https://cdn.sweetspot.auction/p/EM0990-81A/9468b1df.webp"
+  ]
+ },
  "EM0990-81E": {
   "brand": "Citizen",
   "name": "L Classic Black 27,7mm",
