@@ -1,5 +1,13 @@
 [
   {
+    "sku": "AI6057-SSL50-630-5",
+    "reference": "AI6057-SSL50-630-5",
+    "auctions": 112,
+    "bids_valid_next_week": 2,
+    "query": "site:catawiki.com/en/l/ \"AI6057-SSL50-630-5\"",
+    "alternative": "site:catawiki.com/nl/l/ \"AI6057-SSL50-630-5\""
+  },
+  {
     "sku": "A17376A31L1S1",
     "reference": "A17376A31L1S1",
     "auctions": 111,
@@ -8,17 +16,9 @@
     "alternative": "site:catawiki.com/nl/l/ \"A17376A31L1S1\""
   },
   {
-    "sku": "AI6057-SSL50-630-5",
-    "reference": "AI6057-SSL50-630-5",
-    "auctions": 111,
-    "bids_valid_next_week": 2,
-    "query": "site:catawiki.com/en/l/ \"AI6057-SSL50-630-5\"",
-    "alternative": "site:catawiki.com/nl/l/ \"AI6057-SSL50-630-5\""
-  },
-  {
     "sku": "AB0147101B1X1",
     "reference": "AB0147101B1X1",
-    "auctions": 106,
+    "auctions": 107,
     "bids_valid_next_week": 2,
     "query": "site:catawiki.com/en/l/ \"AB0147101B1X1\"",
     "alternative": "site:catawiki.com/nl/l/ \"AB0147101B1X1\""
@@ -34,7 +34,7 @@
   {
     "sku": "AR60088",
     "reference": "AR60088",
-    "auctions": 94,
+    "auctions": 95,
     "bids_valid_next_week": 2,
     "query": "site:catawiki.com/en/l/ \"AR60088\"",
     "alternative": "site:catawiki.com/nl/l/ \"AR60088\""
@@ -50,7 +50,7 @@
   {
     "sku": "M001-431-22-031-92",
     "reference": "M001.431.22.031.92",
-    "auctions": 80,
+    "auctions": 81,
     "bids_valid_next_week": 2,
     "query": "site:catawiki.com/en/l/ \"M001.431.22.031.92\"",
     "alternative": "site:catawiki.com/nl/l/ \"M001.431.22.031.92\""
@@ -66,7 +66,7 @@
   {
     "sku": "RA-AA0C01B39B",
     "reference": "RA-AA0C01B39B",
-    "auctions": 71,
+    "auctions": 72,
     "bids_valid_next_week": 1,
     "query": "site:catawiki.com/en/l/ \"RA-AA0C01B39B\"",
     "alternative": "site:catawiki.com/nl/l/ \"RA-AA0C01B39B\""
@@ -186,7 +186,7 @@
   {
     "sku": "NJ0151-88L",
     "reference": "NJ0151-88L",
-    "auctions": 99,
+    "auctions": 100,
     "bids_valid_next_week": 4,
     "query": "site:catawiki.com/en/l/ \"NJ0151-88L\"",
     "alternative": "site:catawiki.com/nl/l/ \"NJ0151-88L\""
