@@ -4220,7 +4220,14 @@
    "https://cdn.sweetspot.auction/p/AR11193/c5f62535.webp"
   ]
  },
- "AR11243": null,
+ "AR11243": {
+  "brand": "Armani",
+  "name": "Mario Chronograph Uhr",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/AR11243/0b77954b.webp",
+   "https://cdn.sweetspot.auction/p/AR11243/cccf58c6.webp"
+  ]
+ },
  "AR11244": {
   "brand": "Armani",
   "name": "Gianni T-Bar Watch Silber 32mm",
@@ -4372,7 +4379,14 @@
    "https://cdn.sweetspot.auction/p/AR11689/9e6f890e.webp"
   ]
  },
- "AR11690": null,
+ "AR11690": {
+  "brand": "Armani",
+  "name": "Carlo Uhr",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/AR11690/998016f7.webp",
+   "https://cdn.sweetspot.auction/p/AR11690/f1d8f27d.webp"
+  ]
+ },
  "AR11691": {
   "brand": "Armani",
   "name": "Dario Chronograph Uhr Schwarz 42mm",
@@ -4507,8 +4521,24 @@
    "https://cdn.sweetspot.auction/p/AR11730/b7670114.webp"
   ]
  },
- "AR11731": null,
- "AR11733": null,
+ "AR11731": {
+  "brand": "Armani",
+  "name": "Luigi Watch Blau",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/AR11731/95947be3.webp",
+   "https://cdn.sweetspot.auction/p/AR11731/6d0fd4fc.webp",
+   "https://cdn.sweetspot.auction/p/AR11731/5ef6124c.webp"
+  ]
+ },
+ "AR11733": {
+  "brand": "Armani",
+  "name": "Dario Uhr Blau 41mm",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/AR11733/80cd5312.webp",
+   "https://cdn.sweetspot.auction/p/AR11733/5a1bf38b.webp",
+   "https://cdn.sweetspot.auction/p/AR11733/66f77a22.webp"
+  ]
+ },
  "AR11734": {
   "brand": "Armani",
   "name": "Federico Watch Silber",
