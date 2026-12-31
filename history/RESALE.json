@@ -10,7 +10,14 @@
       "bids": 1,
       "supplementary": 0,
       "affordable": 74,
-      "reason": "Near 3 bids"
+      "reason": "Near 3 bids",
+      "brand": "Orient",
+      "model": "Sportuhr",
+      "search_variants": [
+        "RAAA0C01B39B",
+        "RA AA0C01B39B"
+      ],
+      "collection_query": "\"Orient\" Commuter 41.9mm black dial automatic"
     },
     {
       "sku": "RA-AC0F04S30B",
@@ -21,7 +28,14 @@
       "bids": 1,
       "supplementary": 0,
       "affordable": 49,
-      "reason": "Near 3 bids"
+      "reason": "Near 3 bids",
+      "brand": "Orient",
+      "model": "Symphony III Classic Watch",
+      "search_variants": [
+        "RAAC0F04S30B",
+        "RA AC0F04S30B"
+      ],
+      "collection_query": "\"Orient\" Symphony III white dial automatic"
     },
     {
       "sku": "1514117",
@@ -31,8 +45,12 @@
       "break_even": 192.71,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 11,
-      "reason": "Near 3 bids"
+      "affordable": 12,
+      "reason": "Near 3 bids",
+      "brand": "Hugo Boss",
+      "model": "Candor Automatic Herrenuhr Edelstahl",
+      "search_variants": [],
+      "collection_query": "\"Hugo Boss\" Candor automatic 41mm"
     },
     {
       "sku": "DW00100632",
@@ -43,7 +61,13 @@
       "bids": 0,
       "supplementary": 0,
       "affordable": 77,
-      "reason": "Retail gap"
+      "reason": "Retail gap",
+      "brand": "Daniel Wellington",
+      "model": "Classic Mesh Onyx Black",
+      "search_variants": [
+        "DW 00100632"
+      ],
+      "collection_query": "\"Daniel Wellington\" Classic Mesh Onyx Black"
     },
     {
       "sku": "MK4986",
@@ -54,7 +78,13 @@
       "bids": 0,
       "supplementary": 0,
       "affordable": 86,
-      "reason": "Retail gap"
+      "reason": "Retail gap",
+      "brand": "Michael Kors",
+      "model": "Petite Lexington Green Dial",
+      "search_variants": [
+        "MK 4986"
+      ],
+      "collection_query": "\"Michael Kors\" Lexington green dial 26mm"
     },
     {
       "sku": "FS6032",
@@ -64,8 +94,14 @@
       "break_even": 88.19,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 144,
-      "reason": "High volume"
+      "affordable": 145,
+      "reason": "High volume",
+      "brand": "Fossil",
+      "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
+      "search_variants": [
+        "FS 6032"
+      ],
+      "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
     },
     {
       "sku": "FS6030",
@@ -76,7 +112,13 @@
       "bids": 0,
       "supplementary": 0,
       "affordable": 138,
-      "reason": "High volume"
+      "reason": "High volume",
+      "brand": "Fossil",
+      "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
+      "search_variants": [
+        "FS 6030"
+      ],
+      "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
     },
     {
       "sku": "BRO-BLU-S45",
@@ -87,7 +129,14 @@
       "bids": 0,
       "supplementary": 0,
       "affordable": 133,
-      "reason": "High volume"
+      "reason": "High volume",
+      "brand": "Vincero",
+      "model": "The Chrono S2 - Blau/Braun Uhr",
+      "search_variants": [
+        "BROBLUS45",
+        "BRO BLU S45"
+      ],
+      "collection_query": "\"Vincero\" Chrono S2 blue brown"
     },
     {
       "sku": "BRO-ROS-S43",
@@ -98,7 +147,14 @@
       "bids": 0,
       "supplementary": 0,
       "affordable": 132,
-      "reason": "High volume"
+      "reason": "High volume",
+      "brand": "Vincero",
+      "model": "The Chrono S2 - Roségold",
+      "search_variants": [
+        "BROROSS43",
+        "BRO ROS S43"
+      ],
+      "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
     },
     {
       "sku": "FS6012",
@@ -109,7 +165,13 @@
       "bids": 0,
       "supplementary": 0,
       "affordable": 16,
-      "reason": "Daily rotation"
+      "reason": "Daily rotation",
+      "brand": "Fossil",
+      "model": "Carraway 30mm Drei-Zeiger Braunes Lederarmband Uhr Braun",
+      "search_variants": [
+        "FS 6012"
+      ],
+      "collection_query": "\"Fossil\" Carraway 30mm brown leather"
     },
     {
       "sku": "97B225",
@@ -120,7 +182,11 @@
       "bids": 0,
       "supplementary": 0,
       "affordable": 1,
-      "reason": "Daily rotation"
+      "reason": "Daily rotation",
+      "brand": "Bulova",
+      "model": "Hudson Silber 39mm Automatikuhr",
+      "search_variants": [],
+      "collection_query": "\"Bulova\" Hudson automatic 39mm"
     },
     {
       "sku": "024761",
@@ -131,9 +197,13 @@
       "bids": 0,
       "supplementary": 0,
       "affordable": 25,
-      "reason": "Daily rotation"
+      "reason": "Daily rotation",
+      "brand": "Ice-Watch",
+      "model": "ICE Power Sunset Violet Night Pink",
+      "search_variants": [],
+      "collection_query": "\"Ice-Watch\" ICE Power Sunset Violet Night Pink"
     }
   ],
   "eligible": 834,
-  "targetLots": 886
+  "targetLots": 888
 }

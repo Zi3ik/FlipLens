@@ -7,7 +7,14 @@
     "bids_valid_next_week": 1,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"RA-AA0C01B39B\"",
-    "alternative": "site:catawiki.com/nl/l/ \"RA-AA0C01B39B\""
+    "alternative": "site:catawiki.com/nl/l/ \"RA-AA0C01B39B\"",
+    "brand": "Orient",
+    "model": "Sportuhr",
+    "search_variants": [
+      "RAAA0C01B39B",
+      "RA AA0C01B39B"
+    ],
+    "collection_query": "\"Orient\" Commuter 41.9mm black dial automatic"
   },
   {
     "sku": "RA-AC0F04S30B",
@@ -17,17 +24,28 @@
     "bids_valid_next_week": 1,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"RA-AC0F04S30B\"",
-    "alternative": "site:catawiki.com/nl/l/ \"RA-AC0F04S30B\""
+    "alternative": "site:catawiki.com/nl/l/ \"RA-AC0F04S30B\"",
+    "brand": "Orient",
+    "model": "Symphony III Classic Watch",
+    "search_variants": [
+      "RAAC0F04S30B",
+      "RA AC0F04S30B"
+    ],
+    "collection_query": "\"Orient\" Symphony III white dial automatic"
   },
   {
     "sku": "1514117",
     "reference": "1514117",
     "auctions": 103,
-    "affordable": 11,
+    "affordable": 12,
     "bids_valid_next_week": 1,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"1514117\"",
-    "alternative": "site:catawiki.com/nl/l/ \"1514117\""
+    "alternative": "site:catawiki.com/nl/l/ \"1514117\"",
+    "brand": "Hugo Boss",
+    "model": "Candor Automatic Herrenuhr Edelstahl",
+    "search_variants": [],
+    "collection_query": "\"Hugo Boss\" Candor automatic 41mm"
   },
   {
     "sku": "C034-455-16-087-01",
@@ -37,17 +55,31 @@
     "bids_valid_next_week": 1,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"C034.455.16.087.01\"",
-    "alternative": "site:catawiki.com/nl/l/ \"C034.455.16.087.01\""
+    "alternative": "site:catawiki.com/nl/l/ \"C034.455.16.087.01\"",
+    "brand": "Certina",
+    "model": "DS Podium GMT Silber",
+    "search_variants": [
+      "C0344551608701",
+      "C034 455 16 087 01",
+      "C034.455.16.087.01"
+    ],
+    "collection_query": "\"Certina\" DS Podium GMT Silber"
   },
   {
     "sku": "FS6032",
     "reference": "FS6032",
-    "auctions": 144,
-    "affordable": 144,
+    "auctions": 145,
+    "affordable": 145,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"FS6032\"",
-    "alternative": "site:catawiki.com/nl/l/ \"FS6032\""
+    "alternative": "site:catawiki.com/nl/l/ \"FS6032\"",
+    "brand": "Fossil",
+    "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
+    "search_variants": [
+      "FS 6032"
+    ],
+    "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
   },
   {
     "sku": "FS6030",
@@ -57,7 +89,13 @@
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"FS6030\"",
-    "alternative": "site:catawiki.com/nl/l/ \"FS6030\""
+    "alternative": "site:catawiki.com/nl/l/ \"FS6030\"",
+    "brand": "Fossil",
+    "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
+    "search_variants": [
+      "FS 6030"
+    ],
+    "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
   },
   {
     "sku": "BRO-BLU-S45",
@@ -67,7 +105,14 @@
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"BRO-BLU-S45\"",
-    "alternative": "site:catawiki.com/nl/l/ \"BRO-BLU-S45\""
+    "alternative": "site:catawiki.com/nl/l/ \"BRO-BLU-S45\"",
+    "brand": "Vincero",
+    "model": "The Chrono S2 - Blau/Braun Uhr",
+    "search_variants": [
+      "BROBLUS45",
+      "BRO BLU S45"
+    ],
+    "collection_query": "\"Vincero\" Chrono S2 blue brown"
   },
   {
     "sku": "BRO-ROS-S43",
@@ -77,27 +122,46 @@
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"BRO-ROS-S43\"",
-    "alternative": "site:catawiki.com/nl/l/ \"BRO-ROS-S43\""
+    "alternative": "site:catawiki.com/nl/l/ \"BRO-ROS-S43\"",
+    "brand": "Vincero",
+    "model": "The Chrono S2 - Roségold",
+    "search_variants": [
+      "BROROSS43",
+      "BRO ROS S43"
+    ],
+    "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
   },
   {
     "sku": "FS5453",
     "reference": "FS5453",
-    "auctions": 131,
-    "affordable": 131,
+    "auctions": 132,
+    "affordable": 132,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"FS5453\"",
-    "alternative": "site:catawiki.com/nl/l/ \"FS5453\""
+    "alternative": "site:catawiki.com/nl/l/ \"FS5453\"",
+    "brand": "Fossil",
+    "model": "Neutra Chronograph Brown Leather Watch",
+    "search_variants": [
+      "FS 5453"
+    ],
+    "collection_query": "\"Fossil\" Neutra Chronograph Brown Leather Watch"
   },
   {
     "sku": "FS6101",
     "reference": "FS6101",
-    "auctions": 129,
-    "affordable": 129,
+    "auctions": 130,
+    "affordable": 130,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"FS6101\"",
-    "alternative": "site:catawiki.com/nl/l/ \"FS6101\""
+    "alternative": "site:catawiki.com/nl/l/ \"FS6101\"",
+    "brand": "Fossil",
+    "model": "Machine 44-mm Chronograph Braunes Lederarmband",
+    "search_variants": [
+      "FS 6101"
+    ],
+    "collection_query": "\"Fossil\" Machine 44-mm Chronograph Braunes Lederarmband"
   },
   {
     "sku": "1514118",
@@ -107,7 +171,11 @@
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"1514118\"",
-    "alternative": "site:catawiki.com/nl/l/ \"1514118\""
+    "alternative": "site:catawiki.com/nl/l/ \"1514118\"",
+    "brand": "Hugo Boss",
+    "model": "Candor Automatic Herrenuhr Edelstahl",
+    "search_variants": [],
+    "collection_query": "\"Hugo Boss\" Candor Automatic Herrenuhr Edelstahl"
   },
   {
     "sku": "MK4980",
@@ -117,17 +185,13 @@
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"MK4980\"",
-    "alternative": "site:catawiki.com/nl/l/ \"MK4980\""
-  },
-  {
-    "sku": "AX1720",
-    "reference": "AX1720",
-    "auctions": 91,
-    "affordable": 76,
-    "bids_valid_next_week": 0,
-    "paper_priority": true,
-    "query": "site:catawiki.com/en/l/ \"AX1720\"",
-    "alternative": "site:catawiki.com/nl/l/ \"AX1720\""
+    "alternative": "site:catawiki.com/nl/l/ \"MK4980\"",
+    "brand": "Michael Kors",
+    "model": "Micro Lexington Pavé Goldton",
+    "search_variants": [
+      "MK 4980"
+    ],
+    "collection_query": "\"Michael Kors\" Micro Lexington Pavé Goldton"
   },
   {
     "sku": "DW00100873",
@@ -137,7 +201,29 @@
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"DW00100873\"",
-    "alternative": "site:catawiki.com/nl/l/ \"DW00100873\""
+    "alternative": "site:catawiki.com/nl/l/ \"DW00100873\"",
+    "brand": "Daniel Wellington",
+    "model": "Iconic 42 Chronograph Arch 5-Link Onyx Panda Silber",
+    "search_variants": [
+      "DW 00100873"
+    ],
+    "collection_query": "\"Daniel Wellington\" Iconic 42 Chronograph Arch 5-Link Onyx Panda Silber"
+  },
+  {
+    "sku": "AX1720",
+    "reference": "AX1720",
+    "auctions": 91,
+    "affordable": 76,
+    "bids_valid_next_week": 0,
+    "paper_priority": true,
+    "query": "site:catawiki.com/en/l/ \"AX1720\"",
+    "alternative": "site:catawiki.com/nl/l/ \"AX1720\"",
+    "brand": "Armani",
+    "model": "Banks Chronograph Uhr Silber",
+    "search_variants": [
+      "AX 1720"
+    ],
+    "collection_query": "\"Armani\" Banks Chronograph Uhr Silber"
   },
   {
     "sku": "MK4979",
@@ -147,7 +233,13 @@
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"MK4979\"",
-    "alternative": "site:catawiki.com/nl/l/ \"MK4979\""
+    "alternative": "site:catawiki.com/nl/l/ \"MK4979\"",
+    "brand": "Michael Kors",
+    "model": "Mini Lexington Pavé Silberton",
+    "search_variants": [
+      "MK 4979"
+    ],
+    "collection_query": "\"Michael Kors\" Mini Lexington Pavé Silberton"
   },
   {
     "sku": "MK4986",
@@ -157,17 +249,13 @@
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"MK4986\"",
-    "alternative": "site:catawiki.com/nl/l/ \"MK4986\""
-  },
-  {
-    "sku": "DZ7484",
-    "reference": "DZ7484",
-    "auctions": 92,
-    "affordable": 2,
-    "bids_valid_next_week": 0,
-    "paper_priority": true,
-    "query": "site:catawiki.com/en/l/ \"DZ7484\"",
-    "alternative": "site:catawiki.com/nl/l/ \"DZ7484\""
+    "alternative": "site:catawiki.com/nl/l/ \"MK4986\"",
+    "brand": "Michael Kors",
+    "model": "Petite Lexington Green Dial",
+    "search_variants": [
+      "MK 4986"
+    ],
+    "collection_query": "\"Michael Kors\" Lexington green dial 26mm"
   },
   {
     "sku": "1-2218B",
@@ -177,7 +265,30 @@
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"1-2218B\"",
-    "alternative": "site:catawiki.com/nl/l/ \"1-2218B\""
+    "alternative": "site:catawiki.com/nl/l/ \"1-2218B\"",
+    "brand": "Jacques Lemans",
+    "model": "Antwerpen Blaues Zifferblatt 25x26mm",
+    "search_variants": [
+      "12218B",
+      "1 2218B"
+    ],
+    "collection_query": "\"Jacques Lemans\" Antwerpen Blaues Zifferblatt 25x26mm"
+  },
+  {
+    "sku": "DZ7484",
+    "reference": "DZ7484",
+    "auctions": 93,
+    "affordable": 2,
+    "bids_valid_next_week": 0,
+    "paper_priority": true,
+    "query": "site:catawiki.com/en/l/ \"DZ7484\"",
+    "alternative": "site:catawiki.com/nl/l/ \"DZ7484\"",
+    "brand": "Diesel",
+    "model": "Mr. Daddy zweifarbige Edelstahl-Uhr",
+    "search_variants": [
+      "DZ 7484"
+    ],
+    "collection_query": "\"Diesel\" Mr. Daddy zweifarbige Edelstahl-Uhr"
   },
   {
     "sku": "AX4191",
@@ -187,7 +298,13 @@
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"AX4191\"",
-    "alternative": "site:catawiki.com/nl/l/ \"AX4191\""
+    "alternative": "site:catawiki.com/nl/l/ \"AX4191\"",
+    "brand": "Armani",
+    "model": "Sync Chronograph Watch Silikon 42mm",
+    "search_variants": [
+      "AX 4191"
+    ],
+    "collection_query": "\"Armani\" Sync Chronograph Watch Silikon 42mm"
   },
   {
     "sku": "DW00100883",
@@ -197,7 +314,13 @@
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"DW00100883\"",
-    "alternative": "site:catawiki.com/nl/l/ \"DW00100883\""
+    "alternative": "site:catawiki.com/nl/l/ \"DW00100883\"",
+    "brand": "Daniel Wellington",
+    "model": "Juliette Geflochtenes Mesh Weiß Sunray Gold Uhr",
+    "search_variants": [
+      "DW 00100883"
+    ],
+    "collection_query": "\"Daniel Wellington\" Juliette Geflochtenes Mesh Weiß Sunray Gold Uhr"
   },
   {
     "sku": "AR11708",
@@ -207,7 +330,13 @@
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"AR11708\"",
-    "alternative": "site:catawiki.com/nl/l/ \"AR11708\""
+    "alternative": "site:catawiki.com/nl/l/ \"AR11708\"",
+    "brand": "Armani",
+    "model": "Sinfonia Watch Braun 34mm",
+    "search_variants": [
+      "AR 11708"
+    ],
+    "collection_query": "\"Armani\" Sinfonia Watch Braun 34mm"
   },
   {
     "sku": "H-88769384",
@@ -217,7 +346,14 @@
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"H-88769384\"",
-    "alternative": "site:catawiki.com/nl/l/ \"H-88769384\""
+    "alternative": "site:catawiki.com/nl/l/ \"H-88769384\"",
+    "brand": "Esprit",
+    "model": "Angular Uhr 32.6x23mm Goldarmband",
+    "search_variants": [
+      "H88769384",
+      "H 88769384"
+    ],
+    "collection_query": "\"Esprit\" Angular Uhr 32.6x23mm Goldarmband"
   },
   {
     "sku": "AR60092",
@@ -227,7 +363,13 @@
     "bids_valid_next_week": 4,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"AR60092\"",
-    "alternative": "site:catawiki.com/nl/l/ \"AR60092\""
+    "alternative": "site:catawiki.com/nl/l/ \"AR60092\"",
+    "brand": "Armani",
+    "model": "Antonio Automatic Watch Silber",
+    "search_variants": [
+      "AR 60092"
+    ],
+    "collection_query": "\"Armani\" Antonio Automatic Watch Silber"
   },
   {
     "sku": "AI2008-70070-300-0",
@@ -237,7 +379,14 @@
     "bids_valid_next_week": 15,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"AI2008-70070-300-0\"",
-    "alternative": "site:catawiki.com/nl/l/ \"AI2008-70070-300-0\""
+    "alternative": "site:catawiki.com/nl/l/ \"AI2008-70070-300-0\"",
+    "brand": "Maurice Lacroix",
+    "model": "Aikon Tide 40mm Quartz Green",
+    "search_variants": [
+      "AI2008700703000",
+      "AI2008 70070 300 0"
+    ],
+    "collection_query": "\"Maurice Lacroix\" Aikon Tide 40mm Quartz Green"
   },
   {
     "sku": "AR60090",
@@ -247,6 +396,12 @@
     "bids_valid_next_week": 3,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"AR60090\"",
-    "alternative": "site:catawiki.com/nl/l/ \"AR60090\""
+    "alternative": "site:catawiki.com/nl/l/ \"AR60090\"",
+    "brand": "Armani",
+    "model": "Sea Explorer Automatic Watch Blau 42mm",
+    "search_variants": [
+      "AR 60090"
+    ],
+    "collection_query": "\"Armani\" Sea Explorer Automatic Watch Blau 42mm"
   }
 ]
