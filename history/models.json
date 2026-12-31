@@ -3211,8 +3211,26 @@
    "https://cdn.sweetspot.auction/p/5668899/436544c2.webp"
   ]
  },
- "5671150": null,
- "5672937": null,
+ "5671150": {
+  "brand": "Swarovski",
+  "name": "Octea Chrono Uhr Lederarmband Weiß Roségold",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/5671150/df555518.webp",
+   "https://cdn.sweetspot.auction/p/5671150/01c17a46.webp",
+   "https://cdn.sweetspot.auction/p/5671150/5d984c69.webp",
+   "https://cdn.sweetspot.auction/p/5671150/b52177a4.webp"
+  ]
+ },
+ "5672937": {
+  "brand": "Swarovski",
+  "name": "Octea Chrono Uhr Metallarmband Roségold Gemischte Metalle",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/5672937/50139684.webp",
+   "https://cdn.sweetspot.auction/p/5672937/d8d0b508.webp",
+   "https://cdn.sweetspot.auction/p/5672937/620ff479.webp",
+   "https://cdn.sweetspot.auction/p/5672937/8f25c2f2.webp"
+  ]
+ },
  "5672977": {
   "brand": "Swarovski",
   "name": "Dextera Armreif Uhr Metallarmband Silber Edelstahl",
@@ -4229,7 +4247,15 @@
    "https://cdn.sweetspot.auction/p/AR11311/f6df0a27.webp"
   ]
  },
- "AR11484": null,
+ "AR11484": {
+  "brand": "Armani",
+  "name": "Cleo Uhr",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/AR11484/52b5bfe6.webp",
+   "https://cdn.sweetspot.auction/p/AR11484/653c3de3.webp",
+   "https://cdn.sweetspot.auction/p/AR11484/e7b5a942.webp"
+  ]
+ },
  "AR11572": {
   "brand": "Armani",
   "name": "Nico Watch Braun",
