@@ -170,3 +170,8 @@ body:has(.charts[open]){overflow:hidden}
 .chartStats strong{font-size:clamp(14px,4.2vw,20px)}.chartStats>div{padding-left:9px}.chartStats{font-size:11px}
 .chartHead h2{font-size:18px}.reading span,.plot text,.chartFoot{font-size:10px}.reading strong{font-size:16px}
 }
+.periods{display:flex;gap:7px;margin:17px 0}
+.periods button{border:var(--line);border-radius:24px;padding:8px 14px;font-size:12px;color:#b9bac4;background:#ffffff04}
+.periods button[aria-pressed=true]{color:var(--ink);border-color:color-mix(in srgb,var(--ink) 35%,transparent);background:color-mix(in srgb,var(--ink) 9%,transparent)}
+.periodWait{padding:42px 0;color:#b9bac4;font-size:14px}
+@media(max-width:450px){.periods button{flex:1;padding:8px 2px}.chartStats{margin:14px 0}.reading span{text-align:right}.reading strong{flex-shrink:0}}

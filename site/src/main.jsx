@@ -54,7 +54,7 @@ function Patterns({lot,data,clock}){
  return <div className="scenario w-full">
  <a href={repo+'/blob/main/history/BEHAVIOR.md'} target="_blank" rel="noreferrer" className="text-sm font-medium">Auction patterns · 24h ↗</a>
  {!s||age>1800000?<small>{data?(age>1800000?'Update overdue. Check the report.':'No recent records for this watch.'):'Waiting for market data…'}</small>:<>
- {s.series?.length>0&&<Charts key={lot.auction} lot={lot} summary={s} stamp={data.time}/>}
+ {s.series?.length>0&&<Charts key={lot.auction} lot={lot} summary={s} stamp={data.time} report={data} base={feed.replace('observations.json','history/charts/')}/>}
  <small>{s.count} auctions seen {s.gap!=null?'· Median gap '+fmt(s.gap):''}</small>
  {s.n>=5&&delta!=null?<><strong className={delta<0?'plus':''}>{lot.approx!=null?'Estimated price':'Last ask'} · {Math.abs(delta)<0.05?'At median':Math.abs(delta).toFixed(1)+'% '+(delta<0?'below':'above')+' typical low'}</strong>
  <small>Median {money(s.median)} · Average {money(s.mean)} · Lowest {money(s.low)}</small>
