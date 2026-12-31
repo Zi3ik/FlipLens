@@ -2,7 +2,7 @@
   {
     "sku": "AI6057-SSL50-630-5",
     "reference": "AI6057-SSL50-630-5",
-    "auctions": 71,
+    "auctions": 70,
     "bids_valid_next_week": 2,
     "query": "site:catawiki.com/en/l/ \"AI6057-SSL50-630-5\"",
     "alternative": "site:catawiki.com/nl/l/ \"AI6057-SSL50-630-5\""
@@ -18,7 +18,7 @@
   {
     "sku": "AB0147101B1X1",
     "reference": "AB0147101B1X1",
-    "auctions": 66,
+    "auctions": 65,
     "bids_valid_next_week": 2,
     "query": "site:catawiki.com/en/l/ \"AB0147101B1X1\"",
     "alternative": "site:catawiki.com/nl/l/ \"AB0147101B1X1\""
@@ -58,7 +58,7 @@
   {
     "sku": "M016-430-16-031-80",
     "reference": "M016.430.16.031.80",
-    "auctions": 54,
+    "auctions": 55,
     "bids_valid_next_week": 1,
     "query": "site:catawiki.com/en/l/ \"M016.430.16.031.80\"",
     "alternative": "site:catawiki.com/nl/l/ \"M016.430.16.031.80\""
@@ -72,17 +72,17 @@
     "alternative": "site:catawiki.com/nl/l/ \"RA-AA0C01B39B\""
   },
   {
-    "sku": "C034-455-16-087-01",
-    "reference": "C034.455.16.087.01",
+    "sku": "RA-AC0F04S30B",
+    "reference": "RA-AC0F04S30B",
     "auctions": 43,
     "bids_valid_next_week": 1,
-    "query": "site:catawiki.com/en/l/ \"C034.455.16.087.01\"",
-    "alternative": "site:catawiki.com/nl/l/ \"C034.455.16.087.01\""
+    "query": "site:catawiki.com/en/l/ \"RA-AC0F04S30B\"",
+    "alternative": "site:catawiki.com/nl/l/ \"RA-AC0F04S30B\""
   },
   {
     "sku": "AX4191",
     "reference": "AX4191",
-    "auctions": 41,
+    "auctions": 42,
     "bids_valid_next_week": 0,
     "query": "site:catawiki.com/en/l/ \"AX4191\"",
     "alternative": "site:catawiki.com/nl/l/ \"AX4191\""
@@ -178,10 +178,18 @@
   {
     "sku": "AI6057-SSL20-330-2",
     "reference": "AI6057-SSL20-330-2",
-    "auctions": 64,
+    "auctions": 65,
     "bids_valid_next_week": 3,
     "query": "site:catawiki.com/en/l/ \"AI6057-SSL20-330-2\"",
     "alternative": "site:catawiki.com/nl/l/ \"AI6057-SSL20-330-2\""
+  },
+  {
+    "sku": "NJ0151-88L",
+    "reference": "NJ0151-88L",
+    "auctions": 63,
+    "bids_valid_next_week": 4,
+    "query": "site:catawiki.com/en/l/ \"NJ0151-88L\"",
+    "alternative": "site:catawiki.com/nl/l/ \"NJ0151-88L\""
   },
   {
     "sku": "AR60092",
@@ -190,13 +198,5 @@
     "bids_valid_next_week": 4,
     "query": "site:catawiki.com/en/l/ \"AR60092\"",
     "alternative": "site:catawiki.com/nl/l/ \"AR60092\""
-  },
-  {
-    "sku": "NJ0151-88L",
-    "reference": "NJ0151-88L",
-    "auctions": 62,
-    "bids_valid_next_week": 4,
-    "query": "site:catawiki.com/en/l/ \"NJ0151-88L\"",
-    "alternative": "site:catawiki.com/nl/l/ \"NJ0151-88L\""
   }
 ]
