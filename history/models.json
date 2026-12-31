@@ -4289,7 +4289,14 @@
   ]
  },
  "AR11600": null,
- "AR11610": null,
+ "AR11610": {
+  "brand": "Armani",
+  "name": "Drei-Zeiger-Datums-Uhr",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/AR11610/79ceafda.webp",
+   "https://cdn.sweetspot.auction/p/AR11610/a7eeecc5.webp"
+  ]
+ },
  "AR11622": {
   "brand": "Armani",
   "name": "Federico Watch Schwarz",
@@ -4640,7 +4647,14 @@
    "https://cdn.sweetspot.auction/p/AX4191/a5711353.webp"
   ]
  },
- "AX4196": null,
+ "AX4196": {
+  "brand": "Armani",
+  "name": "Sync Automatic Watch",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/AX4196/a9efec63.webp",
+   "https://cdn.sweetspot.auction/p/AX4196/fdd7fc1b.webp"
+  ]
+ },
  "AX4331": null,
  "AX5536": null,
  "AX5811": null,
