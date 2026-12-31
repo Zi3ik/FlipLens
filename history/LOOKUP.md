@@ -1,12 +1,12 @@
 # Model coverage
 
-31 Dec 2026 13:45 UTC · [Price review](REVIEW.md)
+31 Dec 2026 13:46 UTC · [Price review](REVIEW.md)
 
 One row per reference observed in the last 24 hours. Links open searches. Verify model, condition, accessories and accepted price. Search results are never used as verified sales.
 
 | Reference | Lots | Shop € | Product links | eBay DE | Geizhals AT |
 |---|---:|---:|---:|---|---|
-| CA1 | 128 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22CA1%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=CA1) |
+| CA1 | 129 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22CA1%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=CA1) |
 | TW1016 | 128 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22TW1016%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=TW1016) |
 | A17376A31L1S1 | 127 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22A17376A31L1S1%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=A17376A31L1S1) |
 | AI6057-SSL50-630-5 | 126 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AI6057-SSL50-630-5%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AI6057-SSL50-630-5) |
@@ -20,10 +20,10 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | BLA-BLAM-Y12 | 124 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22BLA-BLAM-Y12%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=BLA-BLAM-Y12) |
 | CE4100 | 124 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22CE4100%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=CE4100) |
 | CE4102 | 124 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22CE4102%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=CE4102) |
+| CS102 | 124 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22CS102%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=CS102) |
 | VS100 | 124 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VS100%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VS100) |
 | VS110 | 124 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VS110%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VS110) |
 | CE4108 | 123 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22CE4108%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=CE4108) |
-| CS102 | 123 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22CS102%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=CS102) |
 | VS102 | 123 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VS102%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VS102) |
 | A24315101B1X1 | 122 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22A24315101B1X1%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=A24315101B1X1) |
 | CS104 | 122 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22CS104%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=CS104) |
@@ -32,27 +32,26 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | AB0147101B1X1 | 121 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AB0147101B1X1%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AB0147101B1X1) |
 | E10379D31L1S1 | 121 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22E10379D31L1S1%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=E10379D31L1S1) |
 | ME3172 | 120 | — | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22ME3172%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=ME3172) |
+| BN0262-59W | 119 | — | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22BN0262-59W%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=BN0262-59W) |
 | FS6030 | 119 | — | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22FS6030%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=FS6030) |
-| BN0262-59W | 118 | — | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22BN0262-59W%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=BN0262-59W) |
+| A17376211L2S1 | 118 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22A17376211L2S1%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=A17376211L2S1) |
 | EB0148101B1X1 | 118 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22EB0148101B1X1%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=EB0148101B1X1) |
-| A17376211L2S1 | 117 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22A17376211L2S1%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=A17376211L2S1) |
+| BN0165-55L | 117 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22BN0165-55L%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=BN0165-55L) |
 | NJ0151-88L | 117 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22NJ0151-88L%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=NJ0151-88L) |
-| BN0165-55L | 116 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22BN0165-55L%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=BN0165-55L) |
 | BRO-ROS-S43 | 116 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22BRO-ROS-S43%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=BRO-ROS-S43) |
 | GRA-BRO-S21 | 116 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22GRA-BRO-S21%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=GRA-BRO-S21) |
-| ME3261 | 115 | — | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22ME3261%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=ME3261) |
 | A24315101C1A1 | 114 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22A24315101C1A1%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=A24315101C1A1) |
 | A24315101B1A1 | 113 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22A24315101B1A1%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=A24315101B1A1) |
+| NH7530-52L | 113 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22NH7530-52L%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=NH7530-52L) |
 | NH7531-50E | 113 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22NH7531-50E%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=NH7531-50E) |
 | AN8230-59E | 112 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AN8230-59E%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AN8230-59E) |
 | AR60092 | 112 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AR60092%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AR60092) |
 | BLA-GRE-SC04 | 112 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22BLA-GRE-SC04%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=BLA-GRE-SC04) |
-| NH7530-52L | 112 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22NH7530-52L%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=NH7530-52L) |
 | V1100007 | 111 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22V1100007%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=V1100007) |
 | BRO-BLU-S45 | 110 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22BRO-BLU-S45%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=BRO-BLU-S45) |
 | H-89040507 | 110 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22H-89040507%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=H-89040507) |
 | WHI-TAN-S09 | 109 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22WHI-TAN-S09%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=WHI-TAN-S09) |
-| AI2008-2992Z-000-0 | 107 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AI2008-2992Z-000-0%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AI2008-2992Z-000-0) |
+| AI2008-2992Z-000-0 | 108 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AI2008-2992Z-000-0%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AI2008-2992Z-000-0) |
 | AI2008-68YZ8-800-0 | 107 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AI2008-68YZ8-800-0%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AI2008-68YZ8-800-0) |
 | NH8350-59E | 107 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22NH8350-59E%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=NH8350-59E) |
 | AI2008-04010-400-J | 106 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AI2008-04010-400-J%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AI2008-04010-400-J) |
@@ -66,18 +65,19 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | H-88875362 | 104 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22H-88875362%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=H-88875362) |
 | NH9136-88A | 104 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22NH9136-88A%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=NH9136-88A) |
 | 96L305 | 103 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2296L305%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=96L305) |
+| DZ4710 | 103 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22DZ4710%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=DZ4710) |
 | EW2318-90E | 103 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22EW2318-90E%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=EW2318-90E) |
 | FS6164 | 103 | — | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22FS6164%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=FS6164) |
 | BJ7150-50E | 102 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22BJ7150-50E%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=BJ7150-50E) |
 | CA0848-85E | 102 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22CA0848-85E%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=CA0848-85E) |
-| DZ4710 | 102 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22DZ4710%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=DZ4710) |
 | FS6106 | 102 | — | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22FS6106%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=FS6106) |
 | M001-431-22-036-92 | 102 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22M001-431-22-036-92%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=M001-431-22-036-92) |
 | V1080003 | 102 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22V1080003%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=V1080003) |
 | 98A146 | 101 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2298A146%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=98A146) |
+| BM6978-93E | 101 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22BM6978-93E%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=BM6978-93E) |
 | V1040007 | 101 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22V1040007%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=V1040007) |
+| V1130021 | 101 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22V1130021%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=V1130021) |
 | AR60086 | 100 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AR60086%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AR60086) |
-| BM6978-93E | 100 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22BM6978-93E%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=BM6978-93E) |
 | CA4674-58E | 100 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22CA4674-58E%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=CA4674-58E) |
 | EW5620-55N | 100 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22EW5620-55N%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=EW5620-55N) |
 | FS5452 | 100 | — | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22FS5452%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=FS5452) |
@@ -85,7 +85,7 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | H-88875354 | 100 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22H-88875354%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=H-88875354) |
 | M7600-4-76-1 | 100 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22M7600-4-76-1%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=M7600-4-76-1) |
 | V1051010 | 100 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22V1051010%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=V1051010) |
-| V1130021 | 100 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22V1130021%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=V1130021) |
+| DZ4669 | 99 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22DZ4669%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=DZ4669) |
 | DZ4686 | 99 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22DZ4686%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=DZ4686) |
 | EM1160-58E | 99 | — | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22EM1160-58E%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=EM1160-58E) |
 | M005-007-22-036-00 | 99 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22M005-007-22-036-00%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=M005-007-22-036-00) |
@@ -93,7 +93,6 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | SF-PE2-01 | 99 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22SF-PE2-01%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=SF-PE2-01) |
 | V1030007 | 99 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22V1030007%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=V1030007) |
 | 98D177 | 98 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2298D177%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=98D177) |
-| DZ4669 | 98 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22DZ4669%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=DZ4669) |
 | EM1200-55A | 98 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22EM1200-55A%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=EM1200-55A) |
 | M016-430-16-031-80 | 98 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22M016-430-16-031-80%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=M016-430-16-031-80) |
 | V1030011 | 98 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22V1030011%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=V1030011) |
@@ -110,14 +109,13 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | M038-431-22-031-00 | 96 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22M038-431-22-031-00%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=M038-431-22-031-00) |
 | V1090019 | 96 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22V1090019%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=V1090019) |
 | V1140023 | 96 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22V1140023%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=V1140023) |
-| AR11726 | 95 | — | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AR11726%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AR11726) |
+| 98B408 | 95 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2298B408%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=98B408) |
 | C034-654-11-047-00 | 95 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22C034-654-11-047-00%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=C034-654-11-047-00) |
 | M024-307-16-046-00 | 95 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22M024-307-16-046-00%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=M024-307-16-046-00) |
 | V1090020 | 95 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22V1090020%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=V1090020) |
 | V1100021 | 95 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22V1100021%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=V1100021) |
 | 261838-SA-T-2-SB | 94 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22261838-SA-T-2-SB%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=261838-SA-T-2-SB) |
 | 97P163 | 94 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2297P163%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=97P163) |
-| 98B408 | 94 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2298B408%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=98B408) |
 | DZ4344 | 94 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22DZ4344%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=DZ4344) |
 | EM1100-84D | 94 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22EM1100-84D%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=EM1100-84D) |
 | M016-207-36-116-80 | 94 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22M016-207-36-116-80%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=M016-207-36-116-80) |
@@ -137,19 +135,19 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | M001-431-11-031-92 | 92 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22M001-431-11-031-92%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=M001-431-11-031-92) |
 | M005-430-11-061-81 | 92 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22M005-430-11-061-81%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=M005-430-11-061-81) |
 | MK4920 | 92 | — | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22MK4920%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=MK4920) |
+| NX40-BF-GGW | 92 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22NX40-BF-GGW%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=NX40-BF-GGW) |
 | V1010002 | 92 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22V1010002%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=V1010002) |
 | VE8G00624 | 92 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VE8G00624%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VE8G00624) |
 | 97B216 | 91 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2297B216%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=97B216) |
-| NX40-BF-GGW | 91 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22NX40-BF-GGW%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=NX40-BF-GGW) |
 | NX40-BF-GW | 91 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22NX40-BF-GW%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=NX40-BF-GW) |
 | V1060606 | 91 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22V1060606%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=V1060606) |
 | V1110602 | 91 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22V1110602%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=V1110602) |
 | VE8G00424 | 91 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VE8G00424%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VE8G00424) |
+| 1514177 | 90 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%221514177%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=1514177) |
 | 262236-SA-T-2-LABR | 90 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22262236-SA-T-2-LABR%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=262236-SA-T-2-LABR) |
 | 96C149 | 90 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2296C149%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=96C149) |
 | C1231 | 90 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22C1231%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=C1231) |
 | VE7A00423 | 90 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VE7A00423%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VE7A00423) |
-| 1514177 | 89 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%221514177%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=1514177) |
 | 241639-PS-L-1-SB | 89 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22241639-PS-L-1-SB%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=241639-PS-L-1-SB) |
 | 25200040 | 89 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2225200040%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=25200040) |
 | 262025-FPYA-T-2-LT | 89 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22262025-FPYA-T-2-LT%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=262025-FPYA-T-2-LT) |
@@ -164,6 +162,7 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | C034-455-11-057-00 | 88 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22C034-455-11-057-00%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=C034-455-11-057-00) |
 | M024-407-22-031-00 | 88 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22M024-407-22-031-00%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=M024-407-22-031-00) |
 | M037-608-11-012-00 | 88 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22M037-608-11-012-00%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=M037-608-11-012-00) |
+| M8600-4-68-1 | 88 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22M8600-4-68-1%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=M8600-4-68-1) |
 | RA-AC0Q15Y30B | 88 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22RA-AC0Q15Y30B%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=RA-AC0Q15Y30B) |
 | 241740-PS-LD-15-FNB | 87 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22241740-PS-LD-15-FNB%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=241740-PS-LD-15-FNB) |
 | 25100075 | 87 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2225100075%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=25100075) |
@@ -171,7 +170,6 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | C019-510-22-037-00 | 87 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22C019-510-22-037-00%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=C019-510-22-037-00) |
 | M005-430-22-031-80 | 87 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22M005-430-22-031-80%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=M005-430-22-031-80) |
 | M027-408-11-011-00 | 87 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22M027-408-11-011-00%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=M027-408-11-011-00) |
-| M8600-4-68-1 | 87 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22M8600-4-68-1%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=M8600-4-68-1) |
 | 1502700 | 86 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%221502700%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=1502700) |
 | 17142-SA-TS-10-NBG | 86 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2217142-SA-TS-10-NBG%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=17142-SA-TS-10-NBG) |
 | 24844-S-GP-15-SB | 86 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2224844-S-GP-15-SB%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=24844-S-GP-15-SB) |
@@ -212,6 +210,7 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | C1236 | 82 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22C1236%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=C1236) |
 | D1-SQBJ11 | 82 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22D1-SQBJ11%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=D1-SQBJ11) |
 | D1-SQBL01 | 82 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22D1-SQBL01%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=D1-SQBL01) |
+| RA-AC0R03Y30B | 82 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22RA-AC0R03Y30B%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=RA-AC0R03Y30B) |
 | RA-AK0313Y30B | 82 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22RA-AK0313Y30B%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=RA-AK0313Y30B) |
 | VE0F00525 | 82 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VE0F00525%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VE0F00525) |
 | VE7F00623 | 82 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VE7F00623%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VE7F00623) |
@@ -226,7 +225,6 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | D1-NYBJ03 | 81 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22D1-NYBJ03%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=D1-NYBJ03) |
 | LJ-BFE-40V3-WMW | 81 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22LJ-BFE-40V3-WMW%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=LJ-BFE-40V3-WMW) |
 | RA-AC0R01S30B | 81 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22RA-AC0R01S30B%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=RA-AC0R01S30B) |
-| RA-AC0R03Y30B | 81 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22RA-AC0R03Y30B%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=RA-AC0R03Y30B) |
 | 25200428 | 80 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2225200428%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=25200428) |
 | 25200487 | 80 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2225200487%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=25200487) |
 | 262030-SA-T-9-SB | 80 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22262030-SA-T-9-SB%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=262030-SA-T-9-SB) |
@@ -255,6 +253,7 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | 241639-SA-T-1W-CH | 77 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22241639-SA-T-1W-CH%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=241639-SA-T-1W-CH) |
 | 25100001 | 77 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2225100001%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=25100001) |
 | 25200426 | 77 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2225200426%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=25200426) |
+| 261838-SA-T-9-FNB | 77 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22261838-SA-T-9-FNB%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=261838-SA-T-9-FNB) |
 | 96A335 | 77 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2296A335%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=96A335) |
 | 98B377 | 77 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2298B377%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=98B377) |
 | CHRONO-WB | 77 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22CHRONO-WB%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=CHRONO-WB) |
@@ -263,12 +262,12 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | LJ-BFME-31V5-SW-CNS | 77 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22LJ-BFME-31V5-SW-CNS%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=LJ-BFME-31V5-SW-CNS) |
 | VE0D00525 | 77 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VE0D00525%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VE0D00525) |
 | 1502653 | 76 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%221502653%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=1502653) |
-| 261838-SA-T-9-FNB | 76 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22261838-SA-T-9-FNB%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=261838-SA-T-9-FNB) |
 | AR11599 | 76 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AR11599%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AR11599) |
 | AR11729 | 76 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AR11729%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AR11729) |
 | C1252 | 76 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22C1252%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=C1252) |
 | D1-UTBL14 | 76 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22D1-UTBL14%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=D1-UTBL14) |
 | M024-207-11-031-00 | 76 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22M024-207-11-031-00%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=M024-207-11-031-00) |
+| 14503520 | 75 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2214503520%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=14503520) |
 | 80142-357JM-AID | 75 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2280142-357JM-AID%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=80142-357JM-AID) |
 | 98B421 | 75 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2298B421%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=98B421) |
 | D1-PCBU08 | 75 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22D1-PCBU08%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=D1-PCBU08) |
@@ -278,7 +277,6 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | VE0H00525 | 75 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VE0H00525%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VE0H00525) |
 | VT-ASB-001 | 75 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VT-ASB-001%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VT-ASB-001) |
 | VT-TULIP-SL | 75 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VT-TULIP-SL%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VT-TULIP-SL) |
-| 14503520 | 74 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2214503520%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=14503520) |
 | 15140-SA-T-9-NNB | 74 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2215140-SA-T-9-NNB%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=15140-SA-T-9-NNB) |
 | 17142-SA-TS-2-NGA | 74 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2217142-SA-TS-2-NGA%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=17142-SA-TS-2-NGA) |
 | 25100002 | 74 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2225100002%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=25100002) |
@@ -302,6 +300,7 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | T133.210.16.116.00 | 73 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22T133.210.16.116.00%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=T133.210.16.116.00) |
 | 14503332 | 72 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2214503332%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=14503332) |
 | 16140-SA-T-2-NGA | 72 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2216140-SA-T-2-NGA%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=16140-SA-T-2-NGA) |
+| 241639-PS-L-15-FNB | 72 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22241639-PS-L-15-FNB%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=241639-PS-L-15-FNB) |
 | 25100034 | 72 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2225100034%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=25100034) |
 | 25100074 | 72 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2225100074%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=25100074) |
 | 25200323 | 72 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2225200323%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=25200323) |
@@ -315,7 +314,6 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | SF-P1C-05 | 72 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22SF-P1C-05%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=SF-P1C-05) |
 | VE0H00625 | 72 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VE0H00625%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VE0H00625) |
 | VT-CLOUDS-SL | 72 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VT-CLOUDS-SL%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VT-CLOUDS-SL) |
-| 241639-PS-L-15-FNB | 71 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22241639-PS-L-15-FNB%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=241639-PS-L-15-FNB) |
 | 25300024 | 71 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2225300024%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=25300024) |
 | 261838-PBAM-TS-5-FBR | 71 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22261838-PBAM-TS-5-FBR%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=261838-PBAM-TS-5-FBR) |
 | 80128-3BUM-BUIO | 71 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2280128-3BUM-BUIO%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=80128-3BUM-BUIO) |
@@ -331,6 +329,7 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | 98L268 | 69 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2298L268%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=98L268) |
 | C028-310-22-116-00 | 69 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22C028-310-22-116-00%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=C028-310-22-116-00) |
 | DW00100714 | 69 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22DW00100714%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=DW00100714) |
+| VT-31MM-KSA | 69 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VT-31MM-KSA%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VT-31MM-KSA) |
 | 01129-TOCAO-BUGO | 68 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2201129-TOCAO-BUGO%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=01129-TOCAO-BUGO) |
 | 1-2002U | 68 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%221-2002U%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=1-2002U) |
 | 18142-PBAM-TSS-5-NK | 68 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2218142-PBAM-TSS-5-NK%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=18142-PBAM-TSS-5-NK) |
@@ -338,7 +337,6 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | 80137-3NR-CANN | 68 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2280137-3NR-CANN%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=80137-3NR-CANN) |
 | JC1L369M0045 | 68 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22JC1L369M0045%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=JC1L369M0045) |
 | VE0H00725 | 68 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VE0H00725%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VE0H00725) |
-| VT-31MM-KSA | 68 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VT-31MM-KSA%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VT-31MM-KSA) |
 | 17142-SA-TS-1-NK | 67 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2217142-SA-TS-1-NK%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=17142-SA-TS-1-NK) |
 | 38003-TINGNOCAO-GNO | 67 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2238003-TINGNOCAO-GNO%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=38003-TINGNOCAO-GNO) |
 | 80120-3NM-BUIDN | 67 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2280120-3NM-BUIDN%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=80120-3NM-BUIDN) |
@@ -392,13 +390,14 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | 53100-3M-NANND | 61 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2253100-3M-NANND%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=53100-3M-NANND) |
 | C018-210-11-120-00 | 61 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22C018-210-11-120-00%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=C018-210-11-120-00) |
 | C028-310-11-116-00 | 61 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22C028-310-11-116-00%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=C028-310-11-116-00) |
+| ECL-101B | 61 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22ECL-101B%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=ECL-101B) |
 | SF-M2-05 | 61 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22SF-M2-05%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=SF-M2-05) |
 | VE6F00623 | 61 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VE6F00623%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VE6F00623) |
 | 15140-SA-T-10-NBG | 60 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2215140-SA-T-10-NBG%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=15140-SA-T-10-NBG) |
 | 53100-357RM-NANRND | 60 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2253100-357RM-NANRND%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=53100-357RM-NANRND) |
+| 80120-3BUM-BUF | 60 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2280120-3BUM-BUF%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=80120-3BUM-BUF) |
 | BVB-01 | 60 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22BVB-01%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=BVB-01) |
 | DW00100006 | 60 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22DW00100006%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=DW00100006) |
-| ECL-101B | 60 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22ECL-101B%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=ECL-101B) |
 | SF-P1C-06 | 60 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22SF-P1C-06%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=SF-P1C-06) |
 | VT-EXP-GW | 60 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VT-EXP-GW%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VT-EXP-GW) |
 | VT-SIG-GB | 60 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VT-SIG-GB%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VT-SIG-GB) |
@@ -406,17 +405,16 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | 10118-3M-NIN | 59 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2210118-3M-NIN%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=10118-3M-NIN) |
 | 50-3P | 59 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2250-3P%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=50-3P) |
 | 50-4S | 59 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2250-4S%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=50-4S) |
-| 80120-3BUM-BUF | 59 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2280120-3BUM-BUF%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=80120-3BUM-BUF) |
 | AR11730 | 59 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AR11730%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AR11730) |
 | C035-407-36-087-00 | 59 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22C035-407-36-087-00%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=C035-407-36-087-00) |
 | JC1L303M0045 | 59 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22JC1L303M0045%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=JC1L303M0045) |
 | SF-P2B-02 | 59 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22SF-P2B-02%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=SF-P2B-02) |
+| TBW9070 | 59 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22TBW9070%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=TBW9070) |
 | 1-2162A | 58 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%221-2162A%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=1-2162A) |
 | 42-12B | 58 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2242-12B%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=42-12B) |
 | 80140-3M-NIN | 58 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2280140-3M-NIN%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=80140-3M-NIN) |
 | AX1765 | 58 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AX1765%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AX1765) |
 | C028-310-16-296-00 | 58 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22C028-310-16-296-00%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=C028-310-16-296-00) |
-| TBW9070 | 58 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22TBW9070%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=TBW9070) |
 | VE0A00225 | 58 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VE0A00225%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VE0A00225) |
 | VT-QUA-YY | 58 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VT-QUA-YY%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VT-QUA-YY) |
 | 1-1540D | 57 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%221-1540D%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=1-1540D) |
@@ -441,6 +439,7 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | 1-2188B | 55 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%221-2188B%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=1-2188B) |
 | JC1L369M0065 | 55 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22JC1L369M0065%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=JC1L369M0065) |
 | SF-M2-02 | 55 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22SF-M2-02%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=SF-M2-02) |
+| SUTC401 | 55 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22SUTC401%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=SUTC401) |
 | VT-31MM-SB | 55 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VT-31MM-SB%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VT-31MM-SB) |
 | 1-2164B | 54 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%221-2164B%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=1-2164B) |
 | 10118-357JM-AID | 54 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2210118-357JM-AID%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=10118-357JM-AID) |
@@ -449,7 +448,6 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | JC1L301M0045 | 54 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22JC1L301M0045%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=JC1L301M0045) |
 | JC1L306M0065 | 54 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22JC1L306M0065%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=JC1L306M0065) |
 | SO34B100 | 54 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22SO34B100%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=SO34B100) |
-| SUTC401 | 54 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22SUTC401%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=SUTC401) |
 | VT-DAM-SL | 54 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VT-DAM-SL%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VT-DAM-SL) |
 | 1-2139C | 53 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%221-2139C%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=1-2139C) |
 | JC1L350M0055 | 53 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22JC1L350M0055%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=JC1L350M0055) |
@@ -466,10 +464,10 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | 80140-357JM-VID | 51 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2280140-357JM-VID%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=80140-357JM-VID) |
 | 80140-3M-BUIN | 51 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2280140-3M-BUIN%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=80140-3M-BUIN) |
 | JC1L001M0065 | 51 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22JC1L001M0065%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=JC1L001M0065) |
+| JC1L113M0045 | 51 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22JC1L113M0045%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=JC1L113M0045) |
 | JC1L370M0025 | 51 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22JC1L370M0025%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=JC1L370M0025) |
 | JC1L001M0045 | 50 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22JC1L001M0045%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=JC1L001M0045) |
 | JC1L113M0015 | 50 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22JC1L113M0015%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=JC1L113M0015) |
-| JC1L113M0045 | 50 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22JC1L113M0045%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=JC1L113M0045) |
 | JC1L185M0035 | 50 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22JC1L185M0035%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=JC1L185M0035) |
 | JC1L370M0015 | 50 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22JC1L370M0015%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=JC1L370M0015) |
 | LP-123P | 50 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22LP-123P%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=LP-123P) |
@@ -554,8 +552,8 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | SO32B121 | 38 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22SO32B121%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=SO32B121) |
 | SS09P100 | 38 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22SS09P100%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=SS09P100) |
 | SUTB403 | 38 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22SUTB403%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=SUTB403) |
+| VT-DUAL-GM | 38 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VT-DUAL-GM%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VT-DUAL-GM) |
 | SKW3121 | 37 | — | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22SKW3121%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=SKW3121) |
-| VT-DUAL-GM | 37 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VT-DUAL-GM%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VT-DUAL-GM) |
 | 5656929 | 36 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%225656929%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=5656929) |
 | AR11734 | 36 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AR11734%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AR11734) |
 | DW00100220 | 36 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22DW00100220%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=DW00100220) |
@@ -570,9 +568,9 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | D1-SQBJ07 | 32 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22D1-SQBJ07%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=D1-SQBJ07) |
 | SB03N105 | 32 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22SB03N105%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=SB03N105) |
 | VE7C00623 | 32 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VE7C00623%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VE7C00623) |
+| 024769 | 31 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22024769%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=024769) |
 | SKW3155 | 31 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22SKW3155%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=SKW3155) |
 | 024767 | 30 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22024767%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=024767) |
-| 024769 | 30 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22024769%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=024769) |
 | 024766 | 29 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22024766%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=024766) |
 | 024774 | 29 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22024774%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=024774) |
 | AR1926 | 29 | — | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AR1926%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AR1926) |
@@ -632,6 +630,7 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | GM-2100LXB-1A | 21 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22GM-2100LXB-1A%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=GM-2100LXB-1A) |
 | 000134 | 20 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22000134%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=000134) |
 | 024304 | 20 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22024304%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=024304) |
+| 024757 | 20 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22024757%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=024757) |
 | 024761 | 20 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22024761%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=024761) |
 | 025257 | 20 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22025257%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=025257) |
 | 025629 | 20 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22025629%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=025629) |
@@ -643,7 +642,6 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | GM-2100N-2A | 20 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22GM-2100N-2A%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=GM-2100N-2A) |
 | PH-W-2027 | 20 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22PH-W-2027%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=PH-W-2027) |
 | 022570 | 19 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22022570%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=022570) |
-| 024757 | 19 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22024757%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=024757) |
 | 025233 | 19 | — | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22025233%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=025233) |
 | 025258 | 19 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22025258%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=025258) |
 | 025286 | 19 | — | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22025286%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=025286) |
@@ -653,6 +651,7 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | 10426-565-S | 19 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2210426-565-S%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=10426-565-S) |
 | 14520-010 | 19 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2214520-010%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=14520-010) |
 | 14531-368 | 19 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2214531-368%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=14531-368) |
+| 15634-732 | 19 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2215634-732%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=15634-732) |
 | 18226-004 | 19 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2218226-004%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=18226-004) |
 | 18226-334 | 19 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2218226-334%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=18226-334) |
 | 18936-704-C | 19 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2218936-704-C%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=18936-704-C) |
@@ -666,7 +665,6 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | 12927-000 | 18 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2212927-000%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=12927-000) |
 | 14531-968 | 18 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2214531-968%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=14531-968) |
 | 14539-308 | 18 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2214539-308%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=14539-308) |
-| 15634-732 | 18 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2215634-732%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=15634-732) |
 | 15634-734 | 18 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2215634-734%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=15634-734) |
 | DW-6900CF-1 | 18 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22DW-6900CF-1%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=DW-6900CF-1) |
 | EFV-C110D-1A3V | 18 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22EFV-C110D-1A3V%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=EFV-C110D-1A3V) |
@@ -730,6 +728,7 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | H-88867661 | 14 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22H-88867661%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=H-88867661) |
 | H-88867696 | 14 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22H-88867696%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=H-88867696) |
 | H-88870433 | 14 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22H-88870433%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=H-88870433) |
+| H-88874994 | 14 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22H-88874994%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=H-88874994) |
 | H-88875249 | 14 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22H-88875249%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=H-88875249) |
 | LA680WGA-4C | 14 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22LA680WGA-4C%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=LA680WGA-4C) |
 | 5709816 | 13 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%225709816%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=5709816) |
@@ -738,10 +737,10 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | GM-5600U-1 | 13 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22GM-5600U-1%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=GM-5600U-1) |
 | H-88664884 | 13 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22H-88664884%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=H-88664884) |
 | H-88769619 | 13 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22H-88769619%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=H-88769619) |
-| H-88874994 | 13 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22H-88874994%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=H-88874994) |
 | H-89040205 | 13 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22H-89040205%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=H-89040205) |
 | H-89040426 | 13 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22H-89040426%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=H-89040426) |
 | MQ-24G-9E | 13 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22MQ-24G-9E%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=MQ-24G-9E) |
+| 12934-307 | 12 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2212934-307%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=12934-307) |
 | 19031-327 | 12 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2219031-327%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=19031-327) |
 | 5702849 | 12 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%225702849%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=5702849) |
 | 5705406 | 12 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%225705406%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=5705406) |
@@ -771,7 +770,6 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | VT-QUA-SP | 12 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VT-QUA-SP%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VT-QUA-SP) |
 | 11938-003DD | 11 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2211938-003DD%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=11938-003DD) |
 | 12131-334 | 11 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2212131-334%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=12131-334) |
-| 12934-307 | 11 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2212934-307%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=12934-307) |
 | 14539-102 | 11 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2214539-102%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=14539-102) |
 | 17724-307 | 11 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2217724-307%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=17724-307) |
 | 5672937 | 11 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%225672937%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=5672937) |
@@ -794,6 +792,7 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | 5715517 | 10 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%225715517%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=5715517) |
 | 5743680 | 10 | — | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%225743680%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=5743680) |
 | AR11244 | 10 | — | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AR11244%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AR11244) |
+| DW-5600UHR-1 | 10 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22DW-5600UHR-1%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=DW-5600UHR-1) |
 | EFR-571D-1AV | 10 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22EFR-571D-1AV%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=EFR-571D-1AV) |
 | H-88664302 | 10 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22H-88664302%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=H-88664302) |
 | H-88664965 | 10 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22H-88664965%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=H-88664965) |
@@ -805,7 +804,6 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | SB05P102 | 10 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22SB05P102%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=SB05P102) |
 | 5677484 | 9 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%225677484%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=5677484) |
 | 5677497 | 9 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%225677497%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=5677497) |
-| DW-5600UHR-1 | 9 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22DW-5600UHR-1%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=DW-5600UHR-1) |
 | F-91WS-7A2 | 9 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22F-91WS-7A2%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=F-91WS-7A2) |
 | H-88664256 | 9 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22H-88664256%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=H-88664256) |
 | H-88664361 | 9 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22H-88664361%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=H-88664361) |
@@ -846,15 +844,16 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | GA-2100LXB-1A9 | 1 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22GA-2100LXB-1A9%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=GA-2100LXB-1A9) |
 | VT-QUA-BC | 1 | — | 0 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22VT-QUA-BC%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=VT-QUA-BC) |
 | FS6032 | 122 | [126.50](https://www.christ.at/product/88856295/fossil-herrenuhr-fossil-blue-dive-fs6032/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22FS6032%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=FS6032) |
+| ME3261 | 115 | [217.62](https://www.uhrenlounge.de/detail/fossil-automatik-3-zeiger-everett-me3261-60480) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22ME3261%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=ME3261) |
 | FS5453 | 112 | [120.41](https://www.christ.at/product/87549518/fossil-chronograph-neutra-fs5453/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22FS5453%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=FS5453) |
 | AR60088 | 109 | [350.22](https://www.uhrenlounge.de/detail/emporio-armani-automatik-3-zeiger-datum-sea-explorer-ar60088-60702) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AR60088%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AR60088) |
 | FS6108 | 109 | [189.00](https://www.valmano.at/product/89205897/fossil-chronograph-everett-fs6108/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22FS6108%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=FS6108) |
 | FS6101 | 108 | [121.24](https://www.valmano.at/product/89205891/fossil-chronograph-machine-fs6101/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22FS6101%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=FS6101) |
 | AI2008-CCCC1-3A0-0 | 107 | [720.00](https://www.christ.at/product/88513444/maurice-lacroix-unisexuhr-aikon-tide-ai2008-cccc1-3a0-0/index.html) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AI2008-CCCC1-3A0-0%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AI2008-CCCC1-3A0-0) |
 | FS4774 | 107 | [131.82](https://www.uhrenlounge.de/detail/fossil-quarz-3-zeiger-datum-machine-fs4774-60511) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22FS4774%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=FS4774) |
+| AI2008-EEEE1-3A0-0 | 106 | [720.00](https://www.christ.at/product/88513452/maurice-lacroix-unisexuhr-aikon-tide-ai2008-eeee1-3a0-0/index.html) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AI2008-EEEE1-3A0-0%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AI2008-EEEE1-3A0-0) |
 | CA4714-55E | 106 | [229.00](https://www.uhrcenter.de/produkt/citizen-eco-drive-herrenuhr-chrono-ca4714-55e/) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22CA4714-55E%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=CA4714-55E) |
 | FS5965 | 106 | [170.05](https://www.christ.at/product/89225774/fossil-herrenuhr-everett-fs5965/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22FS5965%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=FS5965) |
-| AI2008-EEEE1-3A0-0 | 105 | [720.00](https://www.christ.at/product/88513452/maurice-lacroix-unisexuhr-aikon-tide-ai2008-eeee1-3a0-0/index.html) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AI2008-EEEE1-3A0-0%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AI2008-EEEE1-3A0-0) |
 | AI2008-AAAA1-3A0-0 | 104 | [720.00](https://www.christ.at/product/88513428/maurice-lacroix-unisexuhr-aikon-tide-ai2008-aaaa1-3a0-0/index.html) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AI2008-AAAA1-3A0-0%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AI2008-AAAA1-3A0-0) |
 | FS5380 | 104 | [120.68](https://www.valmano.at/product/87362906/fossil-chronograph-neutra-fs5380/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22FS5380%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=FS5380) |
 | AI2008-FFFF1-3A0-0 | 102 | [720.00](https://www.christ.at/product/88513461/maurice-lacroix-unisexuhr-aikon-tide-ai2008-ffff1-3a0-0/index.html) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AI2008-FFFF1-3A0-0%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AI2008-FFFF1-3A0-0) |
@@ -866,6 +865,7 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | ES5465 | 98 | [110.86](https://www.valmano.at/product/89226074/fossil-damenuhr-carlie-es5465/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22ES5465%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=ES5465) |
 | EM0990-81E | 97 | [179.00](https://www.christ.at/product/89221742/citizen-damenuhr-citizen-l-em0990-81e/index.html) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22EM0990-81E%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=EM0990-81E) |
 | FS6154 | 96 | [197.10](https://www.uhrenlounge.de/detail/fossil-quarz-chronograph-everett-fs6154-60531) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22FS6154%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=FS6154) |
+| AR11726 | 95 | [289.00](https://www.uhrenlounge.de/detail/emporio-armani-quarz-chronograph-carlo-ar11726-60697) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AR11726%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AR11726) |
 | DZ4308 | 95 | [185.09](https://www.valmano.at/product/86287404/diesel-chronograph-mega-chief-dz4308/index.html) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22DZ4308%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=DZ4308) |
 | FS5512 | 95 | [118.83](https://www.christ.at/product/87636763/fossil-chronograph-neutra-fs5512/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22FS5512%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=FS5512) |
 | RA-AC0Q11E30B | 95 | [272.00](https://www.timeshop24.at/orient-ra-ac0q11e30b.html) | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22RA-AC0Q11E30B%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=RA-AC0Q11E30B) |
@@ -887,14 +887,14 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | RA-AK0011D30B | 87 | [348.00](https://www.timeshop24.at/orient-ra-ak0011d30b.html) | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22RA-AK0011D30B%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=RA-AK0011D30B) |
 | AX2701 | 86 | [141.95](https://www.christ.at/product/87550141/armani-exchange-herrenuhr-ax2701/index.html) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AX2701%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AX2701) |
 | AR11691 | 84 | [190.82](https://www.valmano.at/product/89218218/emporio-armani-chronograph-ar11691/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AR11691%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AR11691) |
+| AR11698 | 84 | [189.20](https://www.valmano.at/product/89218225/emporio-armani-herrenuhr-ar11698/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AR11698%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AR11698) |
+| ES5388 | 84 | [124.02](https://www.uhrenlounge.de/detail/fossil-quarz-3-zeiger-datum-scarlette-es5388-60435) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22ES5388%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=ES5388) |
 | 1514117 | 83 | [319.20](https://www.christ.at/product/88871511/boss-herrenuhr-candor-auto-1514117/index.html) | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%221514117%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=1514117) |
-| AR11698 | 83 | [189.20](https://www.valmano.at/product/89218225/emporio-armani-herrenuhr-ar11698/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AR11698%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AR11698) |
 | AX1720 | 83 | [239.00](https://www.valmano.at/product/88328299/armani-exchange-chronograph-ax1720/index.html) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AX1720%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AX1720) |
-| ES5388 | 83 | [128.52](https://www.valmano.at/product/89198871/fossil-damenuhr-scarlette-es5388/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22ES5388%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=ES5388) |
 | RA-AK0010B30B | 80 | [379.00](https://www.timeshop24.at/orient-ra-ak0010b30b.html) | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22RA-AK0010B30B%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=RA-AK0010B30B) |
 | C034-654-16-087-01 | 79 | [735.00](https://www.uhrenlounge.de/detail/certina-ds-podium-chronograph-c034-654-16-087-01-14250) | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22C034-654-16-087-01%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=C034-654-16-087-01) |
+| FS5525 | 79 | [132.30](https://www.christ.at/product/87636828/fossil-chronograph-neutra-fs5525/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22FS5525%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=FS5525) |
 | DZ7484 | 78 | [366.75](https://www.christ.at/product/89177537/diesel-chronograph-mr-daddy-dz7484/index.html) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22DZ7484%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=DZ7484) |
-| FS5525 | 78 | [132.30](https://www.christ.at/product/87636828/fossil-chronograph-neutra-fs5525/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22FS5525%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=FS5525) |
 | RA-AC0Q09R30B | 78 | [254.98](https://www.timeshop24.at/orient-ra-ac0q09r30b.html) | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22RA-AC0Q09R30B%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=RA-AC0Q09R30B) |
 | 025803 | 77 | [95.20](https://www.valmano.at/product/89232032/ice-watch-smartwatch-ice-smart-3-0-025803/index.html) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22025803%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=025803) |
 | DW00100873 | 77 | [279.00](https://www.christ.at/product/89231894/daniel-wellington-herrenuhr-dw-dw00100873/index.html) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22DW00100873%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=DW00100873) |
@@ -906,15 +906,15 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | AR11622 | 74 | [173.40](https://www.christ.at/product/89177588/emporio-armani-herrenuhr-ar11622/index.html) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AR11622%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AR11622) |
 | DW00100628 | 74 | [161.55](https://www.valmano.at/product/88732375/daniel-wellington-herrenuhr-dw-dw00100628/index.html) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22DW00100628%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=DW00100628) |
 | DW00100632 | 74 | [170.05](https://www.christ.at/product/88732413/daniel-wellington-herrenuhr-dw-dw00100632/index.html) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22DW00100632%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=DW00100632) |
+| MK4965 | 74 | [130.68](https://www.valmano.at/product/89222235/michael-kors-damenuhr-holiday-2025-mk4965/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22MK4965%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=MK4965) |
 | AR11672 | 73 | [128.12](https://www.valmano.at/product/89205936/emporio-armani-herrenuhr-ar11672/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AR11672%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AR11672) |
 | DW00100805 | 73 | [170.05](https://www.christ.at/product/89207689/daniel-wellington-damenuhr-ophelia-mini-dw-dw00100805/index.html) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22DW00100805%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=DW00100805) |
-| MK4965 | 73 | [130.68](https://www.valmano.at/product/89222235/michael-kors-damenuhr-holiday-2025-mk4965/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22MK4965%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=MK4965) |
 | MK9154 | 73 | [233.22](https://www.uhrenlounge.de/detail/michael-kors-quarz-chronograph-lexington-mk9154-60823) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22MK9154%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=MK9154) |
 | MK4917 | 72 | [135.13](https://www.christ.at/product/89214231/michael-kors-damenuhr-pyper-mk4917/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22MK4917%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=MK4917) |
 | MK4986 | 72 | [249.00](https://www.uhrenlounge.de/detail/michael-kors-quarz-3-zeiger-lexington-mk4986-60815) | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22MK4986%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=MK4986) |
 | 025279 | 68 | [119.20](https://www.valmano.at/product/89232031/ice-watch-smartwatch-ice-fit-rt-3-0-025279/index.html) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22025279%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=025279) |
 | DW00100872 | 66 | [223.20](https://www.valmano.at/product/89231896/daniel-wellington-herrenuhr-dw-dw00100872/index.html) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22DW00100872%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=DW00100872) |
-| MK4918 | 64 | [134.85](https://www.christ.at/product/89214232/michael-kors-damenuhr-pyper-mk4918/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22MK4918%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=MK4918) |
+| MK4918 | 65 | [134.85](https://www.christ.at/product/89214232/michael-kors-damenuhr-pyper-mk4918/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22MK4918%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=MK4918) |
 | C035-207-16-037-01 | 63 | [655.00](https://www.uhrenlounge.de/detail/certina-ds-caimano-lady-c035-207-16-037-01-15741) | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22C035-207-16-037-01%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=C035-207-16-037-01) |
 | ES5460 | 62 | [143.20](https://www.valmano.at/product/89226069/fossil-damenuhr-scarlette-es5460/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22ES5460%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=ES5460) |
 | 1-2117ZM | 61 | [299.00](https://www.uhrcenter.de/produkt/jl-herrenuhr-chronograph-liverpool-1-2117zm/) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%221-2117ZM%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=1-2117ZM) |
@@ -937,6 +937,7 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | DZ7487 | 44 | [336.75](https://www.christ.at/product/89205918/diesel-herrenuhr-mr-daddy-slim-dz7487/index.html) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22DZ7487%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=DZ7487) |
 | MK4982 | 44 | [183.88](https://www.valmano.at/product/89222240/michael-kors-damenuhr-holiday-2025-mk4982/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22MK4982%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=MK4982) |
 | DW00100556 | 43 | [165.00](https://www.christ.at/product/89055491/daniel-wellington-damenuhr-quadro-dw-dw00100556/index.html) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22DW00100556%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=DW00100556) |
+| MK4842 | 43 | [163.77](https://www.valmano.at/product/89177863/michael-kors-damenuhr-lexington-mk4842/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22MK4842%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=MK4842) |
 | MK4864 | 43 | [213.72](https://www.christ.at/product/89198918/michael-kors-damenuhr-micro-petite-lexington-mk4864/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22MK4864%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=MK4864) |
 | MK4932 | 43 | [212.04](https://www.valmano.at/product/89218254/michael-kors-damenuhr-georgie-mk4932/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22MK4932%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=MK4932) |
 | MK4997 | 43 | [171.64](https://www.valmano.at/product/89226172/michael-kors-damenuhr-essex-mk4997/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22MK4997%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=MK4997) |
@@ -944,7 +945,6 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | MK6356 | 43 | [183.89](https://www.valmano.at/product/87055612/michael-kors-chronograph-bryant-mk6356/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22MK6356%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=MK6356) |
 | DW00100219 | 42 | [137.75](https://www.christ.at/product/87386708/daniel-wellington-damenuhr-classic-petite-dw-dw00100219/index.html) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22DW00100219%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=DW00100219) |
 | MK4742 | 42 | [199.17](https://www.christ.at/product/88856627/michael-kors-damenuhr-emery-mk4742/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22MK4742%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=MK4742) |
-| MK4842 | 42 | [163.77](https://www.valmano.at/product/89177863/michael-kors-damenuhr-lexington-mk4842/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22MK4842%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=MK4842) |
 | MK4980 | 42 | [248.98](https://www.valmano.at/product/89222239/michael-kors-damenuhr-holiday-2025-mk4980/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22MK4980%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=MK4980) |
 | MK7585 | 42 | [113.04](https://www.valmano.at/product/89226187/michael-kors-damenuhr-maude-mk7585/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22MK7585%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=MK7585) |
 | SKW6608 | 42 | [134.95](https://www.valmano.at/product/87922154/skagen-chronograph-skw6608/index.html) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22SKW6608%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=SKW6608) |
@@ -974,13 +974,13 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | MK4826 | 38 | [186.60](https://www.valmano.at/product/89076811/michael-kors-damenuhr-emery-mk4826/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22MK4826%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=MK4826) |
 | MK7530 | 38 | [213.53](https://www.christ.at/product/89205968/michael-kors-chronograph-bryant-mk7530/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22MK7530%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=MK7530) |
 | MK7532 | 38 | [213.37](https://www.christ.at/product/89205970/michael-kors-chronograph-bryant-mk7532/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22MK7532%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=MK7532) |
+| SKW6578 | 38 | [82.35](https://www.valmano.at/product/87881971/skagen-herrenuhr-skw6578/index.html) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22SKW6578%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=SKW6578) |
 | AR11311 | 37 | [151.08](https://www.valmano.at/product/88270924/emporio-armani-herrenuhr-ar11311/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22AR11311%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=AR11311) |
 | DW00100485 | 37 | [156.75](https://www.christ.at/product/88533569/daniel-wellington-damenuhr-quadro-dw-dw00100485/index.html) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22DW00100485%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=DW00100485) |
 | MK4862 | 37 | [182.70](https://www.christ.at/product/89198916/michael-kors-damenuhr-micro-petite-lexington-mk4862/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22MK4862%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=MK4862) |
 | MK4926 | 37 | [217.62](https://www.uhrenlounge.de/detail/michael-kors-quarz-multifunktion-lexington-mk4926-60843) | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22MK4926%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=MK4926) |
 | MK4955 | 37 | [237.95](https://www.valmano.at/product/89222229/michael-kors-damenuhr-holiday-2025-mk4955/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22MK4955%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=MK4955) |
 | MK8344 | 37 | [216.71](https://www.valmano.at/product/86734702/michael-kors-chronograph-lexington-mk8344/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22MK8344%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=MK8344) |
-| SKW6578 | 37 | [82.35](https://www.valmano.at/product/87881971/skagen-herrenuhr-skw6578/index.html) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22SKW6578%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=SKW6578) |
 | DW00100745 | 36 | [145.00](https://www.christ.at/product/89202376/daniel-wellington-damenuhr-petite-mini-dw-dw00100745/index.html) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22DW00100745%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=DW00100745) |
 | DW00100803 | 36 | [143.20](https://www.valmano.at/product/89210162/daniel-wellington-damenuhr-ophelia-mini-dw-dw00100803/index.html) | 2 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22DW00100803%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=DW00100803) |
 | MK4903 | 36 | [164.09](https://www.valmano.at/product/89214224/michael-kors-damenuhr-lexington-mk4903/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22MK4903%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=MK4903) |
@@ -1061,6 +1061,7 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | ES4949 | 16 | [111.83](https://www.christ.at/product/88127285/fossil-damenuhr-scarlette-es4949/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22ES4949%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=ES4949) |
 | ES5307 | 16 | [147.42](https://www.uhrenlounge.de/detail/fossil-quarz-3-zeiger-datum-raquel-es5307-60543) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22ES5307%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=ES5307) |
 | ES5419 | 16 | [128.87](https://www.christ.at/product/89218177/fossil-damenuhr-gilmore-es5419/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22ES5419%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=ES5419) |
+| 10126-132 | 15 | [89.90](https://www.timeshop24.at/bering-10126-132.html) | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2210126-132%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=10126-132) |
 | 11435-702 | 15 | [149.00](https://www.timeshop24.at/bering-11435-702.html) | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2211435-702%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=11435-702) |
 | 17529-730 | 15 | [114.90](https://www.timeshop24.at/bering-17529-730.html) | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2217529-730%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=17529-730) |
 | 19641-700 | 15 | [119.00](https://www.timeshop24.at/bering-19641-700.html) | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2219641-700%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=19641-700) |
@@ -1076,7 +1077,6 @@ One row per reference observed in the last 24 hours. Links open searches. Verify
 | ES5458 | 15 | [143.20](https://www.valmano.at/product/89226067/fossil-damenuhr-scarlette-es5458/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22ES5458%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=ES5458) |
 | FS6155 | 15 | [179.10](https://www.valmano.at/product/89226082/fossil-herrenuhr-machine-big-tic-fs6155/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22FS6155%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=FS6155) |
 | FS6159 | 15 | [159.20](https://www.valmano.at/product/89226086/fossil-chronograph-machine-fs6159/index.html) | 3 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%22FS6159%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=FS6159) |
-| 10126-132 | 14 | [89.90](https://www.timeshop24.at/bering-10126-132.html) | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2210126-132%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=10126-132) |
 | 11435-753 | 14 | [149.90](https://www.timeshop24.at/bering-11435-753.html) | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2211435-753%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=11435-753) |
 | 14040-377 | 14 | [134.25](https://www.timeshop24.at/bering-14040-377.html) | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%2214040-377%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=14040-377) |
 | 5672977 | 14 | [264.00](https://www.christ.at/product/89004357/swarovski-damenuhr-dextera-5672977/index.html) | 1 | [Sold](https://www.ebay.de/sch/i.html?_nkw=%225672977%22&LH_Complete=1&LH_Sold=1) | [Offers](https://geizhals.at/?fs=5672977) |
