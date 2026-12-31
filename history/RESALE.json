@@ -94,7 +94,7 @@
       "break_even": 85.42,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 144,
+      "affordable": 143,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -128,7 +128,7 @@
       "break_even": 90.2,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 135,
+      "affordable": 134,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -163,7 +163,7 @@
       "break_even": 118.45,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 17,
+      "affordable": 16,
       "reason": "Daily rotation",
       "brand": "Fossil",
       "model": "Carraway 30mm Drei-Zeiger Braunes Lederarmband Uhr Braun",
@@ -203,6 +203,6 @@
       "collection_query": "\"Ice-Watch\" ICE Power Sunset Violet Night Pink"
     }
   ],
-  "eligible": 834,
-  "targetLots": 893
+  "eligible": 835,
+  "targetLots": 890
 }
