@@ -184,19 +184,19 @@
     "alternative": "site:catawiki.com/nl/l/ \"AI6057-SSL20-330-2\""
   },
   {
+    "sku": "NJ0151-88L",
+    "reference": "NJ0151-88L",
+    "auctions": 66,
+    "bids_valid_next_week": 4,
+    "query": "site:catawiki.com/en/l/ \"NJ0151-88L\"",
+    "alternative": "site:catawiki.com/nl/l/ \"NJ0151-88L\""
+  },
+  {
     "sku": "A17376211L2S1",
     "reference": "A17376211L2S1",
     "auctions": 65,
     "bids_valid_next_week": 5,
     "query": "site:catawiki.com/en/l/ \"A17376211L2S1\"",
     "alternative": "site:catawiki.com/nl/l/ \"A17376211L2S1\""
-  },
-  {
-    "sku": "NJ0151-88L",
-    "reference": "NJ0151-88L",
-    "auctions": 65,
-    "bids_valid_next_week": 4,
-    "query": "site:catawiki.com/en/l/ \"NJ0151-88L\"",
-    "alternative": "site:catawiki.com/nl/l/ \"NJ0151-88L\""
   }
 ]
