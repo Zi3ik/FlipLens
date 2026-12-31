@@ -10,7 +10,7 @@
   {
     "sku": "A17376A31L1S1",
     "reference": "A17376A31L1S1",
-    "auctions": 66,
+    "auctions": 67,
     "bids_valid_next_week": 2,
     "query": "site:catawiki.com/en/l/ \"A17376A31L1S1\"",
     "alternative": "site:catawiki.com/nl/l/ \"A17376A31L1S1\""
@@ -34,7 +34,7 @@
   {
     "sku": "AR60088",
     "reference": "AR60088",
-    "auctions": 59,
+    "auctions": 60,
     "bids_valid_next_week": 2,
     "query": "site:catawiki.com/en/l/ \"AR60088\"",
     "alternative": "site:catawiki.com/nl/l/ \"AR60088\""
@@ -98,7 +98,7 @@
   {
     "sku": "AR11708",
     "reference": "AR11708",
-    "auctions": 32,
+    "auctions": 33,
     "bids_valid_next_week": 0,
     "query": "site:catawiki.com/en/l/ \"AR11708\"",
     "alternative": "site:catawiki.com/nl/l/ \"AR11708\""
@@ -162,7 +162,7 @@
   {
     "sku": "JC1L370M0025",
     "reference": "JC1L370M0025",
-    "auctions": 26,
+    "auctions": 27,
     "bids_valid_next_week": 0,
     "query": "site:catawiki.com/en/l/ \"JC1L370M0025\"",
     "alternative": "site:catawiki.com/nl/l/ \"JC1L370M0025\""
@@ -178,10 +178,18 @@
   {
     "sku": "AI6057-SSL20-330-2",
     "reference": "AI6057-SSL20-330-2",
-    "auctions": 62,
+    "auctions": 63,
     "bids_valid_next_week": 3,
     "query": "site:catawiki.com/en/l/ \"AI6057-SSL20-330-2\"",
     "alternative": "site:catawiki.com/nl/l/ \"AI6057-SSL20-330-2\""
+  },
+  {
+    "sku": "NJ0151-88L",
+    "reference": "NJ0151-88L",
+    "auctions": 61,
+    "bids_valid_next_week": 4,
+    "query": "site:catawiki.com/en/l/ \"NJ0151-88L\"",
+    "alternative": "site:catawiki.com/nl/l/ \"NJ0151-88L\""
   },
   {
     "sku": "AR60092",
@@ -190,13 +198,5 @@
     "bids_valid_next_week": 4,
     "query": "site:catawiki.com/en/l/ \"AR60092\"",
     "alternative": "site:catawiki.com/nl/l/ \"AR60092\""
-  },
-  {
-    "sku": "NJ0151-88L",
-    "reference": "NJ0151-88L",
-    "auctions": 60,
-    "bids_valid_next_week": 4,
-    "query": "site:catawiki.com/en/l/ \"NJ0151-88L\"",
-    "alternative": "site:catawiki.com/nl/l/ \"NJ0151-88L\""
   }
 ]
