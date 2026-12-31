@@ -10535,7 +10535,17 @@
    "https://cdn.sweetspot.auction/p/VT-QUA-GG/3fb4b70d.webp"
   ]
  },
- "VT-QUA-SP": null,
+ "VT-QUA-SP": {
+  "brand": "Valuchi",
+  "name": "Quadris Silber Rosa Perlmutt",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/VT-QUA-SP/d91581de.webp",
+   "https://cdn.sweetspot.auction/p/VT-QUA-SP/53d41b54.webp",
+   "https://cdn.sweetspot.auction/p/VT-QUA-SP/baac9ab9.webp",
+   "https://cdn.sweetspot.auction/p/VT-QUA-SP/e5320c2f.webp",
+   "https://cdn.sweetspot.auction/p/VT-QUA-SP/ef58c2c2.webp"
+  ]
+ },
  "VT-QUA-YM": {
   "brand": "Valuchi",
   "name": "Quadris Gelbgold MOP",

@@ -1,10 +1,10 @@
 # FlipLens · 24-hour price review
 
-Through 31 Dec 2026 00:55 UTC · [Current report](../MARKET.md)
+Through 31 Dec 2026 01:00 UTC · [Current report](../MARKET.md)
 
-**23760 unique auctions** · 15589 seen only by Google · 4873 with a retail reference
+**23984 unique auctions** · 15729 seen only by Google · 4924 with a retail reference
 
-[Catawiki results](RESULTS.md) · 112 historical final bids · 19 models with 3+ usable results · 0 positive scenarios among 766 comparable auctions
+[Catawiki results](RESULTS.md) · 112 historical final bids · 19 models with 3+ usable results · 0 positive scenarios among 776 comparable auctions
 
 Each auction is counted once at its lowest observed ask. Prices may have changed before checkout. These are hypothetical results using the latest available shop quotes, including cached offers up to seven days old. The quote may postdate the auction. There is no evidence here of a purchase or resale.
 
@@ -12,13 +12,13 @@ The scenarios deduct a 14% selling fee and €18 total costs. They exclude taxes
 
 | Resale price as % of shop | Positive scenarios | Median surplus € | Best surplus € |
 |---|---:|---:|---:|
-| 70% | 333 of 4873 | -47.93 | 228.16 |
-| 80% | 846 of 4873 | -32.94 | 298.68 |
-| 90% | 1540 of 4873 | -19.46 | 369.20 |
+| 70% | 337 of 4924 | -47.94 | 228.16 |
+| 80% | 857 of 4924 | -32.98 | 298.68 |
+| 90% | 1558 of 4924 | -19.48 | 369.20 |
 
 ## Lower-price check
 
-**795 of 4873** remain positive at 80% of the lowest retail quote observed in the last seven days. Median surplus **€-34.72**.
+**805 of 4924** remain positive at 80% of the lowest retail quote observed in the last seven days. Median surplus **€-34.71**.
 
 This sensitivity check includes older offers and the dated [German reference snapshot](../reference.json) while in range. Those prices may no longer be available. A single observed price gives no independent confirmation.
 
@@ -72,7 +72,7 @@ This sensitivity check includes older offers and the dated [German reference sna
 | [AI2008-EEEE1-3A0-0](https://sweetspot.auction/de/auctions/01a2c931-6bda-7152-ad25-82bd15b3a7f3) | 344.65 | 720.00 | 132.71 | 720.00 | 132.71 | 186.50 | -202.26 | 30 Dec 23:11 | GitHub + Google |
 | [AI2008-CCCC1-3A0-0](https://sweetspot.auction/de/auctions/01a2c8c9-f933-7f72-9aa1-5a3d8439c420) | 345.32 | 720.00 | 132.04 | 720.00 | 132.04 | 183.00 | -205.94 | 30 Dec 21:18 | Google |
 | [AI2008-70070-300-0](https://sweetspot.auction/de/auctions/01a2c6fb-e487-7c73-abe3-ba75e8ff699c) | 263.72 | 600.00 | 131.08 | 600.00 | 131.08 | 205.00 | -105.42 | 30 Dec 12:53 | Google |
+| [AI2008-CCCC1-3A0-0](https://sweetspot.auction/de/auctions/01a2c995-3c10-7330-a566-e485ee1efbc6) | 348.30 | 720.00 | 129.06 | 720.00 | 129.06 | 183.00 | -208.92 | 31 Dec 01:00 | Google |
 | [C034-453-36-057-02](https://sweetspot.auction/de/auctions/01a2c6fc-9627-79a0-b501-447f72046874) | 420.02 | 820.00 | 126.14 | 820.00 | 126.14 | — | — | 30 Dec 12:53 | Google |
 | [C035-207-16-037-01](https://sweetspot.auction/de/auctions/01a2c849-6e1f-7631-8b12-33a87fb1ea1f) | 310.09 | 655.00 | 122.55 | 655.00 | 122.55 | — | — | 30 Dec 18:58 | Google |
 | [C034-453-36-057-02](https://sweetspot.auction/de/auctions/01a2c84b-49f6-7a32-9203-4fc48bc85267) | 424.04 | 820.00 | 122.12 | 820.00 | 122.12 | — | — | 30 Dec 18:59 | Google |
-| [AI2008-EEEE1-3A0-0](https://sweetspot.auction/de/auctions/01a2c85f-d416-7ba3-81bb-c094d7d8ae05) | 355.43 | 720.00 | 121.93 | 720.00 | 121.93 | 186.50 | -213.04 | 30 Dec 19:22 | Google |
