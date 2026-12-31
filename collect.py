@@ -3,6 +3,7 @@ import os
 import math
 import backup
 import behavior
+import tracker
 import paper
 import replay
 import results
@@ -510,6 +511,10 @@ def collect():
                                  {**{k:v[2] for k,v in cached.items()}, **links})]
     md[10:10] = google_info
     try:
+        tracker.run(HISTORY,now,get)
+    except (OSError,ValueError,KeyError,TypeError) as exc:
+        print("Resale tracker unavailable",type(exc).__name__)
+    try:
         md[5:5] = ["",behavior.publish(HISTORY,now,get)]
     except (ValueError,TypeError,KeyError,OSError) as exc:
         print("Auction analysis skipped",type(exc).__name__)
@@ -534,3 +539,4 @@ def collect():
 
 if __name__ == "__main__":
     collect()
+
