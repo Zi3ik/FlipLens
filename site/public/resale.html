@@ -12,7 +12,8 @@
 <label>Your cost (€)<input id="cost" type="number" inputmode="decimal" min="0" max="999999" step=".01" value="130"></label>
 <div><small>Break-even</small><output id="target"></output></div></div>
 <small>Assumes a 14% selling fee and €18 in costs. Before tax and labour. Change €130 to your own purchase price.</small>
-<div class="row"><label>Source<select id="source"><option value="">All sources</option><option>Catawiki</option><option>eBay</option><option>Tempus Europa</option><option>Ricardo</option></select></label><button id="refresh">Refresh ↻</button></div>
+<div class="row"><label>Source<select id="source"><option value="">All sources</option><option>Catawiki</option><option>Catawiki Sold</option><option>eBay</option><option>Tempus Europa</option><option>Ricardo</option></select></label><button id="refresh">Refresh ↻</button></div>
+<section class="box2" id="audit" hidden></section>
 <details id="tracking" class="box2"><summary id="summary">Auction tracking</summary><div id="auctions"></div></details>
 <p id="status" role="status">Loading sales…</p>
 <small id="stamp"></small>
@@ -21,6 +22,29 @@
 <script>
 const by=id=>document.getElementById(id), euro=n=>(n/100).toLocaleString('en-IE',{style:'currency',currency:'EUR'}), base='https://raw.githubusercontent.com/Zi3ik/FlipLens/main/'
 const money=(source,n)=>source==='Ricardo'?'CHF '+(n/100).toFixed(2):euro(n)
+function economics(d){
+ const panel=by('audit'),audit=d.audit
+ panel.replaceChildren();panel.hidden=!audit
+ if(!audit)return
+ const c=audit.counts
+ el(panel,'h2','Last 24 hours · Sweetspot')
+ el(panel,'small',c.matched.toLocaleString('en-GB')+' unique auctions across '+Object.keys(audit.models).length+' references with a Catawiki median. Each auction uses its lowest observed ask.')
+ for(const [label,value] of [['Below resale median',c.gross],['Still positive after 14% fee',c.afterFee],['Still positive after €18 costs',c.positive]]){
+  const line=el(panel,'div','','row lot');el(line,'span',label);el(line,'strong',String(value),'price')
+ }
+ el(panel,'small','€200 budget including costs · '+c.budget.toLocaleString('en-GB')+' within budget · '+c.budgetMatched+' comparable · '+c.budgetPositive+' positive')
+ const best=Object.entries(audit.models).filter(([sku,r])=>r.affordable).sort((a,b)=>b[1].net-a[1].net).slice(0,5)
+ if(best.length){
+  const details=el(panel,'details','')
+  el(details,'summary','Best observed prices within budget')
+  for(const [sku,r] of best){
+   const line=el(details,'div','','row lot'),b=el(line,'button',sku+' ↓')
+   b.onclick=()=>{by('source').value='';by('query').value=sku;draw();by('status').scrollIntoView()}
+   el(line,'span',euro(r.low)+' → '+euro(r.net)+' net',r.net>0?'good':'loss')
+  }
+ }
+ el(panel,'small','Hypothetical comparisons only. Sold cards without a final bid label are excluded. Your cost above only changes individual calculations.')
+}
 function watch(d){
  const lots=Object.entries(d.watching||{}),area=by('auctions')
  area.replaceChildren()
@@ -58,8 +82,16 @@ function draw(){
   if(bids.length>=3){
    const half=bids.length/2,mid=(bids[Math.floor(half)]+bids[Math.ceil(half)-1])/2
    el(head,'span','Median '+euro(mid),'price')
-   if(n!=null){const net=Math.round(mid*.86)-1800-n;el(card,'div','At '+euro(n)+' cost · '+(net>=0?'+':'')+euro(net)+' estimated net',net>=0?'good':'loss')}
+   if(n!=null){const net=Math.floor((mid*86+50)/100)-1800-n;el(card,'div','At '+euro(n)+' cost · '+(net>=0?'+':'')+euro(net)+' estimated net',net>=0?'good':'loss')}
   }else if(bids.length)el(head,'small','Too few bids for a median')
+  const audit=data.audit?.models?.[sku]
+  if(audit&&bids.length>=3){
+   el(card,'small','24h low '+euro(audit.low)+' · Break-even purchase price '+euro(audit.ceiling)+' · Net at low '+euro(audit.net))
+   if(audit.auction){
+    const link=el(card,'a','Lowest observed auction ↗','tag')
+    link.style.display='block';link.href='https://sweetspot.auction/de/auctions/'+audit.auction;link.target='_blank';link.rel='noopener noreferrer'
+   }
+  }
   for(const name of new Set(shown.map(x=>x.source))){
    const values=shown.filter(x=>x.source===name).map(x=>x.cents)
    el(card,'div',name+' · '+values.length+'  ·  '+money(name,Math.min(...values))+(values.length>1?' – '+money(name,Math.max(...values)):''),'tag')
@@ -86,7 +118,7 @@ async function load(){
   for(const [name,items] of Object.entries(d.research))groups.set(name,[...(groups.get(name)||[]),...items])
   rows=[...groups].sort(([a],[b])=>a.localeCompare(b))
   updated='Snapshot · '+new Date(d.last*1000).toLocaleString('en-GB',{timeZone:'Europe/Vienna'})+' Vienna'
-  watch(d);data=d;draw()
+  economics(d);watch(d);data=d;draw()
  }catch{by('status').textContent=data?'Refresh failed. Showing previous snapshot.':'Sales unavailable. Retry or open the full report.'}
  finally{by('refresh').disabled=false}
 }
