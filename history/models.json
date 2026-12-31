@@ -4702,10 +4702,38 @@
   ]
  },
  "AX4331": null,
- "AX5536": null,
- "AX5811": null,
- "AX5831": null,
- "AX5832": null,
+ "AX5536": {
+  "brand": "Armani",
+  "name": "Lola Watch Gold 36mm",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/AX5536/9d04db61.webp",
+   "https://cdn.sweetspot.auction/p/AX5536/34d70f04.webp"
+  ]
+ },
+ "AX5811": {
+  "brand": "Armani",
+  "name": "Faye Watch",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/AX5811/eb2dec0d.webp",
+   "https://cdn.sweetspot.auction/p/AX5811/860bfe96.webp"
+  ]
+ },
+ "AX5831": {
+  "brand": "Armani",
+  "name": "Ava Uhr",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/AX5831/85111f0d.webp",
+   "https://cdn.sweetspot.auction/p/AX5831/26e6f0c5.webp"
+  ]
+ },
+ "AX5832": {
+  "brand": "Armani",
+  "name": "Two-Hand Watch Rose Gold 32mm",
+  "photos": [
+   "https://cdn.sweetspot.auction/p/AX5832/475f7aa9.webp",
+   "https://cdn.sweetspot.auction/p/AX5832/9918cc22.webp"
+  ]
+ },
  "BJ7150-50E": {
   "brand": "Citizen",
   "name": "Promaster Land GMT Schwarz 38,6 mm",
