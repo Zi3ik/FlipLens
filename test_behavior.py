@@ -57,3 +57,21 @@ class Patterns(unittest.TestCase):
         stats = behavior.summarize(lots,{},now)["X"]
         self.assertEqual(stats["series"],[[50,None],[50,999]])
         self.assertEqual(stats["mean"],9.99)
+
+    def test_periods_merge_sources_and_split_days(self):
+        with TemporaryDirectory() as d:
+            root=Path(d)
+            for hours,key in [(1,"a"),(24.1,"a"),(24.12,"b"),(77,"c"),(200,"d"),(769,"e")]:
+                t=now-timedelta(hours=hours)
+                for prefix in ("","google-"):
+                    row=dict(time=t.isoformat(),lots=[dict(sku="X",price=42,auction=key)])
+                    with (root/f"{prefix}{t.date()}.jsonl").open("a") as out:
+                        print(json.dumps(row),file=out)
+            day=behavior.read_lots(root,now)
+            self.assertEqual(list(day),["a"])
+            data=behavior.periods(root,now,{},day)
+            self.assertEqual(data["replace"],["X"])
+            self.assertEqual(data["extra"]["X"],[[86832,4200],[86760,4200]])
+            archive=root/"charts"/(data["archive"]+"-8.json")
+            self.assertEqual(json.loads(archive.read_text())["X"],[[719400,4200],[276600,4200]])
+            self.assertEqual(data,behavior.periods(root,now,{},day))

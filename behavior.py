@@ -18,10 +18,11 @@ def close_record(page, uid, sku, now):
     return None
 
 
-def read_lots(folder, now):
+def read_lots(folder, now, cutoff=None):
     lots = {}
-    cutoff = now-timedelta(hours=24)
-    for day in (cutoff.date(),now.date()):
+    cutoff = cutoff or now-timedelta(hours=24)
+    for offset in range((now.date()-cutoff.date()).days+1):
+        day = cutoff.date()+timedelta(days=offset)
         for prefix in ("","google-"):
             path = folder / f"{prefix}{day}.jsonl"
             if not path.exists():
@@ -108,11 +109,55 @@ def summarize(lots, saved, now):
     return models
 
 
+
+def periods(folder, now, saved, lots):
+    # Rebuild closed days once per UTC day. The last two UTC dates can
+    # still receive late Google readings and are recomputed every scan.
+    midnight = now.replace(hour=0,minute=0,second=0,microsecond=0)
+    boundary = midnight-timedelta(days=1)
+    recent = read_lots(folder, now, boundary)
+
+    root = folder/"charts"
+    root.mkdir(exist_ok=True)
+    tag = midnight.date().isoformat()
+    paths = [root/f"{tag}-{i}.json" for i in range(16)]
+    bridge = root/f"{tag}-bridge.json"
+    if not bridge.exists() or not all(p.is_file() for p in paths):
+        old = read_lots(folder,boundary-timedelta(microseconds=1),midnight-timedelta(days=30))
+        # A lot spanning midnight belongs to the newer batch only.
+        overlaps = {uid:old.pop(uid) for uid in recent if uid in old}
+        bridge.write_text(json.dumps(overlaps,sort_keys=True))
+        shards = [{} for _ in paths]
+        for sku,s in summarize(old,saved,midnight).items():
+            shards[sum(map(ord,sku))%16][sku] = s["series"]
+        for path,shard in zip(paths,shards):
+            tmp = path.with_suffix(".tmp")
+            tmp.write_text(json.dumps(shard,separators=(",",":"))+"\n")
+            tmp.replace(path)
+    for path in root.glob("????-??-??-*.json"):
+        if path.name[:10] < boundary.date().isoformat():
+            path.unlink()
+    for uid,prior in json.loads(bridge.read_text()).items():
+        if uid in recent and recent[uid]["sku"] == prior["sku"]:
+            recent[uid]["first"] = prior["first"]
+            recent[uid]["low"] = min(prior["low"], recent[uid]["low"])
+    # Substitute a full series only for models with a lot crossing the 24h cutoff.
+    replace = {v["sku"] for u,v in recent.items() if u in lots and v != lots[u]}
+    extra = summarize({u:v for u,v in recent.items() if u not in lots or v["sku"] in replace},saved,now)
+    result = {"extra":{sku:s["series"] for sku,s in extra.items()}, "replace":sorted(replace)}
+    if any(p.stat().st_size>3 for p in paths):
+        result["archive"] = tag
+    return result
+
 def publish(folder,now,fetch):
     lots = read_lots(folder,now)
     saved,attempts = sample(folder,now,lots,fetch)
     models = summarize(lots,saved,now)
     data = {"time":now.isoformat(),"models":models}
+    try:
+        data.update(periods(folder,now,saved,lots))
+    except (ValueError,TypeError,KeyError,OSError) as exc:
+        print("Longer chart windows unavailable",type(exc).__name__)
     (folder/"behavior.json").write_text(json.dumps(data,separators=(",",":"))+"\n")
     lines = ["# Sweetspot auction patterns", "",f"Updated {now:%Y-%m-%d %H:%M UTC}. Last 24 hours · {len(lots)} unique auctions · {len(models)} references.",
              "", "Each auction contributes its lowest observed ask once, after its scheduled end, confirmed close or 30 minutes without a sighting when no schedule exists. Short auctions and lower prices between scans can be missed. These are not sale prices.",

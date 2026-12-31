@@ -95,7 +95,8 @@ def history(now):
         files = sorted(HISTORY.glob("????-??-??.jsonl"))
     for file in files:
         if file.stem < cutoff.date().isoformat():
-            file.unlink()
+            if file.stem < (now-timedelta(days=60)).date().isoformat():
+                file.unlink()
             continue
         with file.open(encoding="utf-8") as lines:
             for line in lines:

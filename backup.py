@@ -96,7 +96,7 @@ def save(samples, now):
             tmp.write_text("".join(json.dumps(known[k], separators=(",",":")) + "\n" for k in sorted(known)))
             tmp.replace(f)
     for f in ARCHIVE.glob("google-????-??-??.jsonl"):
-        if f.stem[7:] < (now - timedelta(days=30)).date().isoformat():
+        if f.stem[7:] < (now - timedelta(days=60)).date().isoformat():
             f.unlink()
     return added
 

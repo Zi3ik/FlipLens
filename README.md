@@ -34,7 +34,7 @@ The 24-hour review joins the main and Google archives by auction ID. It uses the
 
 ## Storage and operation
 
-The latest 12 snapshots are in observations.json. Daily UTC files in history/ contain one JSON object per line. Calculations use a rolling 30-day window. Older days are pruned from the working tree, while earlier Git commits remain public.
+The latest 12 snapshots are in observations.json. Daily UTC files in history/ contain one JSON object per line. Raw daily files are retained for 60 days. Calculations use a rolling 30-day window. Watch charts offer rolling 24-hour, 7-day and 30-day views. The two longer views group observations into 24-hour intervals ending at report time. Missing intervals are left blank. Older days are pruned from the working tree, while earlier Git commits remain public.
 
 Use Python 3.11+ with no third-party packages. Run `python3 -m unittest` for offline checks or `python3 collect.py` from the repository root to sample prices. Disable the workflow in Actions to pause. Verify source permissions before commercial use. FlipLens never bids, reserves or purchases items.
 
@@ -44,4 +44,4 @@ The [Apps Script](google/Code.gs) samples the public watch category even when Ac
 
 Activation requires installing the script in a standalone Google Apps Script project, running `install` once and authorizing the timer and external requests. Deploy as a web app running as owner with anonymous read access only for this public feed. Place the resulting Apps Script /exec URL in `google/feed.txt`. Without that file the GitHub importer stays off. Use `pause` to remove this project's sampling trigger. Archive the web deployment to disable reads.
 
-When configured, GitHub imports the buffer at each successful scan. The report shows the backup's actual timing separately. Daily files named history/google-YYYY-MM-DD.jsonl retain unique backup timestamps for 30 days. Backup samples cover the first page only and stay separate from the broader main scan to avoid false disappearances. A delayed GitHub report can catch up only while the data remains in the buffer. Neither timer guarantees capture of every auction.
+When configured, GitHub imports the buffer at each successful scan. The report shows the backup's actual timing separately. Daily files named history/google-YYYY-MM-DD.jsonl retain unique backup timestamps for 60 days. Backup samples cover the first page only and stay separate from the broader main scan to avoid false disappearances. A delayed GitHub report can catch up only while the data remains in the buffer. Neither timer guarantees capture of every auction.
