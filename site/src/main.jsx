@@ -349,7 +349,7 @@ function App(){
  <section className="hero text-center">
  <h1>Your edge at auction<span>.</span></h1>
  <p>Follow estimated prices by the second and check past bids.<br className="hidden sm:block"/> Tap the bookmark to keep it at the top while tracked.</p>
- <div className="flex justify-center gap-3 flex-wrap items-center"><button onClick={()=>go('scan',null,true)} className="white primary"><Radar size={18}/>Browse auctions</button><button className="secondary glass" onClick={()=>show('https://sweetspot.auction/de/categories/watches')}><span className="signal"/>Live view</button><a className="secondary glass" href="./resale.html">Resale prices ↗</a></div>
+ <div className="flex justify-center gap-3 flex-wrap items-center"><button onClick={()=>go('scan',null,true)} className="white primary"><Radar size={18}/>Browse auctions</button><button className="secondary glass" onClick={()=>show('https://sweetspot.auction/de/categories/watches')}><span className="signal"/>Live view</button><a className="secondary glass" href="./resale.html">Resale prices ↗</a><a className="secondary glass" href="./league.html">Strategy Lab ↗</a></div>
  </section>
  <div className={'frame '+(view==='detail'&&lot.photos?.length?'expanded':'')} ref={box} id="palette"><section className="glass palette">
  {['scan','saved'].includes(view)&&<div className="modes">
