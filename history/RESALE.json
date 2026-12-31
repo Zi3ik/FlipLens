@@ -164,7 +164,7 @@
       "break_even": 118.45,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 16,
+      "affordable": 17,
       "reason": "Daily rotation",
       "brand": "Fossil",
       "model": "Carraway 30mm Drei-Zeiger Braunes Lederarmband Uhr Braun",
@@ -205,5 +205,5 @@
     }
   ],
   "eligible": 833,
-  "targetLots": 893
+  "targetLots": 894
 }
