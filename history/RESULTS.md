@@ -40,7 +40,7 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 | NJ0151-88L | 4 | 182.50 | — | 176.27 | -37.32 |
 | RA-AA0C01B39B | 1 | — | — | 126.24 | — |
 | RA-AC0F04S30B | 1 | — | — | 153.36 | — |
-| T075.220.11.106.00 | 1 | — | — | 711.45 | — |
+| T075.220.11.106.00 | 1 | — | — | 659.15 | — |
 
 ## Individual final bids
 
