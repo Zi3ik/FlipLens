@@ -13,7 +13,7 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 | 1514117 | 1 | — | 319.20 | 147.73 | — |
 | 80120-3NM-NIN | 1 | — | — | 639.77 | — |
 | 80128-3BUM-BUIO | 1 | — | — | 836.80 | — |
-| A17376211L2S1 | 5 | 3000.00 | — | 3270.83 | -708.83 |
+| A17376211L2S1 | 5 | 3000.00 | — | 3001.73 | -439.73 |
 | A17376A31L1S1 | 2 | — | — | 3120.22 | — |
 | A24315101B1A1 | 2 | — | — | 4185.32 | — |
 | AB0147101B1X1 | 2 | — | — | 3939.78 | — |
@@ -22,7 +22,7 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 | AI2008-50050-300-0 | 4 | 177.50 | — | 208.13 | -73.48 |
 | AI2008-68YZ8-800-0 | 8 | 211.00 | — | 243.39 | -79.93 |
 | AI2008-70070-300-0 | 15 | 205.00 | 600.00 | 179.29 | -20.99 |
-| AI2008-AAAA1-3A0-0 | 5 | 220.00 | 720.00 | 228.19 | -56.99 |
+| AI2008-AAAA1-3A0-0 | 5 | 220.00 | 720.00 | 226.76 | -55.56 |
 | AI2008-CCCC1-3A0-0 | 6 | 183.00 | 720.00 | 277.43 | -138.05 |
 | AI2008-EEEE1-3A0-0 | 6 | 186.50 | 720.00 | 278.20 | -135.81 |
 | AI2008-FFFF1-3A0-0 | 6 | 155.00 | 720.00 | 248.86 | -133.56 |
@@ -32,7 +32,7 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 | AR60086 | 2 | — | — | 192.10 | — |
 | AR60087 | 6 | 110.00 | 449.00 | 182.01 | -105.41 |
 | AR60088 | 3 | 109.00 | 350.22 | 190.28 | -114.54 |
-| AR60090 | 3 | 110.00 | — | 181.78 | -105.18 |
+| AR60090 | 3 | 110.00 | — | 188.91 | -112.31 |
 | AR60092 | 4 | 143.50 | — | 158.14 | -52.73 |
 | C034-455-16-087-01 | 1 | — | — | 174.13 | — |
 | M001-431-11-031-92 | 3 | 380.00 | — | 435.52 | -126.72 |
@@ -47,9 +47,9 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 
 ## Where the spread disappears
 
-Of 2331 matched auction IDs across 20 references, 6 had a positive spread before costs, 0 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
+Of 2336 matched auction IDs across 20 references, 6 had a positive spread before costs, 0 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
 
-Of 31193 asks at or below €182, 12 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
+Of 31204 asks at or below €182, 11 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
 
 [Per-reference figures in cents](economics.json)
 
