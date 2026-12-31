@@ -4,6 +4,7 @@ from datetime import datetime, timedelta
 from statistics import median
 import json
 import behavior
+import adaptive
 
 HOUR = 3600
 DAY = HOUR * 24
@@ -30,15 +31,18 @@ def profit(ask, sale):
     return (sale*86+50)//100-1800-ask
 
 
-def resolve(state, t, rows, fresh, bids):
+def resolve(state, t, rows, fresh, bids, archive=False, scanned=None):
     prices = defaultdict(list)
     for row in rows:
         prices[row["sku"]].append((row["auction"],round(row["price"]*100)))
     events, pending = [], []
     for trial in state["pending"]:
-        age = t-trial["t"]
+        age = (scanned if scanned is not None else t)-trial["t"]
         if rows and 0 < age <= HOUR:
             trial["checks"] |= 1 << ((age-1)//300)
+            alternatives = [p for u,p in prices[trial["sku"]] if u!=trial["id"] and p>0]
+            if alternatives:
+                trial.setdefault("next",min(alternatives))
             for uid,price in prices[trial["sku"]]:
                 if uid != trial["id"] and 0 < price < trial["best"]:
                     trial["best"] = price
@@ -57,7 +61,8 @@ def resolve(state, t, rows, fresh, bids):
             state["cheaper"] += outcome
             state["squared"] += (trial["prob"]-outcome)**2
             state["baseline"] += (trial["base"]-outcome)**2
-        events.append(dict(event="review",t=t,id=trial["id"],cheaper=outcome,
+        gain = adaptive.learn(state["adaptive"],trial,outcome,archive)
+        events.append(dict(event="review",advantage=gain,nextAsk=trial.get("next"),t=t,id=trial["id"],cheaper=outcome,
                            checks=trial["checks"].bit_count(),best=trial["best"]))
     state["pending"] = pending
     positions = []
@@ -83,12 +88,15 @@ def resolve(state, t, rows, fresh, bids):
     return events
 
 
-def step(state, t, rows, retail, fresh, bids, past):
+def step(state, t, rows, retail, fresh, bids, past, archive=False, scanned=None):
     # Score frozen probabilities first. Multiple lots of one model in the same
     # scan share one decision, using the lowest currently visible ask.
     if t <= state["last"]:
         return [], []
-    events = resolve(state,t,rows,fresh,bids)
+    a = state.setdefault("adaptive",adaptive.new())
+    events = resolve(state,t,rows,fresh,bids,archive,scanned)
+    if not archive:
+        adaptive.update(a,t)
     state["last"] = t
     watching = {x["sku"] for x in state["pending"]}
     held = {x["sku"] for x in state["positions"]}
@@ -115,10 +123,6 @@ def step(state, t, rows, retail, fresh, bids, past):
             base = (state["cheaper"]+1)/(state["scored"]+2)
             prob = (hits+4*base)/(n+4)
             record.update(group=group,prob=round(prob,5),base=round(base,5),samples=n)
-            if sku not in watching:
-                state["pending"].append(dict(t=t,id=uid,sku=sku,ask=ask,group=group,
-                    prob=record["prob"],base=record["base"],checks=0,best=ask))
-                record["trial"] = True
             if sku in held:
                 action, reason = "Hold", "Already in virtual inventory"
             elif net < max(1500,ask*.10):
@@ -131,6 +135,21 @@ def step(state, t, rows, retail, fresh, bids, past):
                 action, reason = "Wait", "Learning · outside lowest quarter"
             else:
                 action, reason = "Paper buy", "Below price ceiling and clears costs"
+            x = adaptive.features(t,row,record,lows)
+            old = (net>=max(1500,ask*.10) and ask<=mid
+                   and (prob<.55 if n>=10 else pct<=.25))
+            adaptive.suggest(a,x,record,old)
+            if sku not in watching:
+                trial = dict(t=t,id=uid,sku=sku,ask=ask,group=group,
+                             prob=record["prob"],base=record["base"],checks=0,best=ask,x=x,net=net)
+                for k in ("buy","old","forecast","version"):
+                    if k in record:
+                        trial[k]=record[k]
+                state["pending"].append(trial)
+                record["trial"] = True
+            if record.get("mode")=="Adaptive" and sku not in held:
+                action = "Paper buy" if record["buy"] else "Wait"
+                reason = "Learned rule favors entry" if record["buy"] else "Learned rule favors waiting"
             record.update(action=action,reason=reason)
             if action=="Paper buy":
                 state["positions"].append(record.copy())
@@ -141,7 +160,7 @@ def step(state, t, rows, retail, fresh, bids, past):
     return sorted(picks,key=lambda r:(r["action"]!="Paper buy",-r["estimate"])),events
 
 
-def publish(folder, now, rows, candidates, fresh, medians, closed):
+def publish(folder, now, rows, candidates, fresh, medians, closed, scanned=None):
     root = folder/"paper"
     root.mkdir(exist_ok=True)
     file = root/"state.json"
@@ -149,6 +168,8 @@ def publish(folder, now, rows, candidates, fresh, medians, closed):
     state = json.loads(file.read_text()) if file.exists() else initial(t)
     if t <= state["last"]:
         return
+    if "adaptive" not in state:
+        state["adaptive"] = adaptive.bootstrap(folder,state["start"],initial,step)
     active = [r for r in rows if (r.get("endMs") or 0)>t*1000 and r["auction"] not in closed]
     current = {r["auction"] for r in rows}
     past = defaultdict(list)
@@ -157,9 +178,9 @@ def publish(folder, now, rows, candidates, fresh, medians, closed):
             past[l["sku"]].append(l["low"])
     def cents(values):
         return {k:round(v*100) for k,v in values.items() if v>0}
-    picks, events = step(state,t,active,cents(candidates),fresh,cents(medians),past)
-    report = {k:v for k,v in state.items() if k not in ("pending","positions")}
-    report.update(pending=len(state["pending"]),positions=state["positions"][::-1],
+    picks, events = step(state,t,active,cents(candidates),fresh,cents(medians),past,scanned=int((scanned or now).timestamp()))
+    report = {k:v for k,v in state.items() if k not in ("pending","positions","adaptive")}
+    report.update(learning=adaptive.summary(state["adaptive"]),pending=len(state["pending"]),positions=state["positions"][::-1],
                   active=len(active),picks=picks,models=len({x["sku"] for x in active}))
     journal = root/(now.date().isoformat()+".jsonl")
     with journal.open("a") as out:

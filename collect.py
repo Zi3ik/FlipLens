@@ -514,7 +514,7 @@ def collect():
         print("Auction analysis skipped",type(exc).__name__)
         md[5:5] = ["","Auction pattern update unavailable."]
     try:
-        paper.publish(HISTORY, datetime.now(timezone.utc), rows, candidates, shops, bid_medians, closed)
+        paper.publish(HISTORY, datetime.now(timezone.utc), rows, candidates, shops, bid_medians, closed, scanned=now)
     except (ValueError,TypeError,KeyError,OSError,ArithmeticError) as exc:
         print("Paper simulation skipped",type(exc).__name__)
         md[5:5] = ["","Paper simulation unavailable."]
