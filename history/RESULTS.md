@@ -1,6 +1,6 @@
 # Auction results · Catawiki
 
-112 reported final bids · 31 exact references · Last review 2026-12-30 UTC
+115 reported final bids · 34 exact references · Last review 2026-12-31 UTC
 
 The linked lots were marked sold. Dates of sale, condition, box, papers and delivery were not standardized. The check date is when this sample was reviewed. It is not a sale date. Bids exclude buyer fees and do not establish settlement or seller payout.
 
@@ -10,6 +10,9 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 
 | Reference | Bids | Median € | Shop € | Lowest ask € | Net scenario € |
 |---|---:|---:|---:|---:|---:|
+| 1514117 | 1 | — | 319.20 | 147.73 | — |
+| 80120-3NM-NIN | 1 | — | — | 639.77 | — |
+| 80128-3BUM-BUIO | 1 | — | — | 836.80 | — |
 | A17376211L2S1 | 5 | 3000.00 | — | 3107.16 | -545.16 |
 | A17376A31L1S1 | 2 | — | — | 3120.22 | — |
 | A24315101B1A1 | 2 | — | — | 4185.32 | — |
@@ -46,6 +49,9 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 
 Condition and accessories are seller descriptions where available. Missing details are unknown. Shipping is excluded. Separate lots can share a seller.
 
+- **1514117** · [€101](https://www.catawiki.com/en/l/104198407-boss-no-reserve-price-boss-1514117-candor-automatic-41-mm-men-2020)
+- **80120-3NM-NIN** · [€607](https://www.catawiki.com/en/l/108740173)
+- **80128-3BUM-BUIO** · [€850](https://www.catawiki.com/es/l/105326902-edox-hydro-sub-80128-3bum-buio-hombre-posterior-a-2020)
 - **A17376211L2S1** · [€2850](https://www.catawiki.com/en/l/106878753) · [€2975](https://www.catawiki.com/en/l/106854647-breitling-superocean-automatic-44-turquoise-no-reserve-price-a17376211l2s1-men-2025) · [€3000](https://www.catawiki.com/en/l/104356812-breitling-superocean-automatic-44-tiffany-dial-a17376211l2s1-men-2020) · [€3050](https://www.catawiki.com/en/l/104546476-breitling-superocean-automatic-44-turquoise-no-reserve-price-a17376211l2s1-men-2020) · [€3050](https://www.catawiki.com/en/l/107579860-breitling-superocean-automatic-44-turquoise-a17376211l2s1-men-2025)
 - **A17376A31L1S1** · [€2636](https://www.catawiki.com/en/l/104547147-breitling-superocean-automatic-44-no-reserve-price-a17376a31l1s1-men-2020) · [€2961](https://www.catawiki.com/de/l/108223761-breitling-superocean-44-green-dial-a17376a31l1s1-herren-2022)
 - **A24315101B1A1** · [€3750](https://www.catawiki.com/en/l/107628551-breitling-avenger-chronograph-gmt-45-a24315101b1a1-men-2025) · [€3950](https://www.catawiki.com/en/l/107610376-breitling-avenger-chronograph-gmt-45-a24315101b1a1-men-2025)
