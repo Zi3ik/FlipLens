@@ -77,7 +77,7 @@
       "break_even": 114.88,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 83,
+      "affordable": 82,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -94,7 +94,7 @@
       "break_even": 85.42,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 146,
+      "affordable": 145,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -128,7 +128,7 @@
       "break_even": 90.2,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 136,
+      "affordable": 137,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -196,7 +196,7 @@
       "break_even": 72.81,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 24,
+      "affordable": 23,
       "reason": "Daily rotation",
       "brand": "Ice-Watch",
       "model": "ICE Power Sunset Violet Night Pink",
@@ -204,6 +204,6 @@
       "collection_query": "\"Ice-Watch\" ICE Power Sunset Violet Night Pink"
     }
   ],
-  "eligible": 833,
-  "targetLots": 896
+  "eligible": 834,
+  "targetLots": 894
 }
