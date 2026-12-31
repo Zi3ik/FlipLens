@@ -1,10 +1,10 @@
 # FlipLens · 24-hour price review
 
-Through 31 Dec 2026 10:15 UTC · [Current report](../MARKET.md)
+Through 31 Dec 2026 10:20 UTC · [Current report](../MARKET.md)
 
-**49453 unique auctions** · 32374 seen only by Google · 10350 with a retail reference
+**49694 unique auctions** · 32536 seen only by Google · 10397 with a retail reference
 
-[Catawiki results](RESULTS.md) · 112 historical final bids · 19 models with 3+ usable results · 0 positive scenarios among 1628 comparable auctions
+[Catawiki results](RESULTS.md) · 112 historical final bids · 19 models with 3+ usable results · 0 positive scenarios among 1632 comparable auctions
 
 Each auction is counted once at its lowest observed ask. Prices may have changed before checkout. These are hypothetical results using the latest available shop quotes, including cached offers up to seven days old. The quote may postdate the auction. There is no evidence here of a purchase or resale.
 
@@ -12,13 +12,13 @@ The scenarios deduct a 14% selling fee and €18 total costs. They exclude taxes
 
 | Resale price as % of shop | Positive scenarios | Median surplus € | Best surplus € |
 |---|---:|---:|---:|
-| 70% | 688 of 10350 | -48.43 | 252.26 |
-| 80% | 1702 of 10350 | -33.96 | 322.78 |
-| 90% | 3142 of 10350 | -20.67 | 393.30 |
+| 70% | 691 of 10397 | -48.46 | 252.26 |
+| 80% | 1710 of 10397 | -33.96 | 322.78 |
+| 90% | 3155 of 10397 | -20.69 | 393.30 |
 
 ## Lower-price check
 
-**1583 of 10350** remain positive at 80% of the lowest retail quote observed in the last seven days. Median surplus **€-35.85**.
+**1591 of 10397** remain positive at 80% of the lowest retail quote observed in the last seven days. Median surplus **€-35.86**.
 
 This sensitivity check includes older offers and the dated [German reference snapshot](../reference.json) while in range. Those prices may no longer be available. A single observed price gives no independent confirmation.
 
@@ -66,6 +66,7 @@ This sensitivity check includes older offers and the dated [German reference sna
 | [AI2008-FFFF1-3A0-0](https://sweetspot.auction/de/auctions/01a2cafe-a033-7de3-b7b0-fe6ae272715c) | 302.73 | 720.00 | 174.63 | 720.00 | 174.63 | 157.00 | -185.71 | 31 Dec 07:35 | Google |
 | [C034-654-16-087-01](https://sweetspot.auction/de/auctions/01a2c95b-cb1f-7543-8806-346dd8352544) | 313.30 | 735.00 | 174.38 | 735.00 | 174.38 | — | — | 30 Dec 23:58 | Google |
 | [AI2008-CCCC1-3A0-0](https://sweetspot.auction/de/auctions/01a2c6b8-8344-7743-9ad6-1fd6b25a40df) | 303.62 | 720.00 | 173.74 | 720.00 | 173.74 | 183.00 | -164.24 | 30 Dec 11:40 | GitHub |
+| [C034-654-16-087-01](https://sweetspot.auction/de/auctions/01a2cb95-4388-7dc3-b140-a39a4b774eb4) | 314.74 | 735.00 | 172.94 | 735.00 | 172.94 | — | — | 31 Dec 10:20 | Google |
 | [C034-453-36-057-02](https://sweetspot.auction/de/auctions/01a2ca53-c9e1-7001-b241-c24b6da7191d) | 375.17 | 820.00 | 170.99 | 820.00 | 170.99 | — | — | 31 Dec 04:28 | Google |
 | [AI2008-CCCC1-3A0-0](https://sweetspot.auction/de/auctions/01a2cabf-2232-74b3-af55-550cfe85702e) | 307.17 | 720.00 | 170.19 | 720.00 | 170.19 | 183.00 | -167.79 | 31 Dec 06:25 | GitHub + Google |
 | [C034-654-16-087-01](https://sweetspot.auction/de/auctions/01a2c8a0-28cc-7882-9bcf-fa4e5b67b9b7) | 318.11 | 735.00 | 169.57 | 735.00 | 169.57 | — | — | 30 Dec 20:33 | Google |
@@ -75,4 +76,3 @@ This sensitivity check includes older offers and the dated [German reference sna
 | [C034-453-36-057-02](https://sweetspot.auction/de/auctions/01a2cade-ffd9-7861-9454-91e40394b0b0) | 382.15 | 820.00 | 164.01 | 820.00 | 164.01 | — | — | 31 Dec 07:00 | Google |
 | [AI2008-FFFF1-3A0-0](https://sweetspot.auction/de/auctions/01a2ca3a-c619-7c51-a219-ab273cd62d64) | 316.04 | 720.00 | 161.32 | 720.00 | 161.32 | 157.00 | -199.02 | 31 Dec 04:01 | GitHub + Google |
 | [C034-453-36-057-02](https://sweetspot.auction/de/auctions/01a2c7ea-51fb-70f0-8232-41f0326571ca) | 385.24 | 820.00 | 160.92 | 820.00 | 160.92 | — | — | 30 Dec 17:13 | Google |
-| [C034-453-36-057-02](https://sweetspot.auction/de/auctions/01a2ca84-68d5-7d51-a444-f00cc3b785c1) | 386.79 | 820.00 | 159.37 | 820.00 | 159.37 | — | — | 31 Dec 05:21 | Google |
