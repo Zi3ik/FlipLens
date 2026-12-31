@@ -3,6 +3,7 @@
 <title>Resale prices · FlipLens</title>
 <style>
 *{box-sizing:border-box}body{margin:0 auto;padding:24px 18px 70px;max-width:980px;background:#090a0d;color:#fafafa;font:15px/1.5 system-ui,sans-serif;color-scheme:dark}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}nav,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}nav{margin-bottom:40px}nav a:first-child{font-size:19px;font-weight:700}em{color:#ff6969;font-style:normal}h1{font-size:clamp(34px,6vw,54px);line-height:1.1;letter-spacing:-.05em;margin:10px 0}h2{font-size:18px;margin:0;overflow-wrap:anywhere}p,small,summary,nav a:last-child{color:#b0b4bf}small{font-size:13px}p{margin:6px 0 16px}.box,article{background:#141519;border:1px solid #292b32;border-radius:20px;padding:20px;margin-top:12px}.box{display:grid;grid-template-columns:1.3fr 1fr 1fr;align-items:end;gap:16px;margin:24px 0 10px}label,.tag{font-size:13px;color:#c0c3cc;display:block}input,select,button{font:inherit;background:#0b0c10;border:1px solid #363840;border-radius:10px;color:white;padding:11px;width:100%;margin-top:5px;font-size:16px}button{width:auto;cursor:pointer}output{color:#90e8c1;font-size:24px;display:block;line-height:48px;font-weight:600}.price{font:600 16px ui-monospace,monospace}.tag{margin:12px 0 4px}summary{cursor:pointer;padding:12px 0 0}.lot{border-top:1px solid #292b32;margin-top:10px;padding-top:10px}.lot a{color:#ff9595}.good{color:#90e8c1}.loss{color:#ff8585}#status{margin-top:24px}#status:empty{display:none}#list{font-variant-numeric:tabular-nums} @media(max-width:600px){.box{grid-template-columns:1fr 1fr;padding:16px}.box label:first-child{grid-column:span 2}article{padding:16px}nav{margin-bottom:28px}.row{gap:6px}}
+.box2{border:1px solid #34383f;background:#111418;margin-top:18px;border-radius:16px;padding:15px}.box2 summary{color:#a7e8cd;font-weight:600;padding:0}.box2 small{display:block;margin-top:10px}.box2 a{overflow-wrap:anywhere}
 </style></head>
 <body><nav><a href="./">← FlipLens<em>.</em></a><a href="https://github.com/Zi3ik/FlipLens/blob/main/history/RESULTS.md">Full report ↗</a></nav>
 <h1>Resale prices<em>.</em></h1>
@@ -11,13 +12,30 @@
 <label>Your cost (€)<input id="cost" type="number" inputmode="decimal" min="0" max="999999" step=".01" value="130"></label>
 <div><small>Break-even</small><output id="target"></output></div></div>
 <small>Assumes a 14% selling fee and €18 in costs. Before tax and labour. Change €130 to your own purchase price.</small>
-<div class="row"><label>Source<select id="source"><option value="">All sources</option><option>Catawiki</option><option>eBay</option><option>Tempus Europa</option></select></label><button id="refresh">Refresh ↻</button></div>
+<div class="row"><label>Source<select id="source"><option value="">All sources</option><option>Catawiki</option><option>eBay</option><option>Tempus Europa</option><option>Ricardo</option></select></label><button id="refresh">Refresh ↻</button></div>
+<details id="tracking" class="box2"><summary id="summary">Auction tracking</summary><div id="auctions"></div></details>
 <p id="status" role="status">Loading sales…</p>
 <small id="stamp"></small>
 <div id="list"></div>
 <p>Final bids and sold labels do not prove settlement. Catawiki medians use at least three distinct bids checked within 30 days. Check dates are not sale dates. Tempus Europa archives Catawiki lots. Condition, shipping and accessories can vary.</p>
 <script>
 const by=id=>document.getElementById(id), euro=n=>(n/100).toLocaleString('en-IE',{style:'currency',currency:'EUR'}), base='https://raw.githubusercontent.com/Zi3ik/FlipLens/main/'
+const money=(source,n)=>source==='Ricardo'?'CHF '+(n/100).toFixed(2):euro(n)
+function watch(d){
+ const lots=Object.entries(d.watching||{}),area=by('auctions')
+ area.replaceChildren()
+ by('summary').textContent=lots.length+' awaiting results · '+d.followed+' tracked to close'
+ el(area,'small','Open at last observation. Initial bids are not sales. '+d.unresolved+' unresolved after 14 days.')
+ for(const [id,r] of lots){
+  const line=el(area,'div','','row lot')
+  const a=el(line,'a',r.sku+' · #'+id+' ↗')
+  a.href='https://www.catawiki.com/en/l/'+id;a.target='_blank';a.rel='noopener noreferrer'
+  el(line,'small',(r.initialBid?'First bid seen '+euro(r.initialBid)+' · ':'')+'Since '+new Date(r.first*1000).toISOString().slice(0,10))
+ }
+ const check=d.checks?.Catawiki
+ if(check)el(area,'small',['403','401'].includes(check.status)?'Direct feed unavailable. Tracking relies on daily public searches.':'Latest direct check · '+new Date(check.at*1000).toLocaleString('en-GB',{timeZone:'Europe/Vienna'})+' Vienna · '+check.status)
+ el(area,'small','Ricardo amounts stay in CHF. Only eligible Catawiki bids enter the EUR calculation.')
+}
 let data,rows=[],updated=''
 function el(parent,tag,value,cls=''){
  const e=document.createElement(tag);e.className=cls;e.textContent=value;parent.append(e);return e
@@ -36,7 +54,7 @@ function draw(){
   total+=shown.length;count++
   const card=el(list,'article','');card.dataset.sku=sku
   const head=el(card,'div','','row');el(head,'h2',sku)
-  const bids=shown.filter(x=>x.source==='Catawiki').map(x=>x.cents).sort((a,b)=>a-b)
+  const bids=shown.filter(x=>x.source==='Catawiki'&&!x.tracked).map(x=>x.cents).sort((a,b)=>a-b)
   if(bids.length>=3){
    const half=bids.length/2,mid=(bids[Math.floor(half)]+bids[Math.ceil(half)-1])/2
    el(head,'span','Median '+euro(mid),'price')
@@ -44,15 +62,15 @@ function draw(){
   }else if(bids.length)el(head,'small','Too few bids for a median')
   for(const name of new Set(shown.map(x=>x.source))){
    const values=shown.filter(x=>x.source===name).map(x=>x.cents)
-   el(card,'div',name+' · '+values.length+'  ·  '+euro(Math.min(...values))+(values.length>1?' – '+euro(Math.max(...values)):''),'tag')
+   el(card,'div',name+' · '+values.length+'  ·  '+money(name,Math.min(...values))+(values.length>1?' – '+money(name,Math.max(...values)):''),'tag')
   }
   const details=el(card,'details','');details.open=open.has(sku)||!!q&&q===sku
   el(details,'summary','View '+shown.length+' source record'+(shown.length===1?'':'s'))
   for(const x of shown){
    const line=el(details,'div','','lot'),row=el(line,'div','','row')
    const a=el(row,'a',x.source+' ↗');a.href=x.url;a.target='_blank';a.rel='noopener noreferrer'
-   el(row,'strong',euro(x.cents))
-   el(line,'small',[x.date?(x.dateInferred?'Approx. ':'Sold ')+x.date:'Checked '+x.checked,x.condition,x.buyerFee===null?'Includes unknown buyer fee':''].filter(Boolean).join(' · '))
+   el(row,'strong',money(x.source,x.cents))
+   el(line,'small',[x.date?(x.dateInferred?'Approx. ':'Sold ')+x.date:(x.source==='Ricardo'?'Sale date unknown · ':'')+'Checked '+x.checked,x.condition||'Condition unknown',x.kit&&x.kit!=='Unknown'?x.kit:(/box|paper|packaging/i.test(x.condition||'')?'':'Box and papers unknown'),x.buyerFee===null?'Includes unknown buyer fee':''].filter(Boolean).join(' · '))
   }
  }
  by('status').textContent=count?count+' references · '+total+' records':'No matching sales. Try another reference or source.'
@@ -61,14 +79,14 @@ function draw(){
 async function load(){
  by('refresh').disabled=true;by('status').textContent='Loading sales…'
  try{
-  const res=await fetch(base+'history/paper.json',{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(20000)})
+  const res=await fetch(base+'history/marketplace.json',{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(20000)})
   if(!res.ok)throw Error()
   const d=await res.json(),groups=new Map()
   for(const [name,items] of Object.entries(d.evidence))groups.set(name,items.map(x=>({...x,source:'Catawiki',cents:Math.round(x.eur*100)})))
   for(const [name,items] of Object.entries(d.research))groups.set(name,[...(groups.get(name)||[]),...items])
   rows=[...groups].sort(([a],[b])=>a.localeCompare(b))
   updated='Snapshot · '+new Date(d.last*1000).toLocaleString('en-GB',{timeZone:'Europe/Vienna'})+' Vienna'
-  data=d;draw()
+  watch(d);data=d;draw()
  }catch{by('status').textContent=data?'Refresh failed. Showing previous snapshot.':'Sales unavailable. Retry or open the full report.'}
  finally{by('refresh').disabled=false}
 }
