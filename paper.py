@@ -5,6 +5,7 @@ from statistics import median
 import json
 import behavior
 import adaptive
+import funnel
 
 HOUR = 3600
 DAY = HOUR * 24
@@ -240,8 +241,10 @@ def publish(folder, now, rows, candidates, fresh, medians, closed, scanned=None,
     def cents(values):
         return {k:round(v*100) for k,v in values.items() if v>0}
     picks, events = step(state,t,active,cents(candidates),fresh,cents(medians),past,scanned=int((scanned or now).timestamp()))
+    stats = funnel.update(state,root,events,picks,active,candidates,medians,folder)
     report = {k:v for k,v in state.items() if k not in ("pending","positions","adaptive")}
     evidence=evidence or {}
+    report["accountStats"]=stats
     report["evidence"]=evidence
     report["research"]=research or {}
     report["coverage"]={"bids":sum(map(len,evidence.values())),"models":len(evidence),

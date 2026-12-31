@@ -531,6 +531,10 @@ def collect():
     try:
         paper.publish(HISTORY, datetime.now(timezone.utc), rows, candidates, shops, bid_medians, closed, scanned=now,evidence=evidence,
                       research=results.research(now))
+        summary=json.loads((HISTORY/"paper.json").read_text())
+        stats=summary.get("accountStats")
+        if stats:
+            md[5:5]=["",f"Paper account · {stats['decisions']} decisions since funding · {stats['both']} within budget with 3+ bids · {summary['wallet']['buys']} simulated entries"]
     except (ValueError,TypeError,KeyError,OSError,ArithmeticError) as exc:
         print("Paper simulation skipped",type(exc).__name__)
         md[5:5] = ["","Paper simulation unavailable."]
