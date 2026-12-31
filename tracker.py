@@ -155,7 +155,17 @@ def export(folder,now):
             extras.setdefault(r["sku"],[]).append(dict(r,source="Catawiki",
                 url="https://www.catawiki.com/en/l/"+uid,tracked=True,
                 cents=r["amount"],condition="Observed final bid, research only"))
+            seen.add(uid)
+    for r in db.get("cards",[]):
+        m=LINK.fullmatch(r["url"])
+        if m and m[1] not in seen and type(r["eur"])==int and 0<r["eur"]<100000 and re.fullmatch(r"[A-Z0-9.-]{5,48}",r["sku"]):
+            seen.add(m[1])
+            extras.setdefault(r["sku"],[]).append(dict(r,source="Catawiki Sold",cents=r["eur"]*100,
+                tracked=True,condition="Sold label only, no explicit final bid"))
     data=dict(evidence=evidence,research=extras,last=int(now.timestamp()),
               watching=state["watching"],unresolved=len(state.get("unresolved",{})),
               checks=state.get("checks",{}),followed=sum(bool(r.get("first")) for r in state["sales"].values()))
+    audit=folder/"economics.json"
+    if audit.exists():
+        data["audit"]=json.loads(audit.read_text())
     (folder/"marketplace.json").write_text(json.dumps(data,sort_keys=True,separators=(",",":"))+"\n")

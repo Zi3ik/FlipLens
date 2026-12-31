@@ -66,6 +66,11 @@
         "url": "https://www.catawiki.com/en/l/104941766-maurice-lacroix-aikon-tide-pink-edition-diamonds-no-reserve-price-ai2008-ffff1-3a0-0-unisex-2020",
         "eur": 123,
         "checked": "2026-12-30"
+      },
+      {
+        "url": "https://www.catawiki.com/fr/l/104235845-maurice-lacroix-aikon-tide-sans-prix-de-reserve-ai2008-ffff1-3a0-0-unisexe-2020-et-apres",
+        "eur": 110,
+        "checked": "2026-12-31"
       }
     ],
     "AI2008-AAAA1-3A0-0": [
@@ -89,6 +94,11 @@
         "eur": 120,
         "condition": "Seller rated 9/10",
         "checked": "2026-12-30"
+      },
+      {
+        "url": "https://www.catawiki.com/it/l/104781754-maurice-lacroix-aikon-tide-senza-prezzo-di-riserva-ai2008-aaaa1-3a0-0-unisex-2020",
+        "eur": 281,
+        "checked": "2026-12-31"
       }
     ],
     "AR60092": [
@@ -135,6 +145,11 @@
         "url": "https://www.catawiki.com/fr/l/104629624-maurice-lacroix-aikon-tide-pink-grey-camo-limited-edition-sans-prix-de-reserve-ai2008-2992z-000-0-homme-2020-et-apres",
         "eur": 161,
         "checked": "2026-12-30"
+      },
+      {
+        "url": "https://www.catawiki.com/en/l/102877472",
+        "eur": 242,
+        "checked": "2026-12-31"
       }
     ],
     "AI2008-68YZ8-800-0": [
@@ -267,6 +282,16 @@
         "url": "https://www.catawiki.com/ja/l/106081109-maurice-lacroix-aikon-tide-no-reserve-price-ai2008-70070-300-0-men",
         "eur": 240,
         "checked": "2026-12-30"
+      },
+      {
+        "url": "https://www.catawiki.com/en/l/103277839-maurice-lacroix-aikon-tide-green-edition-no-reserve-price-ai2008-70070-300-0-men-2020",
+        "eur": 220,
+        "checked": "2026-12-31"
+      },
+      {
+        "url": "https://www.catawiki.com/en/l/104047984-maurice-lacroix-aikon-tide-no-reserve-price-ai2008-70070-300-0-unisex-2020",
+        "eur": 177,
+        "checked": "2026-12-31"
       }
     ],
     "AI2008-EEEE1-3A0-0": [
@@ -1033,6 +1058,104 @@
       "date": "2026-03-01",
       "condition": "Tried on once",
       "kit": "Original packaging"
+    }
+  ],
+  "cards": [
+    {
+      "sku": "NJ0151-88L",
+      "url": "https://www.catawiki.com/en/l/107381025-citizen-automatic-tsuyosa-textured-blue-no-reserve-price-nj0151-88l-men-2020-2025",
+      "eur": 181,
+      "checked": "2026-12-31"
+    },
+    {
+      "sku": "AR60087",
+      "url": "https://www.catawiki.com/en/l/107164651-emporio-armani-sea-explorer-automatic-no-reserve-price-ar60087-men-2020-2025",
+      "eur": 114,
+      "checked": "2026-12-31"
+    },
+    {
+      "sku": "AR60087",
+      "url": "https://www.catawiki.com/en/l/108879317-emporio-armani-sea-explorer-automatic-no-reserve-price-ar60087-men-2020-2025",
+      "eur": 125,
+      "checked": "2026-12-31"
+    },
+    {
+      "sku": "AR60007",
+      "url": "https://www.catawiki.com/en/l/109320186-emporio-armani-meccanico-no-reserve-price-ar60007-men-2020-2025",
+      "eur": 100,
+      "checked": "2026-12-31"
+    },
+    {
+      "sku": "AR60007",
+      "url": "https://www.catawiki.com/en/l/109204134-emporio-armani-meccanico-no-reserve-price-ar60007-men-2020-2025",
+      "eur": 160,
+      "checked": "2026-12-31"
+    },
+    {
+      "sku": "AR60007",
+      "url": "https://www.catawiki.com/en/l/108312669-emporio-armani-no-reserve-price-ar60007-men-2010-2020",
+      "eur": 130,
+      "checked": "2026-12-31"
+    },
+    {
+      "sku": "AR60007",
+      "url": "https://www.catawiki.com/en/l/109292824-emporio-armani-meccanico-no-reserve-price-ar60007-men-2020-2025",
+      "eur": 145,
+      "checked": "2026-12-31"
+    },
+    {
+      "sku": "AR60086",
+      "url": "https://www.catawiki.com/en/l/109289332-emporio-armani-explorer-no-reserve-price-ar60086-men-2020-2025",
+      "eur": 103,
+      "checked": "2026-12-31"
+    },
+    {
+      "sku": "AR60086",
+      "url": "https://www.catawiki.com/en/l/107536524-emporio-armani-explorer-no-reserve-price-ar60086-men-2020-2025",
+      "eur": 89,
+      "checked": "2026-12-31"
+    },
+    {
+      "sku": "AR60092",
+      "url": "https://www.catawiki.com/en/l/109141159-emporio-armani-two-tone-stainless-steel-watch-no-reserve-price-ar60092-men-2020-2025",
+      "eur": 100,
+      "checked": "2026-12-31"
+    },
+    {
+      "sku": "AR60092",
+      "url": "https://www.catawiki.com/en/l/108497411-emporio-armani-two-tone-stainless-steel-watch-no-reserve-price-ar60092-men-2020-2025",
+      "eur": 142,
+      "checked": "2026-12-31"
+    },
+    {
+      "sku": "NJ0151-88L",
+      "url": "https://www.catawiki.com/en/l/109249273-citizen-automatic-tsuyosa-textured-blue-no-reserve-price-nj0151-88l-men-2020-2025",
+      "eur": 165,
+      "checked": "2026-12-31"
+    },
+    {
+      "sku": "97B225",
+      "url": "https://www.catawiki.com/en/l/108923109-bulova-no-reserve-price-97b225-men-2026",
+      "eur": 180,
+      "checked": "2026-12-31"
+    },
+    {
+      "sku": "80120-3NM-NIN",
+      "url": "https://www.catawiki.com/en/l/109553711-edox-skydiver-neptunian-automatic-1000m-diver-80120-3nm-nin-men-2025",
+      "eur": 600,
+      "checked": "2026-12-31"
+    },
+    {
+      "sku": "96B426",
+      "url": "https://www.catawiki.com/en/l/109124172-bulova-marine-star-precisionist-262-khz-no-reserve-price-96b426-men-2024",
+      "eur": 200,
+      "checked": "2026-12-31"
+    },
+    {
+      "sku": "98B421",
+      "url": "https://www.catawiki.com/en/l/108822515-bulova-marine-star-no-reserve-price-precisionist-brown-98b421-men-2020-2025",
+      "eur": 240,
+      "checked": "2026-12-31"
     }
   ]
 }

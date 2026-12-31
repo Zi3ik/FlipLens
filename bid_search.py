@@ -40,3 +40,28 @@ if __name__=="__main__":
     db = json.loads(Path("comparables.json").read_text())
     for item in screen(map(json.loads,sys.stdin),db):
         print(json.dumps(item))
+
+
+
+def sold_cards(rows,db):
+    """Short Sold pages are supplementary observations only, never final bids."""
+    seen={m[1] for items in [*db["lots"].values(),db.get("research",[]),db.get("cards",[])]
+          for r in items if (m:=LINK.fullmatch(r["url"]))}
+    for r in rows:
+        sku,url,text=r["sku"],r["url"],r["text"]
+        link=LINK.fullmatch(url)
+        if not link or link[1] in seen or not re.fullmatch(r"[A-Z0-9.-]{5,48}",sku):
+            continue
+        if not url.startswith("https://www.catawiki.com/en/l/") or not re.search(
+            r"-"+re.escape(sku.lower().replace(".","-"))+r"(?:-|$)",url):
+            continue
+        cards=re.findall(r"(?m)^Sold\s+#[ \t]+([^\n]+)\s+€\s*([1-9]\d{0,4})[ \t]*$",text)
+        if len(cards)!=1 or text.count('€')!=1:
+            continue
+        title,eur=cards[0]
+        if not re.search(r"(?<![A-Z0-9._/-])"+re.escape(sku)+r"(?![A-Z0-9._/-])",title.upper()):
+            continue
+        if re.search(r"\b(current bid|starting bid|final bid|not sold|reserve not met|parts|bundle|strap only|damaged|broken|replica|watch band)\b",text,re.I):
+            continue
+        seen.add(link[1])
+        yield dict(sku=sku,url=url,eur=int(eur))

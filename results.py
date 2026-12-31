@@ -1,5 +1,6 @@
 """Small curated sample of exact-reference auction outcomes, separate from retail."""
 from datetime import date
+import economics
 import json
 from bid_search import LINK, reference
 from pathlib import Path
@@ -60,6 +61,7 @@ def publish(history, now, best, quotes, surplus):
         price,mid = actual.get(sku),typical.get(sku)
         net = surplus(mid,price,100)/100 if mid and price else None
         lines.append(f"| {sku} | {len(entries)} | {fmt(mid)} | {fmt(quotes.get(sku))} | {fmt(price)} | {fmt(net)} |")
+    lines += [""] + economics.publish(history,now,best,typical,surplus)
     lines += [""] + resale_queue(history,now,actual,quotes,evidence,research(now))
     lines += ["","## Individual final bids","",
               "Condition and accessories are seller descriptions where available. Missing details are unknown. Shipping is excluded. Separate lots can share a seller.",""]
