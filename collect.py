@@ -3,6 +3,7 @@ import os
 import math
 import backup
 import behavior
+import paper
 import replay
 import results
 import catalogues
@@ -512,6 +513,11 @@ def collect():
     except (ValueError,TypeError,KeyError,OSError) as exc:
         print("Auction analysis skipped",type(exc).__name__)
         md[5:5] = ["","Auction pattern update unavailable."]
+    try:
+        paper.publish(HISTORY, datetime.now(timezone.utc), rows, candidates, shops, bid_medians, closed)
+    except (ValueError,TypeError,KeyError,OSError,ArithmeticError) as exc:
+        print("Paper simulation skipped",type(exc).__name__)
+        md[5:5] = ["","Paper simulation unavailable."]
     # One bounded follow-up after a missed slot or the first reading. Never self-dispatch.
     if meta["event"] != "workflow_dispatch" and meta["sample"] == 1 and (gap is None or gap > 420):
         if os.environ.get("GITHUB_OUTPUT"):
