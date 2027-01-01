@@ -80,7 +80,7 @@
       "break_even": 114.88,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 85,
+      "affordable": 84,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -124,24 +124,6 @@
       "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
     },
     {
-      "sku": "BRO-ROS-S43",
-      "reference": "BRO-ROS-S43",
-      "ask": 57.5,
-      "shop": null,
-      "break_even": 87.8,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 135,
-      "reason": "High volume",
-      "brand": "Vincero",
-      "model": "The Chrono S2 - Roségold",
-      "search_variants": [
-        "BROROSS43",
-        "BRO ROS S43"
-      ],
-      "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
-    },
-    {
       "sku": "BRO-BLU-S45",
       "reference": "BRO-BLU-S45",
       "ask": 77.27,
@@ -160,6 +142,24 @@
       "collection_query": "\"Vincero\" Chrono S2 blue brown"
     },
     {
+      "sku": "BRO-ROS-S43",
+      "reference": "BRO-ROS-S43",
+      "ask": 57.5,
+      "shop": null,
+      "break_even": 87.8,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 134,
+      "reason": "High volume",
+      "brand": "Vincero",
+      "model": "The Chrono S2 - Roségold",
+      "search_variants": [
+        "BROROSS43",
+        "BRO ROS S43"
+      ],
+      "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
+    },
+    {
       "sku": "025891",
       "reference": "025891",
       "ask": 33.57,
@@ -167,7 +167,7 @@
       "break_even": 59.97,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 27,
+      "affordable": 28,
       "reason": "Daily rotation",
       "brand": "Ice-Watch",
       "model": "Smart SQ 2.0 Blau Milanese",
@@ -210,5 +210,5 @@
     }
   ],
   "eligible": 831,
-  "targetLots": 944
+  "targetLots": 943
 }
