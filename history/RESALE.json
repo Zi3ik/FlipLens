@@ -148,7 +148,7 @@
       "break_even": 109.14,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 134,
+      "affordable": 133,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -208,6 +208,6 @@
       "collection_query": "\"Daniel Wellington\" Quadro Pressed Sheffield Gold"
     }
   ],
-  "eligible": 830,
-  "targetLots": 878
+  "eligible": 829,
+  "targetLots": 877
 }

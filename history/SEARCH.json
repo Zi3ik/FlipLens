@@ -2,7 +2,7 @@
   {
     "sku": "AR60086",
     "reference": "AR60086",
-    "auctions": 119,
+    "auctions": 120,
     "affordable": 1,
     "bids_valid_next_week": 2,
     "paper_priority": false,
@@ -35,7 +35,7 @@
   {
     "sku": "RA-AC0F04S30B",
     "reference": "RA-AC0F04S30B",
-    "auctions": 84,
+    "auctions": 85,
     "affordable": 36,
     "bids_valid_next_week": 1,
     "paper_priority": false,
@@ -69,8 +69,8 @@
   {
     "sku": "GM-2100LXB-1A",
     "reference": "GM-2100LXB-1A",
-    "auctions": 12,
-    "affordable": 12,
+    "auctions": 11,
+    "affordable": 11,
     "bids_valid_next_week": 1,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"GM-2100LXB-1A\"",
@@ -86,7 +86,7 @@
   {
     "sku": "1514117",
     "reference": "1514117",
-    "auctions": 92,
+    "auctions": 91,
     "affordable": 7,
     "bids_valid_next_week": 1,
     "paper_priority": true,
@@ -100,7 +100,7 @@
   {
     "sku": "C034-455-16-087-01",
     "reference": "C034.455.16.087.01",
-    "auctions": 101,
+    "auctions": 100,
     "affordable": 2,
     "bids_valid_next_week": 1,
     "paper_priority": false,
@@ -148,26 +148,26 @@
     "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
   },
   {
-    "sku": "BRO-BLU-S45",
-    "reference": "BRO-BLU-S45",
+    "sku": "BRO-ROS-S43",
+    "reference": "BRO-ROS-S43",
     "auctions": 134,
     "affordable": 134,
     "bids_valid_next_week": 0,
     "paper_priority": false,
-    "query": "site:catawiki.com/en/l/ \"BRO-BLU-S45\"",
-    "alternative": "site:catawiki.com/nl/l/ \"BRO-BLU-S45\"",
+    "query": "site:catawiki.com/en/l/ \"BRO-ROS-S43\"",
+    "alternative": "site:catawiki.com/nl/l/ \"BRO-ROS-S43\"",
     "brand": "Vincero",
-    "model": "The Chrono S2 - Blau/Braun Uhr",
+    "model": "The Chrono S2 - Roségold",
     "search_variants": [
-      "BROBLUS45",
-      "BRO BLU S45"
+      "BROROSS43",
+      "BRO ROS S43"
     ],
-    "collection_query": "\"Vincero\" Chrono S2 blue brown"
+    "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
   },
   {
     "sku": "1514118",
     "reference": "1514118",
-    "auctions": 105,
+    "auctions": 106,
     "affordable": 10,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -181,7 +181,7 @@
   {
     "sku": "MK4980",
     "reference": "MK4980",
-    "auctions": 44,
+    "auctions": 45,
     "affordable": 12,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -213,8 +213,8 @@
   {
     "sku": "DW00100873",
     "reference": "DW00100873",
-    "auctions": 78,
-    "affordable": 77,
+    "auctions": 79,
+    "affordable": 78,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"DW00100873\"",
@@ -229,7 +229,7 @@
   {
     "sku": "MK4979",
     "reference": "MK4979",
-    "auctions": 41,
+    "auctions": 42,
     "affordable": 17,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -261,7 +261,7 @@
   {
     "sku": "DZ7484",
     "reference": "DZ7484",
-    "auctions": 93,
+    "auctions": 92,
     "affordable": 3,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -327,7 +327,7 @@
     "sku": "AR11708",
     "reference": "AR11708",
     "auctions": 77,
-    "affordable": 64,
+    "affordable": 65,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"AR11708\"",
@@ -342,8 +342,8 @@
   {
     "sku": "H-88769384",
     "reference": "H-88769384",
-    "auctions": 17,
-    "affordable": 17,
+    "auctions": 16,
+    "affordable": 16,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"H-88769384\"",
@@ -359,7 +359,7 @@
   {
     "sku": "NJ0151-88L",
     "reference": "NJ0151-88L",
-    "auctions": 133,
+    "auctions": 132,
     "affordable": 4,
     "bids_valid_next_week": 5,
     "paper_priority": false,
@@ -390,19 +390,20 @@
     "collection_query": "\"Armani\" Sea Explorer Automatic Watch Blau 42.5mm"
   },
   {
-    "sku": "AR60092",
-    "reference": "AR60092",
-    "auctions": 119,
+    "sku": "AI2008-70070-300-0",
+    "reference": "AI2008-70070-300-0",
+    "auctions": 113,
     "affordable": 1,
-    "bids_valid_next_week": 4,
+    "bids_valid_next_week": 15,
     "paper_priority": false,
-    "query": "site:catawiki.com/en/l/ \"AR60092\"",
-    "alternative": "site:catawiki.com/nl/l/ \"AR60092\"",
-    "brand": "Armani",
-    "model": "Antonio Automatic Watch Silber",
+    "query": "site:catawiki.com/en/l/ \"AI2008-70070-300-0\"",
+    "alternative": "site:catawiki.com/nl/l/ \"AI2008-70070-300-0\"",
+    "brand": "Maurice Lacroix",
+    "model": "Aikon Tide 40mm Quartz Green",
     "search_variants": [
-      "AR 60092"
+      "AI2008700703000",
+      "AI2008 70070 300 0"
     ],
-    "collection_query": "\"Armani\" Antonio Automatic Watch Silber"
+    "collection_query": "\"Maurice Lacroix\" Aikon Tide 40mm Quartz Green"
   }
 ]
