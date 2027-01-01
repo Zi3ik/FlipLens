@@ -31,6 +31,10 @@ def book(w,t,offers):
 def sale_limits(market):
     # A single weak result may lower a simulation target, never create a signal.
     limits={}
+    for sku,rows in market.get('evidence',{}).items():
+        bids=[round(r['eur']*100) for r in rows if r.get('eur',0)>0]
+        if bids:
+            limits[sku]=int(median(bids))
     for sku,rows in market.get('research',{}).items():
         for source in ('eBay','Tempus Europa','Catawiki Sold','Catawiki'):
             prices=[r['cents'] for r in rows if r.get('source')==source and
@@ -59,6 +63,23 @@ def mark(w,t,shops,bids,limits=None):
         w['closed']=(w['closed']+[dict(p,review=t,mark=value,net=net)])[-30:]
     w['open']=remaining
 
+def remember(s,key,stamp,values):
+    # Keep one earlier version for delayed minute samples. Older frames are
+    # already rejected by the monotonic cursor.
+    clock={'bids':'bidTime','limits':'limitTime'}[key]
+    if stamp<=s.get(clock,0):
+        return
+    s['previous_'+key]=[s.get(clock,0),s.get(key,{})]
+    s[key]=values
+    s[clock]=stamp
+
+def available(s,key,t):
+    clock={'bids':'bidTime','limits':'limitTime'}[key]
+    stamp,values=s.get(clock,0),s.get(key,{})
+    if stamp>=t:
+        stamp,values=s.get('previous_'+key,[0,{}])
+    return values if 0<t-stamp<=DAY else {}
+
 def tick(s,t,rows):
     if t<=s['last']:
         return
@@ -86,8 +107,8 @@ def tick(s,t,rows):
         elif k in current and current[k]['auction']!=p['id']:
             p['checks']+=1
             p['best']=min(p['best'],round(current[k]['price']*100))
-    bids=s['bids'] if 0<t-s['bidTime']<=DAY else {}
-    limits=s.get('limits',{}) if 0<t-s.get('limitTime',0)<=DAY else {}
+    bids=available(s,'bids',t)
+    limits=available(s,'limits',t)
     for w in s['accounts'].values():
         mark(w,t,s['shops'],bids,limits)
     offers={n:[] for n in NAMES}
@@ -134,7 +155,7 @@ def tick(s,t,rows):
             edge=margin(target,ask)
             if edge<required:
                 continue
-            rec=dict(id=uid,sku=k,ask=ask,target=target,edge=edge,verified=bool(bid),
+            rec=dict(id=uid,sku=k,ask=ask,target=target,edge=edge,verified=bool(bid),capped=k in limits,
                      cheaper=round(cheaper,3),examples=n,required=required)
             offers[name].append(rec)
             s['accounts'][name]['signals']+=1
@@ -244,15 +265,15 @@ def publish(folder,now):
     if report.exists():
         p=json.loads(report.read_text())
         if p['last']<=t and t-p['last']<DAY:
-            data['bids']={k:round(median(x['eur'] for x in rows)*100)
-                          for k,rows in p['evidence'].items() if len(rows)>=3}
-            data['bidTime']=p['last']
+            remember(data,'bids',p['last'],{k:round(median(x['eur'] for x in rows)*100)
+                          for k,rows in p['evidence'].items() if len(rows)>=3})
     market=folder/'marketplace.json'
     if market.exists():
         m=json.loads(market.read_text())
         if 0<=t-m['last']<DAY:
-            data['limits']=sale_limits(m)
-            data['limitTime']=t
+            if m['last']>data.get('marketVersion',0):
+                remember(data,'limits',t,sale_limits(m))
+                data['marketVersion']=m['last']
     tracking=json.loads((folder/'tracker.json').read_text())
     known=list(tracking['sales'].values())
     delays=[(datetime.fromisoformat(x['checked']).date()-datetime.fromtimestamp(x['first'],timezone.utc).date()).days

@@ -22,7 +22,7 @@ a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}nav,.row{
 <h2>Resale follow-up</h2><section id="liquidity"></section>
 <p>Each window counts results found during the first 7, 30 or 90 calendar days among tracked lots old enough to observe. Missing outcomes stay in the denominator. This measures archive coverage. Actual time to resale is unknown.</p>
 <h2>Reading the comparison</h2>
-<p>Each entry needs five other auction IDs. The engine reserves €18 per purchase, deducts 14% from the exit estimate and caps each initial cost at €200. Bids use a median of at least three eligible results. Shop prices can overstate resale value. New forward targets and simulated exits are capped by the lowest eligible source median in euros, even with one result. Foreign prices without a conversion stay separate.</p>
+<p>Each entry needs five other auction IDs. The engine reserves €18 per purchase, deducts 14% from the exit estimate and caps each initial cost at €200. Bids use a median of at least three eligible results. Shop prices can overstate resale value. New forward targets and simulated exits are capped by the lowest eligible source median in euros. Even one final bid can lower a target. It cannot qualify a watch for Conservative by itself. Foreign prices without a conversion stay separate.</p>
 <p>After 24 hours a later shop observation may produce a simulated exit with a further discount. Bid-backed entries also require current bid evidence. Model P&amp;L excludes open inventory. No resale by these accounts has been verified.</p>
 <p>Replay uses archived observations in time order at launch. Forward starts with fresh balances and carries over price history and learning. First-page samples target one minute. Wider scans, publishing delays and gaps affect coverage. Repeated quotes count each time.</p>
 <script>
@@ -31,6 +31,11 @@ let mode='live',data,on=false,seen=new Set()
 function add(p,tag,v='',cls=''){let e=document.createElement(tag);e.className=cls;e.textContent=v;p.append(e);return e}
 function row(p,a,b){let r=add(p,'div','','row');add(r,'span',a);add(r,'b',b)}
 const desc={Conservative:'Requires shop and bid evidence. Minimum edge €15 and 10% of cost.',Experimental:'Accepts a shop estimate alone. Minimum edge €10 in the cheaper half.',Autonomous:'Learns when to wait. Minimum edge varies from €6 to €28.'}
+function netAt(c,mid,ask){
+let ceiling=Math.floor((Math.round(mid)*86+50)/100)-1800,net=ceiling-ask
+row(c,'Break-even buy limit',ceiling<0?'None':eu(ceiling))
+add(c,net<0?'em':'div','Net at that price '+eu(net))
+}
 function prices(s){
 let box=$('prices'),p=data.prices
 box.replaceChildren()
@@ -49,13 +54,19 @@ row(c,'Ask',eu(x.ask));row(c,'Break-even',eu(Math.ceil((x.ask+1800)*100/86)));ro
 if(!info)continue
 let a=add(c,'a','Resale records ↗','line');a.style.display='block';a.href='./resale.html?sku='+encodeURIComponent(x.sku)
 if(!info.sales.length&&!info.bids.length)add(c,'em','No exact resale record')
-if(info.bids.length)row(c,'Final bids × '+info.bids.length,eu(Math.min(...info.bids)*100)+' – '+eu(Math.max(...info.bids)*100))
+if(info.bids.length){
+let bids=info.bids.map(v=>Math.round(v*100)).sort((a,b)=>a-b),n=bids.length
+let mid=Math.floor((bids[Math.floor(n/2)]+bids[Math.floor((n-1)/2)])/2)
+row(c,n===1?'Single final bid':'Median of '+n+' final bids',eu(mid))
+if(n>1)row(c,'Bid range',eu(bids[0])+' – '+eu(bids[n-1]))
+if(n<3)add(c,'small','Thin evidence · downside check only')
+netAt(c,mid,x.ask)
+}
 for(let src of new Set(info.sales.map(z=>z.source))){
 let records=info.sales.filter(z=>z.source===src),v=records.map(z=>z.yen??z.cents).sort((a,b)=>a-b),mid=(v[Math.floor(v.length/2)]+v[Math.floor((v.length-1)/2)])/2
 let foreign=src==='Mercari JP'||src==='Ricardo'
 row(c,src+(v.length>1?' median × '+v.length:''),src==='Mercari JP'?'¥'+mid.toLocaleString('en-US'):src==='Ricardo'?'CHF '+(mid/100).toFixed(2):eu(mid))
-if(!foreign){let net=Math.round(mid*.86)-1800-x.ask
-add(c,net<0?'em':'div','Net at that price '+eu(net))}
+if(!foreign)netAt(c,mid,x.ask)
 let r=records[0];add(c,'small',[r.condition,r.date].filter(Boolean).join(' · '))}
 if(info.count){add(c,'div','Sweetspot · '+info.count+' lows','line');row(c,'Lowest ask',eu(info.low*100));row(c,'Median low',eu(info.typical*100))}
 }}
@@ -70,7 +81,7 @@ for(let [n,w] of Object.entries(s.accounts)){
 let c=add(a,'article');add(c,'h3',n);add(c,'small','Available cash');add(c,'strong',eu(w.cash));add(c,'p',desc[n])
 row(c,'Signals',w.signals);row(c,'Entries',w.entries);row(c,'Open cost',eu(w.open.reduce((v,x)=>v+x.ask+1800,0)));row(c,'Model P&L',eu(w.marks))
 if(w.entries){let d=add(c,'details');d.dataset.name=n;d.open=expanded.includes(n);add(d,'summary',w.open.length+' open · '+(w.entries-w.open.length)+' simulated exits')
-for(let x of [...w.open,...w.closed.slice().reverse()]){let box=add(d,'div','','line');add(box,'b',x.sku);add(box,'div',when(x.t));add(box,'small',x.verified?'Bid evidence':'Shop only');row(box,'Ask',eu(x.ask));row(box,'Est. edge',eu(x.edge));if(x.review)row(box,'Model P&L',eu(x.net))}
+for(let x of [...w.open,...w.closed.slice().reverse()]){let box=add(d,'div','','line');add(box,'b',x.sku);add(box,'div',when(x.t));add(box,'small',x.verified?'Bid evidence':x.capped?'Shop with resale limit':'Shop only');row(box,'Ask',eu(x.ask));row(box,'Est. edge',eu(x.edge));if(x.review)row(box,'Model P&L',eu(x.net))}
 if(w.entries-w.open.length>30)add(d,'small','Latest 30 exits shown')}}
 $('stats').textContent=s.frames+' scans · '+s.minutes+' first-page samples · '+s.lots.toLocaleString()+' model quotes · '+s.priced.toLocaleString()+' with a benchmark · '+s.gaps+' gaps over 150s'
 add(learn,'b',s.examples+' completed one-hour examples')

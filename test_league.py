@@ -67,3 +67,23 @@ class League(unittest.TestCase):
         items=list(tracker.mercari(dict(mercari=[r,r,dict(r,url='https://example.com')]),l.datetime(2026,12,31).date()))
         self.assertEqual(len(items),1)
         self.assertNotIn('cents',items[0])
+
+    def test_late_sample_keeps_earlier_evidence(self):
+        for key in ('bids','limits'):
+            l.remember(self.s,key,106,{'AAA':10500})
+            l.remember(self.s,key,115,{'AAA':22000})
+            self.assertEqual(l.available(self.s,key,110),{'AAA':10500})
+            self.assertEqual(l.available(self.s,key,115),{'AAA':10500})
+            self.assertEqual(l.available(self.s,key,116),{'AAA':22000})
+            self.assertFalse(l.available(self.s,key,106))
+            self.assertFalse(l.available(self.s,key,116+l.DAY))
+        l.tick(self.s,110,[lot(9,100)])
+        self.assertFalse(self.s['accounts']['Autonomous']['open'])
+
+    def test_one_bid_can_only_lower(self):
+        cap=l.sale_limits({'evidence':{'AAA':[{'eur':101}]}})
+        self.assertEqual(cap['AAA'],10100)
+        l.remember(self.s,'limits',106,cap)
+        l.tick(self.s,107,[lot(10,100)])
+        self.assertFalse(any(w['entries'] for w in self.s['accounts'].values()))
+        self.assertFalse(self.s['alerts'])
