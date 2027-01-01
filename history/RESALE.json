@@ -27,7 +27,7 @@
       "break_even": 180.18,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 37,
+      "affordable": 36,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Symphony III Classic Watch",
@@ -63,7 +63,7 @@
       "break_even": 75.77,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 80,
+      "affordable": 79,
       "reason": "Retail gap",
       "brand": "Daniel Wellington",
       "model": "Classic Mesh Onyx Black",
@@ -90,6 +90,23 @@
       "collection_query": "\"Daniel Wellington\" Ophelia Mini Rose Gold"
     },
     {
+      "sku": "FS6032",
+      "reference": "FS6032",
+      "ask": 55.46,
+      "shop": 126.5,
+      "break_even": 85.42,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 141,
+      "reason": "High volume",
+      "brand": "Fossil",
+      "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
+      "search_variants": [
+        "FS 6032"
+      ],
+      "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
+    },
+    {
       "sku": "FS6030",
       "reference": "FS6030",
       "ask": 66.71,
@@ -105,23 +122,6 @@
         "FS 6030"
       ],
       "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
-    },
-    {
-      "sku": "FS6032",
-      "reference": "FS6032",
-      "ask": 55.46,
-      "shop": 126.5,
-      "break_even": 85.42,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 140,
-      "reason": "High volume",
-      "brand": "Fossil",
-      "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
-      "search_variants": [
-        "FS 6032"
-      ],
-      "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
     },
     {
       "sku": "BRO-BLU-S45",
@@ -167,7 +167,7 @@
       "break_even": 59.97,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 29,
+      "affordable": 30,
       "reason": "Daily rotation",
       "brand": "Ice-Watch",
       "model": "Smart SQ 2.0 Blau Milanese",
@@ -199,7 +199,7 @@
       "break_even": 79.23,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 49,
+      "affordable": 50,
       "reason": "Daily rotation",
       "brand": "Daniel Wellington",
       "model": "Quadro Pressed Sheffield Gold",
@@ -210,5 +210,5 @@
     }
   ],
   "eligible": 829,
-  "targetLots": 924
+  "targetLots": 925
 }
