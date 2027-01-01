@@ -114,7 +114,7 @@
       "break_even": 109.14,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 138,
+      "affordable": 139,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -142,22 +142,22 @@
       "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
     },
     {
-      "sku": "BRO-ROS-S43",
-      "reference": "BRO-ROS-S43",
-      "ask": 64.19,
+      "sku": "H-88875362",
+      "reference": "H-88875362",
+      "ask": 46.02,
       "shop": null,
-      "break_even": 95.57,
+      "break_even": 74.45,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 133,
+      "affordable": 134,
       "reason": "High volume",
-      "brand": "Vincero",
-      "model": "The Chrono S2 - Roségold",
+      "brand": "Esprit",
+      "model": "Ocean Vibes Uhr 44mm Grünes Zifferblatt Grünes Armband",
       "search_variants": [
-        "BROROSS43",
-        "BRO ROS S43"
+        "H88875362",
+        "H 88875362"
       ],
-      "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
+      "collection_query": "\"Esprit\" Ocean Vibes Uhr 44mm Grünes Zifferblatt Grünes Armband"
     },
     {
       "sku": "025891",
@@ -210,5 +210,5 @@
     }
   ],
   "eligible": 827,
-  "targetLots": 881
+  "targetLots": 883
 }
