@@ -122,24 +122,6 @@
       "collection_query": "\"Vincero\" Chrono S2 blue brown"
     },
     {
-      "sku": "BRO-ROS-S43",
-      "reference": "BRO-ROS-S43",
-      "ask": 64.19,
-      "shop": null,
-      "break_even": 95.57,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 137,
-      "reason": "High volume",
-      "brand": "Vincero",
-      "model": "The Chrono S2 - Roségold",
-      "search_variants": [
-        "BROROSS43",
-        "BRO ROS S43"
-      ],
-      "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
-    },
-    {
       "sku": "FS6032",
       "reference": "FS6032",
       "ask": 55.46,
@@ -155,6 +137,24 @@
         "FS 6032"
       ],
       "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
+    },
+    {
+      "sku": "BRO-ROS-S43",
+      "reference": "BRO-ROS-S43",
+      "ask": 64.19,
+      "shop": null,
+      "break_even": 95.57,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 136,
+      "reason": "High volume",
+      "brand": "Vincero",
+      "model": "The Chrono S2 - Roségold",
+      "search_variants": [
+        "BROROSS43",
+        "BRO ROS S43"
+      ],
+      "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
     },
     {
       "sku": "025891",
@@ -207,5 +207,5 @@
     }
   ],
   "eligible": 827,
-  "targetLots": 872
+  "targetLots": 871
 }
