@@ -63,7 +63,7 @@
       "break_even": 75.77,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 82,
+      "affordable": 81,
       "reason": "Retail gap",
       "brand": "Daniel Wellington",
       "model": "Classic Mesh Onyx Black",
@@ -210,5 +210,5 @@
     }
   ],
   "eligible": 832,
-  "targetLots": 931
+  "targetLots": 930
 }
