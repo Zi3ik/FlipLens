@@ -9,7 +9,7 @@
       "break_even": 175.99,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 62,
+      "affordable": 61,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -80,7 +80,7 @@
       "break_even": 91.69,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 46,
+      "affordable": 47,
       "reason": "Retail gap",
       "brand": "Daniel Wellington",
       "model": "Quadro Mini Arch 3-Link Weiß Sunray Gold",
@@ -114,7 +114,7 @@
       "break_even": 85.42,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 140,
+      "affordable": 139,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -167,7 +167,7 @@
       "break_even": 59.97,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 29,
+      "affordable": 28,
       "reason": "Daily rotation",
       "brand": "Ice-Watch",
       "model": "Smart SQ 2.0 Blau Milanese",
@@ -210,5 +210,5 @@
     }
   ],
   "eligible": 830,
-  "targetLots": 880
+  "targetLots": 878
 }
