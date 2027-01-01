@@ -27,7 +27,7 @@
       "break_even": 178.92,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 44,
+      "affordable": 45,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Symphony III Classic Watch",
@@ -60,7 +60,7 @@
       "break_even": 75.77,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 82,
+      "affordable": 83,
       "reason": "Retail gap",
       "brand": "Daniel Wellington",
       "model": "Classic Mesh Onyx Black",
@@ -207,5 +207,5 @@
     }
   ],
   "eligible": 832,
-  "targetLots": 940
+  "targetLots": 942
 }
