@@ -9,7 +9,7 @@
       "break_even": 180.87,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 69,
+      "affordable": 70,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -27,7 +27,7 @@
       "break_even": 178.92,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 45,
+      "affordable": 44,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Symphony III Classic Watch",
@@ -128,7 +128,7 @@
       "break_even": 110.78,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 135,
+      "affordable": 136,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -164,7 +164,7 @@
       "break_even": 59.97,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 29,
+      "affordable": 30,
       "reason": "Daily rotation",
       "brand": "Ice-Watch",
       "model": "Smart SQ 2.0 Blau Milanese",
@@ -196,7 +196,7 @@
       "break_even": 74.66,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 50,
+      "affordable": 49,
       "reason": "Daily rotation",
       "brand": "Daniel Wellington",
       "model": "Quadro Pressed Sheffield Gold",
@@ -206,6 +206,6 @@
       "collection_query": "\"Daniel Wellington\" Quadro Pressed Sheffield Gold"
     }
   ],
-  "eligible": 832,
-  "targetLots": 941
+  "eligible": 833,
+  "targetLots": 942
 }
