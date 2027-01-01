@@ -36,7 +36,7 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 | AR60092 | 4 | 143.50 | — | 167.36 | -61.95 |
 | C034-455-16-087-01 | 1 | — | — | 174.13 | — |
 | GM-2100LXB-1A | 1 | — | — | 131.21 | — |
-| GM-2100LXB-1A9 | 1 | — | — | 131.44 | — |
+| GM-2100LXB-1A9 | 1 | — | — | 137.59 | — |
 | M001-431-11-031-92 | 3 | 380.00 | — | 462.33 | -153.53 |
 | M001-431-22-031-92 | 2 | — | — | 416.79 | — |
 | M001-431-22-036-92 | 3 | 431.00 | — | 444.89 | -92.23 |
@@ -49,9 +49,9 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 
 ## Where the spread disappears
 
-Of 2311 matched auction IDs across 20 references, 6 had a positive spread before costs, 1 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
+Of 2312 matched auction IDs across 20 references, 6 had a positive spread before costs, 1 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
 
-Of 31267 asks at or below €182, 9 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
+Of 31252 asks at or below €182, 9 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
 
 [Per-reference figures in cents](economics.json)
 
@@ -61,7 +61,7 @@ Research only. No pooling with direct bids. Prices in EUR, before seller costs. 
 
 | SKU | Shop | Ask | Break-even | Source | Sale date | EUR | Condition |
 |---|---:|---:|---:|---|---|---:|---|
-| 1514118 | 319.20 | 115.46 | 155.19 | [eBay](https://www.ebay.co.uk/itm/188699178903) | 2026-08-04 | 105.08 | New with box and papers |
+| 1514118 | 319.20 | 145.00 | 189.54 | [eBay](https://www.ebay.co.uk/itm/188699178903) | 2026-08-04 | 105.08 | New with box and papers |
 | 5722364 | 430.00 | 245.50 | 306.40 | [eBay](https://www.ebay.com/itm/277804691483) | 2026-06-12 | 337.16 | New in box |
 | AI2008-50050-300-0 | — | 201.03 | 254.69 | [Tempus Europa](https://www.catawiki.com/en/l/109331050) | ≈ 2026-12-25 | 191.00 |  |
 | AR60007 | 350.22 | 264.94 | 329.00 | [Tempus Europa](https://www.catawiki.com/en/l/109396732) | 2026-12-21 | 78.00 |  |
