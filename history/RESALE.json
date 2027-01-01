@@ -9,7 +9,7 @@
       "break_even": 180.87,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 70,
+      "affordable": 71,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -167,7 +167,7 @@
       "break_even": 59.97,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 29,
+      "affordable": 30,
       "reason": "Daily rotation",
       "brand": "Ice-Watch",
       "model": "Smart SQ 2.0 Blau Milanese",
@@ -210,5 +210,5 @@
     }
   ],
   "eligible": 832,
-  "targetLots": 947
+  "targetLots": 949
 }

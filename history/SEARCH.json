@@ -2,8 +2,8 @@
   {
     "sku": "RA-AA0C01B39B",
     "reference": "RA-AA0C01B39B",
-    "auctions": 97,
-    "affordable": 70,
+    "auctions": 98,
+    "affordable": 71,
     "bids_valid_next_week": 1,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"RA-AA0C01B39B\"",
@@ -19,7 +19,7 @@
   {
     "sku": "RA-AC0F04S30B",
     "reference": "RA-AC0F04S30B",
-    "auctions": 96,
+    "auctions": 97,
     "affordable": 43,
     "bids_valid_next_week": 1,
     "paper_priority": false,
@@ -70,7 +70,7 @@
   {
     "sku": "1514117",
     "reference": "1514117",
-    "auctions": 102,
+    "auctions": 103,
     "affordable": 14,
     "bids_valid_next_week": 1,
     "paper_priority": true,
@@ -84,7 +84,7 @@
   {
     "sku": "C034-455-16-087-01",
     "reference": "C034.455.16.087.01",
-    "auctions": 102,
+    "auctions": 101,
     "affordable": 3,
     "bids_valid_next_week": 1,
     "paper_priority": false,
@@ -196,22 +196,6 @@
     "collection_query": "\"Michael Kors\" Micro Lexington Pavé Goldton"
   },
   {
-    "sku": "DZ7484",
-    "reference": "DZ7484",
-    "auctions": 90,
-    "affordable": 1,
-    "bids_valid_next_week": 0,
-    "paper_priority": true,
-    "query": "site:catawiki.com/en/l/ \"DZ7484\"",
-    "alternative": "site:catawiki.com/nl/l/ \"DZ7484\"",
-    "brand": "Diesel",
-    "model": "Mr. Daddy zweifarbige Edelstahl-Uhr",
-    "search_variants": [
-      "DZ 7484"
-    ],
-    "collection_query": "\"Diesel\" Mr. Daddy zweifarbige Edelstahl-Uhr"
-  },
-  {
     "sku": "AX1720",
     "reference": "AX1720",
     "auctions": 91,
@@ -276,6 +260,22 @@
     "collection_query": "\"Michael Kors\" Lexington green dial 26mm"
   },
   {
+    "sku": "DZ7484",
+    "reference": "DZ7484",
+    "auctions": 90,
+    "affordable": 1,
+    "bids_valid_next_week": 0,
+    "paper_priority": true,
+    "query": "site:catawiki.com/en/l/ \"DZ7484\"",
+    "alternative": "site:catawiki.com/nl/l/ \"DZ7484\"",
+    "brand": "Diesel",
+    "model": "Mr. Daddy zweifarbige Edelstahl-Uhr",
+    "search_variants": [
+      "DZ 7484"
+    ],
+    "collection_query": "\"Diesel\" Mr. Daddy zweifarbige Edelstahl-Uhr"
+  },
+  {
     "sku": "1-2218B",
     "reference": "1-2218B",
     "auctions": 72,
@@ -311,8 +311,8 @@
   {
     "sku": "DW00100883",
     "reference": "DW00100883",
-    "auctions": 45,
-    "affordable": 45,
+    "auctions": 44,
+    "affordable": 44,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"DW00100883\"",
@@ -360,8 +360,8 @@
   {
     "sku": "AR60092",
     "reference": "AR60092",
-    "auctions": 127,
-    "affordable": 8,
+    "auctions": 126,
+    "affordable": 7,
     "bids_valid_next_week": 4,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"AR60092\"",
@@ -376,7 +376,7 @@
   {
     "sku": "AI2008-70070-300-0",
     "reference": "AI2008-70070-300-0",
-    "auctions": 109,
+    "auctions": 110,
     "affordable": 3,
     "bids_valid_next_week": 15,
     "paper_priority": false,
