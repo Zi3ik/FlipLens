@@ -63,7 +63,7 @@
       "break_even": 75.77,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 78,
+      "affordable": 79,
       "reason": "Retail gap",
       "brand": "Daniel Wellington",
       "model": "Classic Mesh Onyx Black",
@@ -207,6 +207,6 @@
       "collection_query": "\"Daniel Wellington\" Quadro Pressed Sheffield Gold"
     }
   ],
-  "eligible": 829,
-  "targetLots": 878
+  "eligible": 830,
+  "targetLots": 879
 }
