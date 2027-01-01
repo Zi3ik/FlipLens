@@ -94,7 +94,7 @@
       "break_even": 98.5,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 141,
+      "affordable": 142,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -129,7 +129,7 @@
       "break_even": 85.42,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 134,
+      "affordable": 135,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -146,7 +146,7 @@
       "break_even": 95.57,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 134,
+      "affordable": 135,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Roségold",
@@ -164,7 +164,7 @@
       "break_even": 59.97,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 32,
+      "affordable": 31,
       "reason": "Daily rotation",
       "brand": "Ice-Watch",
       "model": "Smart SQ 2.0 Blau Milanese",
@@ -207,5 +207,5 @@
     }
   ],
   "eligible": 828,
-  "targetLots": 868
+  "targetLots": 870
 }
