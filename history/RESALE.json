@@ -63,7 +63,7 @@
       "break_even": 75.77,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 73,
+      "affordable": 74,
       "reason": "Retail gap",
       "brand": "Daniel Wellington",
       "model": "Classic Mesh Onyx Black",
@@ -131,7 +131,7 @@
       "break_even": 109.14,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 136,
+      "affordable": 137,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -149,7 +149,7 @@
       "break_even": 74.45,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 134,
+      "affordable": 135,
       "reason": "High volume",
       "brand": "Esprit",
       "model": "Ocean Vibes Uhr 44mm Grünes Zifferblatt Grünes Armband",
@@ -182,7 +182,7 @@
       "break_even": 113.11,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 19,
+      "affordable": 18,
       "reason": "Daily rotation",
       "brand": "Fossil",
       "model": "Gilmore 28mm Three-Hand zweifarbiges Edelstahl",
@@ -199,7 +199,7 @@
       "break_even": 79.23,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 46,
+      "affordable": 45,
       "reason": "Daily rotation",
       "brand": "Daniel Wellington",
       "model": "Quadro Pressed Sheffield Gold",
@@ -210,5 +210,5 @@
     }
   ],
   "eligible": 830,
-  "targetLots": 876
+  "targetLots": 877
 }
