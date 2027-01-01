@@ -9,7 +9,7 @@
       "break_even": 180.87,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 66,
+      "affordable": 65,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -126,9 +126,9 @@
     {
       "sku": "BRO-BLU-S45",
       "reference": "BRO-BLU-S45",
-      "ask": 77.27,
+      "ask": 75.86,
       "shop": null,
-      "break_even": 110.78,
+      "break_even": 109.14,
       "bids": 0,
       "supplementary": 0,
       "affordable": 135,
@@ -149,7 +149,7 @@
       "break_even": 87.8,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 134,
+      "affordable": 133,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Roségold",
@@ -210,5 +210,5 @@
     }
   ],
   "eligible": 831,
-  "targetLots": 943
+  "targetLots": 941
 }
