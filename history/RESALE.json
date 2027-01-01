@@ -80,7 +80,7 @@
       "break_even": 114.88,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 82,
+      "affordable": 83,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -210,5 +210,5 @@
     }
   ],
   "eligible": 833,
-  "targetLots": 949
+  "targetLots": 950
 }
