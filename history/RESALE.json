@@ -63,7 +63,7 @@
       "break_even": 91.69,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 42,
+      "affordable": 43,
       "reason": "Retail gap",
       "brand": "Daniel Wellington",
       "model": "Quadro Mini Arch 3-Link Weiß Sunray Gold",
@@ -80,7 +80,7 @@
       "break_even": 80.28,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 30,
+      "affordable": 31,
       "reason": "Retail gap",
       "brand": "Ice-Watch",
       "model": "Smart TKS 2.0 Silver Taupe Grain",
@@ -197,7 +197,7 @@
       "break_even": 79.23,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 46,
+      "affordable": 45,
       "reason": "Daily rotation",
       "brand": "Daniel Wellington",
       "model": "Quadro Pressed Sheffield Gold",
@@ -207,6 +207,6 @@
       "collection_query": "\"Daniel Wellington\" Quadro Pressed Sheffield Gold"
     }
   ],
-  "eligible": 830,
-  "targetLots": 841
+  "eligible": 829,
+  "targetLots": 842
 }
