@@ -9,7 +9,7 @@
       "break_even": 175.99,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 65,
+      "affordable": 64,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -112,7 +112,7 @@
       "break_even": 85.42,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 139,
+      "affordable": 140,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -165,7 +165,7 @@
       "break_even": 59.97,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 28,
+      "affordable": 29,
       "reason": "Daily rotation",
       "brand": "Ice-Watch",
       "model": "Smart SQ 2.0 Blau Milanese",
@@ -207,6 +207,6 @@
       "collection_query": "\"Daniel Wellington\" Quadro Pressed Sheffield Gold"
     }
   ],
-  "eligible": 830,
-  "targetLots": 869
+  "eligible": 829,
+  "targetLots": 870
 }
