@@ -9,7 +9,7 @@
       "break_even": 180.87,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 68,
+      "affordable": 67,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -97,7 +97,7 @@
       "break_even": 85.42,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 142,
+      "affordable": 143,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -114,7 +114,7 @@
       "break_even": 103.46,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 137,
+      "affordable": 138,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -122,6 +122,24 @@
         "FS 6030"
       ],
       "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
+    },
+    {
+      "sku": "BRO-BLU-S45",
+      "reference": "BRO-BLU-S45",
+      "ask": 77.27,
+      "shop": null,
+      "break_even": 110.78,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 135,
+      "reason": "High volume",
+      "brand": "Vincero",
+      "model": "The Chrono S2 - Blau/Braun Uhr",
+      "search_variants": [
+        "BROBLUS45",
+        "BRO BLU S45"
+      ],
+      "collection_query": "\"Vincero\" Chrono S2 blue brown"
     },
     {
       "sku": "BRO-ROS-S43",
@@ -140,24 +158,6 @@
         "BRO ROS S43"
       ],
       "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
-    },
-    {
-      "sku": "BRO-BLU-S45",
-      "reference": "BRO-BLU-S45",
-      "ask": 77.27,
-      "shop": null,
-      "break_even": 110.78,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 134,
-      "reason": "High volume",
-      "brand": "Vincero",
-      "model": "The Chrono S2 - Blau/Braun Uhr",
-      "search_variants": [
-        "BROBLUS45",
-        "BRO BLU S45"
-      ],
-      "collection_query": "\"Vincero\" Chrono S2 blue brown"
     },
     {
       "sku": "025891",
@@ -210,5 +210,5 @@
     }
   ],
   "eligible": 832,
-  "targetLots": 944
+  "targetLots": 946
 }
