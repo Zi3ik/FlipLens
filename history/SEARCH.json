@@ -2,7 +2,7 @@
   {
     "sku": "AR60086",
     "reference": "AR60086",
-    "auctions": 118,
+    "auctions": 119,
     "affordable": 1,
     "bids_valid_next_week": 2,
     "paper_priority": false,
@@ -35,8 +35,8 @@
   {
     "sku": "RA-AC0F04S30B",
     "reference": "RA-AC0F04S30B",
-    "auctions": 83,
-    "affordable": 31,
+    "auctions": 84,
+    "affordable": 32,
     "bids_valid_next_week": 1,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"RA-AC0F04S30B\"",
@@ -86,7 +86,7 @@
   {
     "sku": "1514117",
     "reference": "1514117",
-    "auctions": 99,
+    "auctions": 98,
     "affordable": 9,
     "bids_valid_next_week": 1,
     "paper_priority": true,
@@ -118,8 +118,8 @@
   {
     "sku": "FS6030",
     "reference": "FS6030",
-    "auctions": 141,
-    "affordable": 141,
+    "auctions": 142,
+    "affordable": 142,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"FS6030\"",
@@ -134,8 +134,8 @@
   {
     "sku": "BRO-BLU-S45",
     "reference": "BRO-BLU-S45",
-    "auctions": 139,
-    "affordable": 139,
+    "auctions": 140,
+    "affordable": 140,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"BRO-BLU-S45\"",
@@ -149,26 +149,27 @@
     "collection_query": "\"Vincero\" Chrono S2 blue brown"
   },
   {
-    "sku": "FS6032",
-    "reference": "FS6032",
+    "sku": "BRO-ROS-S43",
+    "reference": "BRO-ROS-S43",
     "auctions": 136,
     "affordable": 136,
     "bids_valid_next_week": 0,
     "paper_priority": false,
-    "query": "site:catawiki.com/en/l/ \"FS6032\"",
-    "alternative": "site:catawiki.com/nl/l/ \"FS6032\"",
-    "brand": "Fossil",
-    "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
+    "query": "site:catawiki.com/en/l/ \"BRO-ROS-S43\"",
+    "alternative": "site:catawiki.com/nl/l/ \"BRO-ROS-S43\"",
+    "brand": "Vincero",
+    "model": "The Chrono S2 - Roségold",
     "search_variants": [
-      "FS 6032"
+      "BROROSS43",
+      "BRO ROS S43"
     ],
-    "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
+    "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
   },
   {
     "sku": "1514118",
     "reference": "1514118",
     "auctions": 105,
-    "affordable": 11,
+    "affordable": 12,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"1514118\"",
@@ -181,8 +182,8 @@
   {
     "sku": "MK4980",
     "reference": "MK4980",
-    "auctions": 45,
-    "affordable": 12,
+    "auctions": 44,
+    "affordable": 11,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"MK4980\"",
@@ -197,8 +198,8 @@
   {
     "sku": "AX1720",
     "reference": "AX1720",
-    "auctions": 112,
-    "affordable": 83,
+    "auctions": 111,
+    "affordable": 82,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"AX1720\"",
@@ -229,7 +230,7 @@
   {
     "sku": "MK4979",
     "reference": "MK4979",
-    "auctions": 41,
+    "auctions": 42,
     "affordable": 16,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -245,8 +246,8 @@
   {
     "sku": "MK4986",
     "reference": "MK4986",
-    "auctions": 94,
-    "affordable": 94,
+    "auctions": 95,
+    "affordable": 95,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"MK4986\"",
@@ -277,8 +278,8 @@
   {
     "sku": "1-2218B",
     "reference": "1-2218B",
-    "auctions": 62,
-    "affordable": 62,
+    "auctions": 63,
+    "affordable": 63,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"1-2218B\"",
@@ -310,8 +311,8 @@
   {
     "sku": "DW00100883",
     "reference": "DW00100883",
-    "auctions": 49,
-    "affordable": 49,
+    "auctions": 50,
+    "affordable": 50,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"DW00100883\"",
