@@ -80,7 +80,7 @@
       "break_even": 114.88,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 86,
+      "affordable": 87,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -131,7 +131,7 @@
       "break_even": 109.14,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 134,
+      "affordable": 135,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -149,7 +149,7 @@
       "break_even": 87.8,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 133,
+      "affordable": 134,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Roségold",
@@ -199,7 +199,7 @@
       "break_even": 74.66,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 51,
+      "affordable": 52,
       "reason": "Daily rotation",
       "brand": "Daniel Wellington",
       "model": "Quadro Pressed Sheffield Gold",
@@ -210,5 +210,5 @@
     }
   ],
   "eligible": 831,
-  "targetLots": 944
+  "targetLots": 948
 }
