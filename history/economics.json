@@ -1,12 +1,12 @@
 {
   "counts": {
     "afterFee": 1,
-    "budget": 31232,
+    "budget": 31240,
     "budgetMatched": 14,
     "budgetPositive": 0,
     "gross": 7,
-    "matched": 2327,
-    "observed": 66558,
+    "matched": 2326,
+    "observed": 66574,
     "positive": 0
   },
   "models": {
@@ -14,7 +14,7 @@
       "affordable": 0,
       "auction": "01a2cdab-eef9-7311-8170-815bc0eff958",
       "ceiling": 256200,
-      "lots": 142,
+      "lots": 141,
       "low": 300173,
       "median": 300000,
       "net": -43973,
@@ -74,7 +74,7 @@
       "affordable": 0,
       "auction": "01a2cdab-f5d8-7bc2-a858-bd5898623fc1",
       "ceiling": 17120,
-      "lots": 124,
+      "lots": 125,
       "low": 22676,
       "median": 22000,
       "net": -5556,
@@ -94,7 +94,7 @@
       "affordable": 0,
       "auction": "01a2cd77-2101-7072-9c69-f12910d75066",
       "ceiling": 14239,
-      "lots": 124,
+      "lots": 123,
       "low": 27820,
       "median": 18650,
       "net": -13581,
@@ -104,7 +104,7 @@
       "affordable": 0,
       "auction": "01a2cc72-fa4f-7b93-90f7-cc655afb1fc9",
       "ceiling": 11530,
-      "lots": 125,
+      "lots": 124,
       "low": 24886,
       "median": 15500,
       "net": -13356,
@@ -134,7 +134,7 @@
       "affordable": 1,
       "auction": "01a2cdce-32e6-7c13-859a-3dbf32967678",
       "ceiling": 7660,
-      "lots": 121,
+      "lots": 122,
       "low": 17084,
       "median": 11000,
       "net": -9424,
@@ -144,7 +144,7 @@
       "affordable": 0,
       "auction": "01a2cb27-9d0f-7212-af2e-c6c7c05bee6e",
       "ceiling": 7574,
-      "lots": 122,
+      "lots": 121,
       "low": 20842,
       "median": 10900,
       "net": -13268,
@@ -194,7 +194,7 @@
       "affordable": 0,
       "auction": "01a2c975-ed36-7b03-a8a2-93165914e7f2",
       "ceiling": 30450,
-      "lots": 100,
+      "lots": 101,
       "low": 33793,
       "median": 37500,
       "net": -3343,
@@ -211,5 +211,5 @@
       "time": "2026-12-31T21:15:41.540456+00:00"
     }
   },
-  "through": "2027-01-01T00:10:53.486937+00:00"
+  "through": "2027-01-01T00:15:37.403579+00:00"
 }
