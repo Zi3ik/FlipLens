@@ -80,29 +80,12 @@
       "break_even": 80.28,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 31,
+      "affordable": 32,
       "reason": "Retail gap",
       "brand": "Ice-Watch",
       "model": "Smart TKS 2.0 Silver Taupe Grain",
       "search_variants": [],
       "collection_query": "\"Ice-Watch\" Smart TKS 2.0 Silver Taupe Grain"
-    },
-    {
-      "sku": "FS6030",
-      "reference": "FS6030",
-      "ask": 66.71,
-      "shop": 146.2,
-      "break_even": 98.5,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 141,
-      "reason": "High volume",
-      "brand": "Fossil",
-      "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
-      "search_variants": [
-        "FS 6030"
-      ],
-      "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
     },
     {
       "sku": "FS6032",
@@ -122,6 +105,23 @@
       "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
     },
     {
+      "sku": "FS6030",
+      "reference": "FS6030",
+      "ask": 66.71,
+      "shop": 146.2,
+      "break_even": 98.5,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 140,
+      "reason": "High volume",
+      "brand": "Fossil",
+      "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
+      "search_variants": [
+        "FS 6030"
+      ],
+      "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
+    },
+    {
       "sku": "BRO-BLU-S45",
       "reference": "BRO-BLU-S45",
       "ask": 75.86,
@@ -129,7 +129,7 @@
       "break_even": 109.14,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 135,
+      "affordable": 136,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -165,7 +165,7 @@
       "break_even": 59.97,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 29,
+      "affordable": 28,
       "reason": "Daily rotation",
       "brand": "Ice-Watch",
       "model": "Smart SQ 2.0 Blau Milanese",
@@ -180,7 +180,7 @@
       "break_even": 113.11,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 17,
+      "affordable": 18,
       "reason": "Daily rotation",
       "brand": "Fossil",
       "model": "Gilmore 28mm Three-Hand zweifarbiges Edelstahl",
@@ -197,7 +197,7 @@
       "break_even": 79.23,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 48,
+      "affordable": 47,
       "reason": "Daily rotation",
       "brand": "Daniel Wellington",
       "model": "Quadro Pressed Sheffield Gold",
