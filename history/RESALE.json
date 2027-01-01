@@ -9,7 +9,7 @@
       "break_even": 182.92,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 64,
+      "affordable": 65,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -80,7 +80,7 @@
       "break_even": 84.04,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 75,
+      "affordable": 76,
       "reason": "Retail gap",
       "brand": "Daniel Wellington",
       "model": "Ophelia Mini Rose Gold",
@@ -209,6 +209,6 @@
       "collection_query": "\"Daniel Wellington\" Quadro Pressed Sheffield Gold"
     }
   ],
-  "eligible": 831,
-  "targetLots": 932
+  "eligible": 832,
+  "targetLots": 934
 }
