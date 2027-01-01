@@ -142,22 +142,22 @@
       "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
     },
     {
-      "sku": "H-88875362",
-      "reference": "H-88875362",
-      "ask": 46.02,
+      "sku": "BRO-ROS-S43",
+      "reference": "BRO-ROS-S43",
+      "ask": 64.19,
       "shop": null,
-      "break_even": 74.45,
+      "break_even": 95.57,
       "bids": 0,
       "supplementary": 0,
       "affordable": 133,
       "reason": "High volume",
-      "brand": "Esprit",
-      "model": "Ocean Vibes Uhr 44mm Grünes Zifferblatt Grünes Armband",
+      "brand": "Vincero",
+      "model": "The Chrono S2 - Roségold",
       "search_variants": [
-        "H88875362",
-        "H 88875362"
+        "BROROSS43",
+        "BRO ROS S43"
       ],
-      "collection_query": "\"Esprit\" Ocean Vibes Uhr 44mm Grünes Zifferblatt Grünes Armband"
+      "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
     },
     {
       "sku": "025891",
@@ -167,7 +167,7 @@
       "break_even": 59.97,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 30,
+      "affordable": 31,
       "reason": "Daily rotation",
       "brand": "Ice-Watch",
       "model": "Smart SQ 2.0 Blau Milanese",
@@ -182,7 +182,7 @@
       "break_even": 113.11,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 20,
+      "affordable": 19,
       "reason": "Daily rotation",
       "brand": "Fossil",
       "model": "Gilmore 28mm Three-Hand zweifarbiges Edelstahl",
