@@ -17,7 +17,7 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 | A17376A31L1S1 | 2 | — | — | 3133.34 | — |
 | A24315101B1A1 | 2 | — | — | 4210.31 | — |
 | AB0147101B1X1 | 2 | — | — | 3905.92 | — |
-| AI2008-04010-400-J | 6 | 229.50 | — | 251.97 | -72.60 |
+| AI2008-04010-400-J | 6 | 229.50 | — | 253.48 | -74.11 |
 | AI2008-2992Z-000-0 | 5 | 161.00 | — | 231.45 | -110.99 |
 | AI2008-50050-300-0 | 4 | 177.50 | — | 201.03 | -66.38 |
 | AI2008-68YZ8-800-0 | 8 | 211.00 | — | 245.60 | -82.14 |
@@ -51,7 +51,7 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 
 Of 2303 matched auction IDs across 20 references, 8 had a positive spread before costs, 1 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
 
-Of 31271 asks at or below €182, 11 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
+Of 31257 asks at or below €182, 11 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
 
 [Per-reference figures in cents](economics.json)
 
