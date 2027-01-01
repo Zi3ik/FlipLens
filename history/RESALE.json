@@ -62,7 +62,7 @@
       "break_even": 113.39,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 95,
+      "affordable": 96,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -79,7 +79,7 @@
       "break_even": 91.69,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 44,
+      "affordable": 45,
       "reason": "Retail gap",
       "brand": "Daniel Wellington",
       "model": "Quadro Mini Arch 3-Link Weiß Sunray Gold",
@@ -106,24 +106,6 @@
       "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
     },
     {
-      "sku": "BRO-BLU-S45",
-      "reference": "BRO-BLU-S45",
-      "ask": 75.86,
-      "shop": null,
-      "break_even": 109.14,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 136,
-      "reason": "High volume",
-      "brand": "Vincero",
-      "model": "The Chrono S2 - Blau/Braun Uhr",
-      "search_variants": [
-        "BROBLUS45",
-        "BRO BLU S45"
-      ],
-      "collection_query": "\"Vincero\" Chrono S2 blue brown"
-    },
-    {
       "sku": "FS6032",
       "reference": "FS6032",
       "ask": 71.02,
@@ -139,6 +121,24 @@
         "FS 6032"
       ],
       "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
+    },
+    {
+      "sku": "BRO-BLU-S45",
+      "reference": "BRO-BLU-S45",
+      "ask": 75.86,
+      "shop": null,
+      "break_even": 109.14,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 135,
+      "reason": "High volume",
+      "brand": "Vincero",
+      "model": "The Chrono S2 - Blau/Braun Uhr",
+      "search_variants": [
+        "BROBLUS45",
+        "BRO BLU S45"
+      ],
+      "collection_query": "\"Vincero\" Chrono S2 blue brown"
     },
     {
       "sku": "BRO-ROS-S43",
@@ -209,5 +209,5 @@
     }
   ],
   "eligible": 830,
-  "targetLots": 878
+  "targetLots": 879
 }
