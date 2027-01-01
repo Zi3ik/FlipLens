@@ -2,8 +2,8 @@
   {
     "sku": "RA-AA0C01B39B",
     "reference": "RA-AA0C01B39B",
-    "auctions": 91,
-    "affordable": 67,
+    "auctions": 90,
+    "affordable": 66,
     "bids_valid_next_week": 1,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"RA-AA0C01B39B\"",
@@ -19,8 +19,8 @@
   {
     "sku": "RA-AC0F04S30B",
     "reference": "RA-AC0F04S30B",
-    "auctions": 89,
-    "affordable": 34,
+    "auctions": 90,
+    "affordable": 35,
     "bids_valid_next_week": 1,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"RA-AC0F04S30B\"",
@@ -70,7 +70,7 @@
   {
     "sku": "1514117",
     "reference": "1514117",
-    "auctions": 103,
+    "auctions": 102,
     "affordable": 10,
     "bids_valid_next_week": 1,
     "paper_priority": true,
@@ -134,8 +134,8 @@
   {
     "sku": "BRO-BLU-S45",
     "reference": "BRO-BLU-S45",
-    "auctions": 138,
-    "affordable": 138,
+    "auctions": 139,
+    "affordable": 139,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"BRO-BLU-S45\"",
@@ -151,8 +151,8 @@
   {
     "sku": "H-88875362",
     "reference": "H-88875362",
-    "auctions": 137,
-    "affordable": 137,
+    "auctions": 136,
+    "affordable": 136,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"H-88875362\"",
@@ -166,26 +166,10 @@
     "collection_query": "\"Esprit\" Ocean Vibes Uhr 44mm Grünes Zifferblatt Grünes Armband"
   },
   {
-    "sku": "MK4986",
-    "reference": "MK4986",
-    "auctions": 97,
-    "affordable": 97,
-    "bids_valid_next_week": 0,
-    "paper_priority": true,
-    "query": "site:catawiki.com/en/l/ \"MK4986\"",
-    "alternative": "site:catawiki.com/nl/l/ \"MK4986\"",
-    "brand": "Michael Kors",
-    "model": "Petite Lexington Green Dial",
-    "search_variants": [
-      "MK 4986"
-    ],
-    "collection_query": "\"Michael Kors\" Lexington green dial 26mm"
-  },
-  {
     "sku": "1514118",
     "reference": "1514118",
-    "auctions": 105,
-    "affordable": 10,
+    "auctions": 104,
+    "affordable": 11,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"1514118\"",
@@ -214,8 +198,8 @@
   {
     "sku": "AX1720",
     "reference": "AX1720",
-    "auctions": 102,
-    "affordable": 79,
+    "auctions": 101,
+    "affordable": 78,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"AX1720\"",
@@ -230,8 +214,8 @@
   {
     "sku": "DW00100873",
     "reference": "DW00100873",
-    "auctions": 87,
-    "affordable": 87,
+    "auctions": 86,
+    "affordable": 86,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"DW00100873\"",
@@ -260,6 +244,22 @@
     "collection_query": "\"Michael Kors\" Mini Lexington Pavé Silberton"
   },
   {
+    "sku": "MK4986",
+    "reference": "MK4986",
+    "auctions": 96,
+    "affordable": 96,
+    "bids_valid_next_week": 0,
+    "paper_priority": true,
+    "query": "site:catawiki.com/en/l/ \"MK4986\"",
+    "alternative": "site:catawiki.com/nl/l/ \"MK4986\"",
+    "brand": "Michael Kors",
+    "model": "Petite Lexington Green Dial",
+    "search_variants": [
+      "MK 4986"
+    ],
+    "collection_query": "\"Michael Kors\" Lexington green dial 26mm"
+  },
+  {
     "sku": "DZ7484",
     "reference": "DZ7484",
     "auctions": 97,
@@ -278,8 +278,8 @@
   {
     "sku": "1-2218B",
     "reference": "1-2218B",
-    "auctions": 61,
-    "affordable": 61,
+    "auctions": 60,
+    "affordable": 60,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"1-2218B\"",
@@ -327,7 +327,7 @@
   {
     "sku": "AR11708",
     "reference": "AR11708",
-    "auctions": 75,
+    "auctions": 74,
     "affordable": 64,
     "bids_valid_next_week": 0,
     "paper_priority": false,
@@ -360,7 +360,7 @@
   {
     "sku": "NJ0151-88L",
     "reference": "NJ0151-88L",
-    "auctions": 131,
+    "auctions": 130,
     "affordable": 3,
     "bids_valid_next_week": 5,
     "paper_priority": false,
@@ -373,22 +373,6 @@
       "NJ0151 88L"
     ],
     "collection_query": "\"Citizen\" TSUYOSA Automatic Blaues Zifferblatt Edelstahlarmband"
-  },
-  {
-    "sku": "AR60092",
-    "reference": "AR60092",
-    "auctions": 124,
-    "affordable": 2,
-    "bids_valid_next_week": 4,
-    "paper_priority": false,
-    "query": "site:catawiki.com/en/l/ \"AR60092\"",
-    "alternative": "site:catawiki.com/nl/l/ \"AR60092\"",
-    "brand": "Armani",
-    "model": "Antonio Automatic Watch Silber",
-    "search_variants": [
-      "AR 60092"
-    ],
-    "collection_query": "\"Armani\" Antonio Automatic Watch Silber"
   },
   {
     "sku": "AR60087",
@@ -405,5 +389,21 @@
       "AR 60087"
     ],
     "collection_query": "\"Armani\" Sea Explorer Automatic Watch Blau 42.5mm"
+  },
+  {
+    "sku": "AR60092",
+    "reference": "AR60092",
+    "auctions": 123,
+    "affordable": 2,
+    "bids_valid_next_week": 4,
+    "paper_priority": false,
+    "query": "site:catawiki.com/en/l/ \"AR60092\"",
+    "alternative": "site:catawiki.com/nl/l/ \"AR60092\"",
+    "brand": "Armani",
+    "model": "Antonio Automatic Watch Silber",
+    "search_variants": [
+      "AR 60092"
+    ],
+    "collection_query": "\"Armani\" Antonio Automatic Watch Silber"
   }
 ]
