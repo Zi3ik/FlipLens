@@ -128,7 +128,7 @@
       "break_even": 110.78,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 136,
+      "affordable": 135,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -207,5 +207,5 @@
     }
   ],
   "eligible": 832,
-  "targetLots": 942
+  "targetLots": 941
 }
