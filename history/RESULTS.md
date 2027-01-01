@@ -19,7 +19,7 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 | AB0147101B1X1 | 2 | — | — | 3939.78 | — |
 | AI2008-04010-400-J | 6 | 229.50 | — | 251.97 | -72.60 |
 | AI2008-2992Z-000-0 | 5 | 161.00 | — | 224.61 | -104.15 |
-| AI2008-50050-300-0 | 4 | 177.50 | — | 208.13 | -73.48 |
+| AI2008-50050-300-0 | 4 | 177.50 | — | 201.03 | -66.38 |
 | AI2008-68YZ8-800-0 | 8 | 211.00 | — | 245.60 | -82.14 |
 | AI2008-70070-300-0 | 15 | 205.00 | 600.00 | 175.17 | -16.87 |
 | AI2008-AAAA1-3A0-0 | 5 | 220.00 | 720.00 | 226.76 | -55.56 |
@@ -27,7 +27,7 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 | AI2008-EEEE1-3A0-0 | 6 | 186.50 | 720.00 | 223.17 | -80.78 |
 | AI2008-FFFF1-3A0-0 | 6 | 155.00 | 720.00 | 248.86 | -133.56 |
 | AI6057-SSL20-330-2 | 3 | 1100.00 | — | 1068.48 | -140.48 |
-| AI6057-SSL50-630-5 | 2 | — | — | 1054.10 | — |
+| AI6057-SSL50-630-5 | 2 | — | — | 1081.48 | — |
 | AR60007 | 8 | 96.50 | 350.22 | 264.94 | -199.95 |
 | AR60086 | 2 | — | — | 184.37 | — |
 | AR60087 | 6 | 110.00 | 449.00 | 168.29 | -91.69 |
@@ -49,9 +49,9 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 
 ## Where the spread disappears
 
-Of 2308 matched auction IDs across 20 references, 7 had a positive spread before costs, 1 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
+Of 2316 matched auction IDs across 20 references, 7 had a positive spread before costs, 1 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
 
-Of 31297 asks at or below €182, 9 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
+Of 31280 asks at or below €182, 9 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
 
 [Per-reference figures in cents](economics.json)
 
@@ -63,7 +63,7 @@ Research only. No pooling with direct bids. Prices in EUR, before seller costs. 
 |---|---:|---:|---:|---|---|---:|---|
 | 1514118 | 319.20 | 115.46 | 155.19 | [eBay](https://www.ebay.co.uk/itm/188699178903) | 2026-08-04 | 105.08 | New with box and papers |
 | 5722364 | 430.00 | 245.50 | 306.40 | [eBay](https://www.ebay.com/itm/277804691483) | 2026-06-12 | 337.16 | New in box |
-| AI2008-50050-300-0 | — | 208.13 | 262.95 | [Tempus Europa](https://www.catawiki.com/en/l/109331050) | ≈ 2026-12-25 | 191.00 |  |
+| AI2008-50050-300-0 | — | 201.03 | 254.69 | [Tempus Europa](https://www.catawiki.com/en/l/109331050) | ≈ 2026-12-25 | 191.00 |  |
 | AR60007 | 350.22 | 264.94 | 329.00 | [Tempus Europa](https://www.catawiki.com/en/l/109396732) | 2026-12-21 | 78.00 |  |
 | AR60007 | 350.22 | 264.94 | 329.00 | [Tempus Europa](https://www.catawiki.com/en/l/109356931) | 2026-12-19 | 45.00 |  |
 | AR60007 | 350.22 | 264.94 | 329.00 | [eBay](https://www.ebay.com/itm/236509693896) | 2026-08-28 | 171.78 | New without box or papers |
