@@ -26,7 +26,7 @@
       "break_even": 175.99,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 61,
+      "affordable": 62,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -62,7 +62,7 @@
       "break_even": 113.39,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 95,
+      "affordable": 96,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -209,5 +209,5 @@
     }
   ],
   "eligible": 829,
-  "targetLots": 877
+  "targetLots": 879
 }
