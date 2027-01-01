@@ -63,7 +63,7 @@
       "break_even": 75.77,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 74,
+      "affordable": 75,
       "reason": "Retail gap",
       "brand": "Daniel Wellington",
       "model": "Classic Mesh Onyx Black",
@@ -97,7 +97,7 @@
       "break_even": 98.5,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 141,
+      "affordable": 140,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -114,7 +114,7 @@
       "break_even": 85.42,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 139,
+      "affordable": 138,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -131,7 +131,7 @@
       "break_even": 109.14,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 136,
+      "affordable": 137,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -142,22 +142,22 @@
       "collection_query": "\"Vincero\" Chrono S2 blue brown"
     },
     {
-      "sku": "H-89040507",
-      "reference": "H-89040507",
-      "ask": 31.93,
+      "sku": "H-88875362",
+      "reference": "H-88875362",
+      "ask": 46.02,
       "shop": null,
-      "break_even": 58.06,
+      "break_even": 74.45,
       "bids": 0,
       "supplementary": 0,
       "affordable": 135,
       "reason": "High volume",
       "brand": "Esprit",
-      "model": "Ocean Vibes Uhr 44mm Grünes Zifferblatt Schwarzes Armband",
+      "model": "Ocean Vibes Uhr 44mm Grünes Zifferblatt Grünes Armband",
       "search_variants": [
-        "H89040507",
-        "H 89040507"
+        "H88875362",
+        "H 88875362"
       ],
-      "collection_query": "\"Esprit\" Ocean Vibes Uhr 44mm Grünes Zifferblatt Schwarzes Armband"
+      "collection_query": "\"Esprit\" Ocean Vibes Uhr 44mm Grünes Zifferblatt Grünes Armband"
     },
     {
       "sku": "025891",
@@ -199,7 +199,7 @@
       "break_even": 79.23,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 47,
+      "affordable": 46,
       "reason": "Daily rotation",
       "brand": "Daniel Wellington",
       "model": "Quadro Pressed Sheffield Gold",
@@ -210,5 +210,5 @@
     }
   ],
   "eligible": 830,
-  "targetLots": 883
+  "targetLots": 882
 }
