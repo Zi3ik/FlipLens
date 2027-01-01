@@ -87,3 +87,19 @@ class League(unittest.TestCase):
         l.tick(self.s,107,[lot(10,100)])
         self.assertFalse(any(w['entries'] for w in self.s['accounts'].values()))
         self.assertFalse(self.s['alerts'])
+
+    def test_decision_counts(self):
+        l.tick(self.s,106,[lot(6),dict(sku='BBB',auction='z',price=75)])
+        a,b,c=self.s['accounts'].values()
+        self.assertEqual(a['scan']['outcomes'],{'Need 3 bids':1,'No benchmark':1})
+        self.assertEqual(b['scan']['outcomes']['Bought'],1)
+        l.tick(self.s,107,[lot(7)])
+        self.assertEqual(c['scan']['outcomes'],{'Already held':1})
+        for w in (a,b,c):
+            self.assertEqual(sum(w['scan']['outcomes'].values()),w['scan']['models'])
+
+    def test_no_cash(self):
+        w=l.wallet()
+        counts={}
+        l.book(w,10,[dict(ask=18200,sku=str(n),edge=2000) for n in range(6)],counts)
+        self.assertEqual(counts,{'Bought':5,'Insufficient cash':1})

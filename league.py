@@ -17,11 +17,16 @@ def new(t):
 def margin(price,ask):
     return (price*86+50)//100-1800-ask
 
-def book(w,t,offers):
+def book(w,t,offers,reasons=None):
+    if reasons is None:
+        reasons={}
     held={x['sku'] for x in w['open']}
     for row in sorted(offers,key=lambda x:(-x['edge']/(1800+x['ask']),x['sku'])):
         if row['sku'] in held or row['ask']+1800>w['cash']:
+            key='Already held' if row['sku'] in held else 'Insufficient cash'
+            reasons[key]=reasons.get(key,0)+1
             continue
+        reasons['Bought']=reasons.get('Bought',0)+1
         w['entries']+=1
         w['cash']-=row['ask']+1800
         w['open'].append(dict(row,t=t))
@@ -112,6 +117,10 @@ def tick(s,t,rows):
     for w in s['accounts'].values():
         mark(w,t,s['shops'],bids,limits)
     offers={n:[] for n in NAMES}
+    reasons={n:{} for n in NAMES}
+    def skip(label,names=NAMES):
+        for n in names:
+            reasons[n][label]=reasons[n].get(label,0)+1
     for k,r in current.items():
         uid=r['auction']
         ask=round(r['price']*100)
@@ -125,9 +134,11 @@ def tick(s,t,rows):
             shop=0
         bid=bids.get(k)
         if not (shop or bid):
+            skip('No benchmark')
             continue
         s['priced']+=1
         if len(lows)<5 or ask+1800>20000:
+            skip('Above €182' if ask+1800>20000 else 'Need 5 prior lots')
             continue
         mid=median(lows)
         rank=sum(x<=ask for x in lows)/len(lows)
@@ -138,22 +149,26 @@ def tick(s,t,rows):
         for name in NAMES:
             if name=='Conservative':
                 if not bid or not shop or ask>mid:
+                    skip('Need 3 bids' if not bid else 'No shop price' if not shop else 'Above median',[name])
                     continue
                 target=min(shop*80//100,bid)*90//100
                 required=max(1500,(ask+1809)//10)
             elif name=='Experimental':
                 if rank>.5:
+                    skip('Above lower half',[name])
                     continue
                 target=min(shop*75//100,bid or shop) if shop else bid
                 required=1000
             else:
                 if rank>.5 or cheaper>.60:
+                    skip('Above lower half' if rank>.5 else 'Likely cheaper later',[name])
                     continue
                 target=min(shop*70//100,bid or shop) if shop else bid
                 required=round(600+2200*cheaper)
             target=min(target,limits.get(k,target))
             edge=margin(target,ask)
             if edge<required:
+                skip('Margin too low',[name])
                 continue
             rec=dict(id=uid,sku=k,ask=ask,target=target,edge=edge,verified=bool(bid),capped=k in limits,
                      cheaper=round(cheaper,3),examples=n,required=required)
@@ -163,7 +178,8 @@ def tick(s,t,rows):
                 s['alerts']=(s['alerts']+[dict(rec,t=t)])[-10:]
                 s['seen'][uid]=t
     for name,w in s['accounts'].items():
-        book(w,t,offers[name])
+        book(w,t,offers[name],reasons[name])
+        w['scan']=dict(time=t,models=len(current),outcomes=reasons[name])
     s['seen']={u:v for u,v in s['seen'].items() if t-v<DAY}
 
 def play(s,frames):

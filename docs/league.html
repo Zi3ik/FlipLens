@@ -80,6 +80,10 @@ $('range').textContent=when(s.start)+' → '+when(s.last)
 for(let [n,w] of Object.entries(s.accounts)){
 let c=add(a,'article');add(c,'h3',n);add(c,'small','Available cash');add(c,'strong',eu(w.cash));add(c,'p',desc[n])
 row(c,'Signals',w.signals);row(c,'Entries',w.entries);row(c,'Open cost',eu(w.open.reduce((v,x)=>v+x.ask+1800,0)));row(c,'Model P&L',eu(w.marks))
+row(c,'Max ask now',eu(Math.max(0,Math.min(18200,w.cash-1800))))
+if(w.open.length)add(c,'small','Earliest review '+when(Math.min(...w.open.map(x=>x.t))+86400)+' · requires fresh evidence')
+if(w.scan){let why=add(c,'details');why.dataset.name=n+'-scan';why.open=expanded.includes(why.dataset.name);add(why,'summary','Latest scan · '+w.scan.models+' models')
+for(let [label,count] of Object.entries(w.scan.outcomes).sort((a,b)=>b[1]-a[1]))row(why,label,count)}
 if(w.entries){let d=add(c,'details');d.dataset.name=n;d.open=expanded.includes(n);add(d,'summary',w.open.length+' open · '+(w.entries-w.open.length)+' simulated exits')
 for(let x of [...w.open,...w.closed.slice().reverse()]){let box=add(d,'div','','line');add(box,'b',x.sku);add(box,'div',when(x.t));add(box,'small',x.verified?'Bid evidence':x.capped?'Shop with resale limit':'Shop only');row(box,'Ask',eu(x.ask));row(box,'Est. edge',eu(x.edge));if(x.review)row(box,'Model P&L',eu(x.net))}
 if(w.entries-w.open.length>30)add(d,'small','Latest 30 exits shown')}}

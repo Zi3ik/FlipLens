@@ -158,7 +158,7 @@ export default function PaperBot({models,close,feed,repo}){
  <div className="botHead"><Bot size={24}/><h2>Paper Bot</h2><span>Simulation</span>
  <button aria-label="Refresh bot" disabled={busy} onClick={()=>retry(x=>x+1)}><RefreshCw size={16}/></button><button aria-label="Close bot" onClick={close}><X size={19}/></button></div>
  <p role="status">{err?'Refresh failed. ':''}{d?(Date.now()/1000-d.last>1200?'Delayed · ':'Last scan · ')+stamp(d.last)+' Vienna':busy?'Loading simulation…':'Report unavailable. Try refresh.'}</p>
- <div className="botTabs">{['Decisions','Portfolio','Learning','Sales'].map((name,i)=><button key={i} aria-pressed={tab===i} onClick={()=>{choose(i);dialog.current.scrollTop=0}}>{name}</button>)}</div>
+ <ForwardOverview runtime={React} report={d} feed={feed} attempt={attempt}/><div className="botTabs">{['Decisions','Portfolio','Learning','Sales'].map((name,i)=><button key={i} aria-pressed={tab===i} onClick={()=>{choose(i);dialog.current.scrollTop=0}}>{name}</button>)}</div>
  {d&&<>
  {tab===0&&paperActivity(d,React.createElement,Stats,stamp)}
  {tab===1?<Portfolio d={d} models={models}/>:tab===2?<Learning d={d}/>:tab===3?<Sales d={d} models={models}/>:<div className="botList">{list.length?list.map(r=><Trade item={r} key={r.id+'-'+r.t} model={models[r.sku]} evidence={d.evidence?.[r.sku]}/>):<p className="botEmpty">No retail matches in this scan.</p>}</div>}
@@ -177,7 +177,7 @@ function paperActivity(d,h,stats,format){
  const line=t=>h('p',null,t)
  const reasons=obj=>Object.entries(obj).sort((a,b)=>b[1]-a[1]).map(([why,n])=>h('p',{key:why},n+' · '+why))
  return h('section',null,
-  grid([['Models now',d.models],['Priced now',d.picks.length],['Buys now',d.picks.filter(x=>x.funded).length]]),
+  grid([['Models now',d.models],['Priced now',d.picks.length],['Buys this scan',d.picks.filter(x=>x.funded).length]]),
   line('Latest scan · '+d.active+' live lots. '+(d.coverage?.matched??0)+' priced models with 3+ final bids.'),
   s&&h('details',{className:'botRules'},h('summary',null,'Latest scan · skipped models'),
     line(s.unpriced+' without a shop price, including '+s.bidOnly+' with a bid median. Only the lowest live ask per priced model is evaluated.'),...reasons(s.current)),
@@ -187,4 +187,43 @@ function paperActivity(d,h,stats,format){
    line(s.inBudget+' within budget · '+s.withBids+' with 3+ bids · '+s.both+' met both. '+s.signals+' entry signals before account checks.'),
    ...reasons(s.reasons)),
   line('All runs including legacy · '+d.decisions.toLocaleString('en-GB')+' decisions since '+format(d.start)))
+}
+
+function ForwardOverview({runtime,report,feed,attempt}){
+ const h=runtime.createElement
+ const [live,setLive]=runtime.useState(null),[failed,setFailed]=runtime.useState(false)
+ runtime.useEffect(()=>{
+  let active=true
+  async function poll(){
+   try{
+    const url=feed.replace('observations.json','history/league.json')+'?t='+Math.floor(Date.now()/60000)
+    const r=await fetch(url,{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(18000)})
+    if(!r.ok)throw Error()
+    const {live:s}=await r.json()
+    if(!s?.accounts)throw Error()
+    if(active){setLive(s);setFailed(false)}
+   }catch{if(active)setFailed(true)}
+  }
+  poll()
+  const timer=setInterval(poll,60000)
+  return ()=>{active=false;clearInterval(timer)}
+ },[feed,attempt])
+ const eur=x=>(x/100).toLocaleString('en-IE',{style:'currency',currency:'EUR'})
+ const time=t=>new Date(t*1000).toLocaleString('en-GB',{timeZone:'Europe/Vienna',day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'})
+ const stats=report?.accountStats
+ return h('section',{style:{background:'#16191f',borderRadius:16,padding:14,marginBottom:14}},
+ h('a',{href:'./league.html',style:{color:'#95e0c3',fontWeight:650}},'Strategy Lab · virtual accounts ↗'),
+ h('p',null,failed?'Refresh failed · check Strategy Lab':live?(Date.now()/1000-live.last>240?'Delayed · ':'')+live.frames+' scans · '+time(live.last)+' Vienna':'Loading accounts…'),
+ live&&Object.entries(live.accounts).map(([name,w])=>{
+ const last=Math.max(0,...w.open.map(x=>x.t),...w.closed.map(x=>x.t))
+ return h('details',{key:name,style:{padding:'9px 0',borderTop:'1px solid #34383e'}},
+ h('summary',{style:{cursor:'pointer',fontSize:14}},name+' · '+w.entries+' buys · '+eur(w.cash)+' free'),
+ h('p',null,w.open.length+' open · '+(w.entries-w.open.length)+' simulated exits · Max ask '+eur(Math.max(0,Math.min(w.cash-1800,18200)))),
+ last>0&&h('p',null,'Last buy '+time(last)+' Vienna. Exit review after 24h with fresh price evidence.'),
+ w.scan&&h('p',null,'Latest scan · '+Object.entries(w.scan.outcomes).sort((a,b)=>b[1]-a[1]).map(([k,v])=>v+' '+k).join(' · ')),
+ ...w.open.map(x=>h('p',{key:x.id},x.sku+' · '+eur(x.ask)+' + €18 · '+time(x.t))))
+ }),
+ h('p',null,'Each strategy has its own €1,000. Open positions tie up cash.'),
+ h('strong',null,'Separate Paper Bot account'+(report?.wallet?' · '+report.wallet.buys+' buys':'')),
+ stats&&h('p',null,stats.both+' of '+stats.decisions+' decisions had both 3+ final bids and an ask up to €182. Tabs below cover this account only.'))
 }
