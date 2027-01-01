@@ -97,7 +97,7 @@
       "break_even": 85.42,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 141,
+      "affordable": 140,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -131,7 +131,7 @@
       "break_even": 109.14,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 135,
+      "affordable": 136,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -142,22 +142,22 @@
       "collection_query": "\"Vincero\" Chrono S2 blue brown"
     },
     {
-      "sku": "H-89040515",
-      "reference": "H-89040515",
-      "ask": 41.98,
+      "sku": "BRO-ROS-S43",
+      "reference": "BRO-ROS-S43",
+      "ask": 62.66,
       "shop": null,
-      "break_even": 69.75,
+      "break_even": 93.8,
       "bids": 0,
       "supplementary": 0,
       "affordable": 133,
       "reason": "High volume",
-      "brand": "Esprit",
-      "model": "Ocean Vibes Uhr 44mm Schwarzes Zifferblatt Schwarzes Armband",
+      "brand": "Vincero",
+      "model": "The Chrono S2 - Roségold",
       "search_variants": [
-        "H89040515",
-        "H 89040515"
+        "BROROSS43",
+        "BRO ROS S43"
       ],
-      "collection_query": "\"Esprit\" Ocean Vibes Uhr 44mm Schwarzes Zifferblatt Schwarzes Armband"
+      "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
     },
     {
       "sku": "025891",
