@@ -114,7 +114,7 @@
       "break_even": 109.14,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 138,
+      "affordable": 139,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -132,7 +132,7 @@
       "break_even": 85.42,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 137,
+      "affordable": 138,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -149,7 +149,7 @@
       "break_even": 74.45,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 134,
+      "affordable": 135,
       "reason": "High volume",
       "brand": "Esprit",
       "model": "Ocean Vibes Uhr 44mm Grünes Zifferblatt Grünes Armband",
@@ -210,5 +210,5 @@
     }
   ],
   "eligible": 830,
-  "targetLots": 887
+  "targetLots": 890
 }
