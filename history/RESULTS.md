@@ -40,7 +40,7 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 | M001-431-11-031-92 | 3 | 380.00 | — | 457.37 | -148.57 |
 | M001-431-22-031-92 | 2 | — | — | 416.79 | — |
 | M001-431-22-036-92 | 3 | 431.00 | — | 444.89 | -92.23 |
-| M005-430-22-031-80 | 4 | 375.00 | — | 389.52 | -85.02 |
+| M005-430-22-031-80 | 4 | 375.00 | — | 339.34 | -34.84 |
 | M016-430-16-031-80 | 1 | — | — | 223.84 | — |
 | NJ0151-88L | 5 | 180.00 | — | 175.16 | -38.36 |
 | RA-AA0C01B39B | 1 | — | — | 133.35 | — |
@@ -49,9 +49,9 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 
 ## Where the spread disappears
 
-Of 2318 matched auction IDs across 20 references, 6 had a positive spread before costs, 1 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
+Of 2319 matched auction IDs across 20 references, 7 had a positive spread before costs, 1 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
 
-Of 31272 asks at or below €182, 11 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
+Of 31278 asks at or below €182, 11 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
 
 [Per-reference figures in cents](economics.json)
 
@@ -79,8 +79,8 @@ Research only. No pooling with direct bids. Prices in EUR, before seller costs. 
 | MK4741 | 163.63 | 111.05 | 150.06 | [eBay](https://www.ebay.com/itm/117226132379) | 2026-07-13 | 109.42 | New with box and papers |
 | MK4742 | 183.85 | 123.96 | 165.07 | [eBay](https://www.ebay.de/itm/188778541428) | 2026-12-14 | 130.14 | New with box and papers |
 | MK4742 | 183.85 | 123.96 | 165.07 | [eBay](https://www.ebay.com/itm/117146703861) | 2026-06-22 | 122.21 | New with box and papers |
-| MK4826 | 186.60 | 124.89 | 166.16 | [eBay](https://www.ebay.de/itm/298153060069) | 2026-10-23 | 114.99 | New with box and papers |
-| MK4826 | 186.60 | 124.89 | 166.16 | [eBay](https://www.ebay.co.uk/itm/358253433311) | 2026-09-24 | 126.76 (∗) | New with box and papers |
+| MK4826 | 186.60 | 130.78 | 173.00 | [eBay](https://www.ebay.de/itm/298153060069) | 2026-10-23 | 114.99 | New with box and papers |
+| MK4826 | 186.60 | 130.78 | 173.00 | [eBay](https://www.ebay.co.uk/itm/358253433311) | 2026-09-24 | 126.76 (∗) | New with box and papers |
 | MK4843 | 170.32 | 113.51 | 152.92 | [eBay](https://www.ebay.co.uk/itm/267612557391) | 2026-08-21 | 157.58 | New without box or papers |
 | MK4999 | 208.05 | 95.10 | 131.52 | [eBay](https://www.ebay.com/itm/137376037339) | 2026-11-03 | 195.01 | New with box and papers |
 | MK8281 | — | 136.61 | 179.78 | [eBay](https://www.ebay.co.uk/itm/398444065760) | ≈ 2026-09-30 | 52.65 (∗) | Pre-owned - Good |
