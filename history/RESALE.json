@@ -9,7 +9,7 @@
       "break_even": 180.87,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 69,
+      "affordable": 68,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -210,5 +210,5 @@
     }
   ],
   "eligible": 832,
-  "targetLots": 946
+  "targetLots": 945
 }
