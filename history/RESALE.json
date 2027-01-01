@@ -9,7 +9,7 @@
       "break_even": 175.99,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 65,
+      "affordable": 64,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -95,7 +95,7 @@
       "break_even": 85.42,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 142,
+      "affordable": 141,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -147,7 +147,7 @@
       "break_even": 74.45,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 136,
+      "affordable": 135,
       "reason": "High volume",
       "brand": "Esprit",
       "model": "Ocean Vibes Uhr 44mm Grünes Zifferblatt Grünes Armband",
@@ -208,5 +208,5 @@
     }
   ],
   "eligible": 829,
-  "targetLots": 842
+  "targetLots": 839
 }
