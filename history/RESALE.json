@@ -63,7 +63,7 @@
       "break_even": 75.77,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 84,
+      "affordable": 83,
       "reason": "Retail gap",
       "brand": "Daniel Wellington",
       "model": "Classic Mesh Onyx Black",
@@ -114,7 +114,7 @@
       "break_even": 98.5,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 140,
+      "affordable": 141,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -142,22 +142,22 @@
       "collection_query": "\"Vincero\" Chrono S2 blue brown"
     },
     {
-      "sku": "BRO-ROS-S43",
-      "reference": "BRO-ROS-S43",
-      "ask": 62.66,
+      "sku": "H-89040515",
+      "reference": "H-89040515",
+      "ask": 41.98,
       "shop": null,
-      "break_even": 93.8,
+      "break_even": 69.75,
       "bids": 0,
       "supplementary": 0,
       "affordable": 133,
       "reason": "High volume",
-      "brand": "Vincero",
-      "model": "The Chrono S2 - Roségold",
+      "brand": "Esprit",
+      "model": "Ocean Vibes Uhr 44mm Schwarzes Zifferblatt Schwarzes Armband",
       "search_variants": [
-        "BROROSS43",
-        "BRO ROS S43"
+        "H89040515",
+        "H 89040515"
       ],
-      "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
+      "collection_query": "\"Esprit\" Ocean Vibes Uhr 44mm Schwarzes Zifferblatt Schwarzes Armband"
     },
     {
       "sku": "025891",
