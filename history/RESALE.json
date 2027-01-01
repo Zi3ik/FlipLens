@@ -26,7 +26,7 @@
       "break_even": 175.99,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 63,
+      "affordable": 62,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -55,21 +55,6 @@
       "collection_query": "\"Orient\" Symphony III white dial automatic"
     },
     {
-      "sku": "025279",
-      "reference": "025279",
-      "ask": 32.29,
-      "shop": 149.0,
-      "break_even": 58.48,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 81,
-      "reason": "Retail gap",
-      "brand": "Ice-Watch",
-      "model": "Ice Fit RT 3.0 Black 40mm",
-      "search_variants": [],
-      "collection_query": "\"Ice-Watch\" Ice Fit RT 3.0 Black 40mm"
-    },
-    {
       "sku": "DW00100850",
       "reference": "DW00100850",
       "ask": 60.85,
@@ -85,6 +70,23 @@
         "DW 00100850"
       ],
       "collection_query": "\"Daniel Wellington\" Quadro Mini Arch 3-Link Weiß Sunray Gold"
+    },
+    {
+      "sku": "DW00100872",
+      "reference": "DW00100872",
+      "ask": 77.48,
+      "shop": 238.55,
+      "break_even": 111.03,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 90,
+      "reason": "Retail gap",
+      "brand": "Daniel Wellington",
+      "model": "Iconic Chronograph Arch 5-Link Off-White Panda Silber",
+      "search_variants": [
+        "DW 00100872"
+      ],
+      "collection_query": "\"Daniel Wellington\" Iconic Chronograph Arch 5-Link Off-White Panda Silber"
     },
     {
       "sku": "FS6030",
@@ -111,7 +113,7 @@
       "break_even": 103.52,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 137,
+      "affordable": 136,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -128,7 +130,7 @@
       "break_even": 95.57,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 137,
+      "affordable": 136,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Roségold",
@@ -164,7 +166,7 @@
       "break_even": 59.97,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 31,
+      "affordable": 32,
       "reason": "Daily rotation",
       "brand": "Ice-Watch",
       "model": "Smart SQ 2.0 Blau Milanese",
@@ -207,5 +209,5 @@
     }
   ],
   "eligible": 828,
-  "targetLots": 869
+  "targetLots": 876
 }

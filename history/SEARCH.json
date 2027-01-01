@@ -2,7 +2,7 @@
   {
     "sku": "AR60086",
     "reference": "AR60086",
-    "auctions": 121,
+    "auctions": 122,
     "affordable": 1,
     "bids_valid_next_week": 2,
     "paper_priority": false,
@@ -19,7 +19,7 @@
     "sku": "RA-AA0C01B39B",
     "reference": "RA-AA0C01B39B",
     "auctions": 86,
-    "affordable": 63,
+    "affordable": 62,
     "bids_valid_next_week": 1,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"RA-AA0C01B39B\"",
@@ -86,8 +86,8 @@
   {
     "sku": "1514117",
     "reference": "1514117",
-    "auctions": 93,
-    "affordable": 9,
+    "auctions": 92,
+    "affordable": 8,
     "bids_valid_next_week": 1,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"1514117\"",
@@ -100,7 +100,7 @@
   {
     "sku": "C034-455-16-087-01",
     "reference": "C034.455.16.087.01",
-    "auctions": 97,
+    "auctions": 98,
     "affordable": 3,
     "bids_valid_next_week": 1,
     "paper_priority": false,
@@ -132,10 +132,27 @@
     "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
   },
   {
+    "sku": "BRO-BLU-S45",
+    "reference": "BRO-BLU-S45",
+    "auctions": 136,
+    "affordable": 136,
+    "bids_valid_next_week": 0,
+    "paper_priority": false,
+    "query": "site:catawiki.com/en/l/ \"BRO-BLU-S45\"",
+    "alternative": "site:catawiki.com/nl/l/ \"BRO-BLU-S45\"",
+    "brand": "Vincero",
+    "model": "The Chrono S2 - Blau/Braun Uhr",
+    "search_variants": [
+      "BROBLUS45",
+      "BRO BLU S45"
+    ],
+    "collection_query": "\"Vincero\" Chrono S2 blue brown"
+  },
+  {
     "sku": "BRO-ROS-S43",
     "reference": "BRO-ROS-S43",
-    "auctions": 137,
-    "affordable": 137,
+    "auctions": 136,
+    "affordable": 136,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"BRO-ROS-S43\"",
@@ -149,26 +166,10 @@
     "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
   },
   {
-    "sku": "FS6032",
-    "reference": "FS6032",
-    "auctions": 137,
-    "affordable": 137,
-    "bids_valid_next_week": 0,
-    "paper_priority": false,
-    "query": "site:catawiki.com/en/l/ \"FS6032\"",
-    "alternative": "site:catawiki.com/nl/l/ \"FS6032\"",
-    "brand": "Fossil",
-    "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
-    "search_variants": [
-      "FS 6032"
-    ],
-    "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
-  },
-  {
     "sku": "1514118",
     "reference": "1514118",
     "auctions": 106,
-    "affordable": 12,
+    "affordable": 11,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"1514118\"",
@@ -195,26 +196,10 @@
     "collection_query": "\"Michael Kors\" Micro Lexington Pavé Goldton"
   },
   {
-    "sku": "FS6108",
-    "reference": "FS6108",
-    "auctions": 133,
-    "affordable": 130,
-    "bids_valid_next_week": 0,
-    "paper_priority": true,
-    "query": "site:catawiki.com/en/l/ \"FS6108\"",
-    "alternative": "site:catawiki.com/nl/l/ \"FS6108\"",
-    "brand": "Fossil",
-    "model": "Everett 44mm Chronograph Braunes Leder",
-    "search_variants": [
-      "FS 6108"
-    ],
-    "collection_query": "\"Fossil\" Everett 44mm Chronograph Braunes Leder"
-  },
-  {
     "sku": "AX1720",
     "reference": "AX1720",
     "auctions": 112,
-    "affordable": 81,
+    "affordable": 82,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"AX1720\"",
@@ -245,7 +230,7 @@
   {
     "sku": "MK4979",
     "reference": "MK4979",
-    "auctions": 42,
+    "auctions": 41,
     "affordable": 18,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -275,6 +260,23 @@
     "collection_query": "\"Michael Kors\" Lexington green dial 26mm"
   },
   {
+    "sku": "1-2117ZM",
+    "reference": "1-2117ZM",
+    "auctions": 56,
+    "affordable": 44,
+    "bids_valid_next_week": 0,
+    "paper_priority": true,
+    "query": "site:catawiki.com/en/l/ \"1-2117ZM\"",
+    "alternative": "site:catawiki.com/nl/l/ \"1-2117ZM\"",
+    "brand": "Jacques Lemans",
+    "model": "Liverpool Graues Zifferblatt Gold Zweifarbiges Gehäuse Stahl 44mm",
+    "search_variants": [
+      "12117ZM",
+      "1 2117ZM"
+    ],
+    "collection_query": "\"Jacques Lemans\" Liverpool Graues Zifferblatt Gold Zweifarbiges Gehäuse Stahl 44mm"
+  },
+  {
     "sku": "DZ7484",
     "reference": "DZ7484",
     "auctions": 90,
@@ -293,8 +295,8 @@
   {
     "sku": "AX4191",
     "reference": "AX4191",
-    "auctions": 88,
-    "affordable": 81,
+    "auctions": 87,
+    "affordable": 80,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"AX4191\"",
@@ -373,25 +375,9 @@
     "collection_query": "\"Citizen\" TSUYOSA Automatic Blaues Zifferblatt Edelstahlarmband"
   },
   {
-    "sku": "AR60087",
-    "reference": "AR60087",
-    "auctions": 122,
-    "affordable": 2,
-    "bids_valid_next_week": 6,
-    "paper_priority": false,
-    "query": "site:catawiki.com/en/l/ \"AR60087\"",
-    "alternative": "site:catawiki.com/nl/l/ \"AR60087\"",
-    "brand": "Armani",
-    "model": "Sea Explorer Automatic Watch Blau 42.5mm",
-    "search_variants": [
-      "AR 60087"
-    ],
-    "collection_query": "\"Armani\" Sea Explorer Automatic Watch Blau 42.5mm"
-  },
-  {
     "sku": "AR60092",
     "reference": "AR60092",
-    "auctions": 119,
+    "auctions": 120,
     "affordable": 2,
     "bids_valid_next_week": 4,
     "paper_priority": false,
@@ -403,5 +389,21 @@
       "AR 60092"
     ],
     "collection_query": "\"Armani\" Antonio Automatic Watch Silber"
+  },
+  {
+    "sku": "AR60087",
+    "reference": "AR60087",
+    "auctions": 123,
+    "affordable": 2,
+    "bids_valid_next_week": 6,
+    "paper_priority": false,
+    "query": "site:catawiki.com/en/l/ \"AR60087\"",
+    "alternative": "site:catawiki.com/nl/l/ \"AR60087\"",
+    "brand": "Armani",
+    "model": "Sea Explorer Automatic Watch Blau 42.5mm",
+    "search_variants": [
+      "AR 60087"
+    ],
+    "collection_query": "\"Armani\" Sea Explorer Automatic Watch Blau 42.5mm"
   }
 ]
