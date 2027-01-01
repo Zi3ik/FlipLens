@@ -1225,5 +1225,15 @@
       "checked": "2026-12-31",
       "condition": "Used, scratches and wear, running when listed. Battery life unknown"
     }
-  ]
+  ],
+  "tracked": {
+    "109669225": {
+      "sku": "AR60090",
+      "first": 1798795379
+    },
+    "109698677": {
+      "sku": "AR60086",
+      "first": 1798795379
+    }
+  }
 }
