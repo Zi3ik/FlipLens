@@ -34,6 +34,23 @@
     "collection_query": "\"Orient\" Symphony III white dial automatic"
   },
   {
+    "sku": "GM-2100LXB-1A",
+    "reference": "GM-2100LXB-1A",
+    "auctions": 23,
+    "affordable": 23,
+    "bids_valid_next_week": 1,
+    "paper_priority": false,
+    "query": "site:catawiki.com/en/l/ \"GM-2100LXB-1A\"",
+    "alternative": "site:catawiki.com/nl/l/ \"GM-2100LXB-1A\"",
+    "brand": "Casio",
+    "model": "GM-2100LXB-1A",
+    "search_variants": [
+      "GM2100LXB1A",
+      "GM 2100LXB 1A"
+    ],
+    "collection_query": "\"Casio\" GM-2100LXB-1A"
+  },
+  {
     "sku": "GM-2100LXB-1A9",
     "reference": "GM-2100LXB-1A9",
     "auctions": 23,
@@ -51,26 +68,9 @@
     "collection_query": "\"Casio\" GM-2100LXB-1A9"
   },
   {
-    "sku": "GM-2100LXB-1A",
-    "reference": "GM-2100LXB-1A",
-    "auctions": 22,
-    "affordable": 22,
-    "bids_valid_next_week": 1,
-    "paper_priority": false,
-    "query": "site:catawiki.com/en/l/ \"GM-2100LXB-1A\"",
-    "alternative": "site:catawiki.com/nl/l/ \"GM-2100LXB-1A\"",
-    "brand": "Casio",
-    "model": "GM-2100LXB-1A",
-    "search_variants": [
-      "GM2100LXB1A",
-      "GM 2100LXB 1A"
-    ],
-    "collection_query": "\"Casio\" GM-2100LXB-1A"
-  },
-  {
     "sku": "1514117",
     "reference": "1514117",
-    "auctions": 105,
+    "auctions": 106,
     "affordable": 16,
     "bids_valid_next_week": 1,
     "paper_priority": true,
@@ -102,8 +102,8 @@
   {
     "sku": "FS6032",
     "reference": "FS6032",
-    "auctions": 142,
-    "affordable": 142,
+    "auctions": 141,
+    "affordable": 141,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"FS6032\"",
@@ -118,8 +118,8 @@
   {
     "sku": "FS6030",
     "reference": "FS6030",
-    "auctions": 141,
-    "affordable": 141,
+    "auctions": 140,
+    "affordable": 140,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"FS6030\"",
@@ -166,20 +166,20 @@
     "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
   },
   {
-    "sku": "MK4986",
-    "reference": "MK4986",
+    "sku": "MK9207",
+    "reference": "MK9207",
     "auctions": 88,
-    "affordable": 88,
+    "affordable": 32,
     "bids_valid_next_week": 0,
     "paper_priority": true,
-    "query": "site:catawiki.com/en/l/ \"MK4986\"",
-    "alternative": "site:catawiki.com/nl/l/ \"MK4986\"",
+    "query": "site:catawiki.com/en/l/ \"MK9207\"",
+    "alternative": "site:catawiki.com/nl/l/ \"MK9207\"",
     "brand": "Michael Kors",
-    "model": "Petite Lexington Green Dial",
+    "model": "Oversized Lexington Zweifarbig",
     "search_variants": [
-      "MK 4986"
+      "MK 9207"
     ],
-    "collection_query": "\"Michael Kors\" Lexington green dial 26mm"
+    "collection_query": "\"Michael Kors\" Oversized Lexington Zweifarbig"
   },
   {
     "sku": "1514118",
@@ -230,8 +230,8 @@
   {
     "sku": "DW00100873",
     "reference": "DW00100873",
-    "auctions": 89,
-    "affordable": 89,
+    "auctions": 90,
+    "affordable": 90,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"DW00100873\"",
@@ -260,6 +260,22 @@
     "collection_query": "\"Michael Kors\" Mini Lexington Pavé Silberton"
   },
   {
+    "sku": "MK4986",
+    "reference": "MK4986",
+    "auctions": 88,
+    "affordable": 88,
+    "bids_valid_next_week": 0,
+    "paper_priority": true,
+    "query": "site:catawiki.com/en/l/ \"MK4986\"",
+    "alternative": "site:catawiki.com/nl/l/ \"MK4986\"",
+    "brand": "Michael Kors",
+    "model": "Petite Lexington Green Dial",
+    "search_variants": [
+      "MK 4986"
+    ],
+    "collection_query": "\"Michael Kors\" Lexington green dial 26mm"
+  },
+  {
     "sku": "DZ7484",
     "reference": "DZ7484",
     "auctions": 96,
@@ -274,23 +290,6 @@
       "DZ 7484"
     ],
     "collection_query": "\"Diesel\" Mr. Daddy zweifarbige Edelstahl-Uhr"
-  },
-  {
-    "sku": "1-2218B",
-    "reference": "1-2218B",
-    "auctions": 69,
-    "affordable": 69,
-    "bids_valid_next_week": 0,
-    "paper_priority": true,
-    "query": "site:catawiki.com/en/l/ \"1-2218B\"",
-    "alternative": "site:catawiki.com/nl/l/ \"1-2218B\"",
-    "brand": "Jacques Lemans",
-    "model": "Antwerpen Blaues Zifferblatt 25x26mm",
-    "search_variants": [
-      "12218B",
-      "1 2218B"
-    ],
-    "collection_query": "\"Jacques Lemans\" Antwerpen Blaues Zifferblatt 25x26mm"
   },
   {
     "sku": "AX4191",
@@ -360,7 +359,7 @@
   {
     "sku": "AR60092",
     "reference": "AR60092",
-    "auctions": 127,
+    "auctions": 126,
     "affordable": 4,
     "bids_valid_next_week": 4,
     "paper_priority": false,
@@ -376,7 +375,7 @@
   {
     "sku": "AI2008-70070-300-0",
     "reference": "AI2008-70070-300-0",
-    "auctions": 110,
+    "auctions": 111,
     "affordable": 3,
     "bids_valid_next_week": 15,
     "paper_priority": false,
@@ -393,7 +392,7 @@
   {
     "sku": "AR60087",
     "reference": "AR60087",
-    "auctions": 120,
+    "auctions": 119,
     "affordable": 2,
     "bids_valid_next_week": 6,
     "paper_priority": false,

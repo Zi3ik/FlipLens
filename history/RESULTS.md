@@ -39,7 +39,7 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 | GM-2100LXB-1A9 | 1 | — | — | 131.44 | — |
 | M001-431-11-031-92 | 3 | 380.00 | — | 457.37 | -148.57 |
 | M001-431-22-031-92 | 2 | — | — | 416.79 | — |
-| M001-431-22-036-92 | 3 | 431.00 | — | 524.04 | -171.38 |
+| M001-431-22-036-92 | 3 | 431.00 | — | 444.89 | -92.23 |
 | M005-430-22-031-80 | 4 | 375.00 | — | 389.52 | -85.02 |
 | M016-430-16-031-80 | 1 | — | — | 222.27 | — |
 | NJ0151-88L | 5 | 180.00 | — | 175.16 | -38.36 |
@@ -51,7 +51,7 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 
 Of 2322 matched auction IDs across 20 references, 6 had a positive spread before costs, 1 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
 
-Of 31255 asks at or below €182, 11 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
+Of 31254 asks at or below €182, 11 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
 
 [Per-reference figures in cents](economics.json)
 
