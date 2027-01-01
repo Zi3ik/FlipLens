@@ -79,7 +79,7 @@
       "break_even": 91.69,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 45,
+      "affordable": 44,
       "reason": "Retail gap",
       "brand": "Daniel Wellington",
       "model": "Quadro Mini Arch 3-Link Weiß Sunray Gold",
@@ -96,7 +96,7 @@
       "break_even": 98.5,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 140,
+      "affordable": 141,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -123,24 +123,6 @@
       "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
     },
     {
-      "sku": "BRO-ROS-S43",
-      "reference": "BRO-ROS-S43",
-      "ask": 64.19,
-      "shop": null,
-      "break_even": 95.57,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 136,
-      "reason": "High volume",
-      "brand": "Vincero",
-      "model": "The Chrono S2 - Roségold",
-      "search_variants": [
-        "BROROSS43",
-        "BRO ROS S43"
-      ],
-      "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
-    },
-    {
       "sku": "BRO-BLU-S45",
       "reference": "BRO-BLU-S45",
       "ask": 75.86,
@@ -157,6 +139,24 @@
         "BRO BLU S45"
       ],
       "collection_query": "\"Vincero\" Chrono S2 blue brown"
+    },
+    {
+      "sku": "BRO-ROS-S43",
+      "reference": "BRO-ROS-S43",
+      "ask": 64.19,
+      "shop": null,
+      "break_even": 95.57,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 135,
+      "reason": "High volume",
+      "brand": "Vincero",
+      "model": "The Chrono S2 - Roségold",
+      "search_variants": [
+        "BROROSS43",
+        "BRO ROS S43"
+      ],
+      "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
     },
     {
       "sku": "025891",
@@ -198,7 +198,7 @@
       "break_even": 76.55,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 45,
+      "affordable": 46,
       "reason": "Daily rotation",
       "brand": "Daniel Wellington",
       "model": "Quadro Pressed Sheffield Gold",
