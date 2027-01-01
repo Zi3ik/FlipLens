@@ -1,12 +1,12 @@
 {
   "counts": {
     "afterFee": 1,
-    "budget": 31242,
-    "budgetMatched": 15,
+    "budget": 31225,
+    "budgetMatched": 14,
     "budgetPositive": 0,
-    "gross": 6,
-    "matched": 2329,
-    "observed": 66581,
+    "gross": 5,
+    "matched": 2328,
+    "observed": 66573,
     "positive": 0
   },
   "models": {
@@ -44,7 +44,7 @@
       "affordable": 0,
       "auction": "01a2cd66-7f04-7cd1-9959-221687d6441c",
       "ceiling": 13465,
-      "lots": 121,
+      "lots": 122,
       "low": 20813,
       "median": 17750,
       "net": -7348,
@@ -64,7 +64,7 @@
       "affordable": 3,
       "auction": "01a2ce32-73f3-7410-87fc-fe0a8e282155",
       "ceiling": 15830,
-      "lots": 108,
+      "lots": 109,
       "low": 17517,
       "median": 20500,
       "net": -1687,
@@ -74,7 +74,7 @@
       "affordable": 0,
       "auction": "01a2cdab-f5d8-7bc2-a858-bd5898623fc1",
       "ceiling": 17120,
-      "lots": 123,
+      "lots": 124,
       "low": 22676,
       "median": 22000,
       "net": -5556,
@@ -94,7 +94,7 @@
       "affordable": 0,
       "auction": "01a2cd77-2101-7072-9c69-f12910d75066",
       "ceiling": 14239,
-      "lots": 125,
+      "lots": 124,
       "low": 27820,
       "median": 18650,
       "net": -13581,
@@ -164,7 +164,7 @@
       "affordable": 8,
       "auction": "01a2cb3f-c37a-7243-a87f-f1ac2467f16c",
       "ceiling": 10541,
-      "lots": 128,
+      "lots": 127,
       "low": 15814,
       "median": 14350,
       "net": -5273,
@@ -184,7 +184,7 @@
       "affordable": 0,
       "auction": "01a2ca1d-d795-7911-9ff7-c323d9a64a86",
       "ceiling": 35266,
-      "lots": 116,
+      "lots": 115,
       "low": 51090,
       "median": 43100,
       "net": -15824,
@@ -201,15 +201,15 @@
       "time": "2026-12-31T17:19:19.735000+00:00"
     },
     "NJ0151-88L": {
-      "affordable": 2,
+      "affordable": 1,
       "auction": "01a2cded-4e83-7023-b792-8f424b0db1da",
       "ceiling": 13680,
-      "lots": 134,
+      "lots": 133,
       "low": 17516,
       "median": 18000,
       "net": -3836,
       "time": "2026-12-31T21:15:41.540456+00:00"
     }
   },
-  "through": "2027-01-01T02:05:37.904162+00:00"
+  "through": "2027-01-01T02:10:36.977739+00:00"
 }
