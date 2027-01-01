@@ -62,7 +62,7 @@
       "break_even": 91.69,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 44,
+      "affordable": 45,
       "reason": "Retail gap",
       "brand": "Daniel Wellington",
       "model": "Quadro Mini Arch 3-Link Weiß Sunray Gold",
@@ -79,7 +79,7 @@
       "break_even": 111.03,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 90,
+      "affordable": 91,
       "reason": "Retail gap",
       "brand": "Daniel Wellington",
       "model": "Iconic Chronograph Arch 5-Link Off-White Panda Silber",
@@ -209,5 +209,5 @@
     }
   ],
   "eligible": 828,
-  "targetLots": 876
+  "targetLots": 878
 }

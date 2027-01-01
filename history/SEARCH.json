@@ -2,7 +2,7 @@
   {
     "sku": "AR60086",
     "reference": "AR60086",
-    "auctions": 122,
+    "auctions": 121,
     "affordable": 1,
     "bids_valid_next_week": 2,
     "paper_priority": false,
@@ -35,7 +35,7 @@
   {
     "sku": "RA-AC0F04S30B",
     "reference": "RA-AC0F04S30B",
-    "auctions": 82,
+    "auctions": 81,
     "affordable": 34,
     "bids_valid_next_week": 1,
     "paper_priority": false,
@@ -52,8 +52,8 @@
   {
     "sku": "GM-2100LXB-1A9",
     "reference": "GM-2100LXB-1A9",
-    "auctions": 21,
-    "affordable": 21,
+    "auctions": 20,
+    "affordable": 20,
     "bids_valid_next_week": 1,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"GM-2100LXB-1A9\"",
@@ -86,7 +86,7 @@
   {
     "sku": "1514117",
     "reference": "1514117",
-    "auctions": 92,
+    "auctions": 93,
     "affordable": 8,
     "bids_valid_next_week": 1,
     "paper_priority": true,
@@ -100,7 +100,7 @@
   {
     "sku": "C034-455-16-087-01",
     "reference": "C034.455.16.087.01",
-    "auctions": 98,
+    "auctions": 97,
     "affordable": 3,
     "bids_valid_next_week": 1,
     "paper_priority": false,
@@ -168,7 +168,7 @@
   {
     "sku": "1514118",
     "reference": "1514118",
-    "auctions": 106,
+    "auctions": 107,
     "affordable": 11,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -198,8 +198,8 @@
   {
     "sku": "AX1720",
     "reference": "AX1720",
-    "auctions": 112,
-    "affordable": 82,
+    "auctions": 111,
+    "affordable": 81,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"AX1720\"",
@@ -260,23 +260,6 @@
     "collection_query": "\"Michael Kors\" Lexington green dial 26mm"
   },
   {
-    "sku": "1-2117ZM",
-    "reference": "1-2117ZM",
-    "auctions": 56,
-    "affordable": 44,
-    "bids_valid_next_week": 0,
-    "paper_priority": true,
-    "query": "site:catawiki.com/en/l/ \"1-2117ZM\"",
-    "alternative": "site:catawiki.com/nl/l/ \"1-2117ZM\"",
-    "brand": "Jacques Lemans",
-    "model": "Liverpool Graues Zifferblatt Gold Zweifarbiges Gehäuse Stahl 44mm",
-    "search_variants": [
-      "12117ZM",
-      "1 2117ZM"
-    ],
-    "collection_query": "\"Jacques Lemans\" Liverpool Graues Zifferblatt Gold Zweifarbiges Gehäuse Stahl 44mm"
-  },
-  {
     "sku": "DZ7484",
     "reference": "DZ7484",
     "auctions": 90,
@@ -291,6 +274,23 @@
       "DZ 7484"
     ],
     "collection_query": "\"Diesel\" Mr. Daddy zweifarbige Edelstahl-Uhr"
+  },
+  {
+    "sku": "1-2218B",
+    "reference": "1-2218B",
+    "auctions": 61,
+    "affordable": 61,
+    "bids_valid_next_week": 0,
+    "paper_priority": true,
+    "query": "site:catawiki.com/en/l/ \"1-2218B\"",
+    "alternative": "site:catawiki.com/nl/l/ \"1-2218B\"",
+    "brand": "Jacques Lemans",
+    "model": "Antwerpen Blaues Zifferblatt 25x26mm",
+    "search_variants": [
+      "12218B",
+      "1 2218B"
+    ],
+    "collection_query": "\"Jacques Lemans\" Antwerpen Blaues Zifferblatt 25x26mm"
   },
   {
     "sku": "AX4191",
@@ -311,8 +311,8 @@
   {
     "sku": "DW00100883",
     "reference": "DW00100883",
-    "auctions": 49,
-    "affordable": 49,
+    "auctions": 50,
+    "affordable": 50,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"DW00100883\"",
@@ -377,7 +377,7 @@
   {
     "sku": "AR60092",
     "reference": "AR60092",
-    "auctions": 120,
+    "auctions": 121,
     "affordable": 2,
     "bids_valid_next_week": 4,
     "paper_priority": false,
@@ -393,7 +393,7 @@
   {
     "sku": "AR60087",
     "reference": "AR60087",
-    "auctions": 123,
+    "auctions": 122,
     "affordable": 2,
     "bids_valid_next_week": 6,
     "paper_priority": false,
