@@ -1,5 +1,5 @@
 {
-  "day": "2026-12-31",
+  "day": "2027-01-01",
   "models": [
     {
       "sku": "RA-AA0C01B39B",
@@ -9,7 +9,7 @@
       "break_even": 167.73,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 71,
+      "affordable": 70,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -77,7 +77,7 @@
       "break_even": 114.88,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 85,
+      "affordable": 84,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -128,7 +128,7 @@
       "break_even": 90.2,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 137,
+      "affordable": 136,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -146,7 +146,7 @@
       "break_even": 87.8,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 134,
+      "affordable": 133,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Roségold",
@@ -157,53 +157,56 @@
       "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
     },
     {
-      "sku": "FS6012",
-      "reference": "FS6012",
-      "ask": 83.86,
-      "shop": 118.49,
-      "break_even": 118.45,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 18,
-      "reason": "Daily rotation",
-      "brand": "Fossil",
-      "model": "Carraway 30mm Drei-Zeiger Braunes Lederarmband Uhr Braun",
-      "search_variants": [
-        "FS 6012"
-      ],
-      "collection_query": "\"Fossil\" Carraway 30mm brown leather"
-    },
-    {
-      "sku": "97B225",
-      "reference": "97B225",
-      "ask": 173.84,
+      "sku": "025891",
+      "reference": "025891",
+      "ask": 33.57,
       "shop": null,
-      "break_even": 223.07,
+      "break_even": 59.97,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 1,
-      "reason": "Daily rotation",
-      "brand": "Bulova",
-      "model": "Hudson Silber 39mm Automatikuhr",
-      "search_variants": [],
-      "collection_query": "\"Bulova\" Hudson automatic 39mm"
-    },
-    {
-      "sku": "024761",
-      "reference": "024761",
-      "ask": 44.61,
-      "shop": null,
-      "break_even": 72.81,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 24,
+      "affordable": 28,
       "reason": "Daily rotation",
       "brand": "Ice-Watch",
-      "model": "ICE Power Sunset Violet Night Pink",
+      "model": "Smart SQ 2.0 Blau Milanese",
       "search_variants": [],
-      "collection_query": "\"Ice-Watch\" ICE Power Sunset Violet Night Pink"
+      "collection_query": "\"Ice-Watch\" Smart SQ 2.0 Blau Milanese"
+    },
+    {
+      "sku": "ES5422",
+      "reference": "ES5422",
+      "ask": 79.27,
+      "shop": null,
+      "break_even": 113.11,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 17,
+      "reason": "Daily rotation",
+      "brand": "Fossil",
+      "model": "Gilmore 28mm Three-Hand zweifarbiges Edelstahl",
+      "search_variants": [
+        "ES 5422"
+      ],
+      "collection_query": "\"Fossil\" Gilmore 28mm Three-Hand zweifarbiges Edelstahl"
+    },
+    {
+      "sku": "D1-SQBJ07",
+      "reference": "D1-SQBJ07",
+      "ask": 101.39,
+      "shop": null,
+      "break_even": 138.83,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 3,
+      "reason": "Daily rotation",
+      "brand": "D1 Milano",
+      "model": "Square Armband Blau",
+      "search_variants": [
+        "D1SQBJ07",
+        "D1 SQBJ07"
+      ],
+      "collection_query": "\"D1 Milano\" Square Armband Blau"
     }
   ],
   "eligible": 833,
-  "targetLots": 892
+  "targetLots": 893
 }
