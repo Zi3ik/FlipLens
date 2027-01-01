@@ -9,7 +9,7 @@
       "break_even": 175.99,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 65,
+      "affordable": 66,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -80,7 +80,7 @@
       "break_even": 84.04,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 75,
+      "affordable": 76,
       "reason": "Retail gap",
       "brand": "Daniel Wellington",
       "model": "Ophelia Mini Rose Gold",
@@ -131,7 +131,7 @@
       "break_even": 109.14,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 136,
+      "affordable": 135,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -210,5 +210,5 @@
     }
   ],
   "eligible": 832,
-  "targetLots": 932
+  "targetLots": 933
 }
