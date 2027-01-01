@@ -1,12 +1,12 @@
 {
   "counts": {
     "afterFee": 1,
-    "budget": 31270,
+    "budget": 31246,
     "budgetMatched": 9,
     "budgetPositive": 0,
     "gross": 6,
-    "matched": 2308,
-    "observed": 66446,
+    "matched": 2313,
+    "observed": 66409,
     "positive": 0
   },
   "models": {
@@ -44,7 +44,7 @@
       "affordable": 0,
       "auction": "01a2d06d-e81b-7041-9e56-274b2c3205be",
       "ceiling": 13465,
-      "lots": 122,
+      "lots": 123,
       "low": 20103,
       "median": 17750,
       "net": -6638,
@@ -64,7 +64,7 @@
       "affordable": 2,
       "auction": "01a2ce32-73f3-7410-87fc-fe0a8e282155",
       "ceiling": 15830,
-      "lots": 111,
+      "lots": 112,
       "low": 17517,
       "median": 20500,
       "net": -1687,
@@ -84,7 +84,7 @@
       "affordable": 0,
       "auction": "01a2ce3d-8ffe-75a1-bbe7-851dd8cc1bcf",
       "ceiling": 13938,
-      "lots": 124,
+      "lots": 125,
       "low": 23169,
       "median": 18300,
       "net": -9231,
@@ -104,7 +104,7 @@
       "affordable": 0,
       "auction": "01a2cc72-fa4f-7b93-90f7-cc655afb1fc9",
       "ceiling": 11530,
-      "lots": 121,
+      "lots": 122,
       "low": 24886,
       "median": 15500,
       "net": -13356,
@@ -114,7 +114,7 @@
       "affordable": 0,
       "auction": "01a2cf8d-0c20-7311-bf01-b5d42c30a65c",
       "ceiling": 92800,
-      "lots": 140,
+      "lots": 141,
       "low": 106848,
       "median": 110000,
       "net": -14048,
@@ -154,7 +154,7 @@
       "affordable": 0,
       "auction": "01a2cff8-50b4-7b93-bd65-0bf000ad2fc8",
       "ceiling": 7660,
-      "lots": 122,
+      "lots": 123,
       "low": 18760,
       "median": 11000,
       "net": -11100,
@@ -204,12 +204,12 @@
       "affordable": 2,
       "auction": "01a2cded-4e83-7023-b792-8f424b0db1da",
       "ceiling": 13680,
-      "lots": 132,
+      "lots": 131,
       "low": 17516,
       "median": 18000,
       "net": -3836,
       "time": "2026-12-31T21:15:41.540456+00:00"
     }
   },
-  "through": "2027-01-01T09:10:37.545602+00:00"
+  "through": "2027-01-01T09:15:38.835142+00:00"
 }
