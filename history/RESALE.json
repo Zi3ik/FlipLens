@@ -96,7 +96,7 @@
       "break_even": 98.5,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 141,
+      "affordable": 140,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -104,24 +104,6 @@
         "FS 6030"
       ],
       "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
-    },
-    {
-      "sku": "BRO-ROS-S43",
-      "reference": "BRO-ROS-S43",
-      "ask": 64.19,
-      "shop": null,
-      "break_even": 95.57,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 134,
-      "reason": "High volume",
-      "brand": "Vincero",
-      "model": "The Chrono S2 - Roségold",
-      "search_variants": [
-        "BROROSS43",
-        "BRO ROS S43"
-      ],
-      "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
     },
     {
       "sku": "BRO-BLU-S45",
@@ -144,9 +126,9 @@
     {
       "sku": "FS6032",
       "reference": "FS6032",
-      "ask": 71.02,
+      "ask": 71.61,
       "shop": 126.5,
-      "break_even": 103.52,
+      "break_even": 104.2,
       "bids": 0,
       "supplementary": 0,
       "affordable": 133,
@@ -157,6 +139,24 @@
         "FS 6032"
       ],
       "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
+    },
+    {
+      "sku": "BRO-ROS-S43",
+      "reference": "BRO-ROS-S43",
+      "ask": 64.19,
+      "shop": null,
+      "break_even": 95.57,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 133,
+      "reason": "High volume",
+      "brand": "Vincero",
+      "model": "The Chrono S2 - Roségold",
+      "search_variants": [
+        "BROROSS43",
+        "BRO ROS S43"
+      ],
+      "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
     },
     {
       "sku": "025891",
@@ -198,7 +198,7 @@
       "break_even": 76.55,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 47,
+      "affordable": 46,
       "reason": "Daily rotation",
       "brand": "Daniel Wellington",
       "model": "Quadro Pressed Sheffield Gold",
@@ -209,5 +209,5 @@
     }
   ],
   "eligible": 830,
-  "targetLots": 874
+  "targetLots": 871
 }
