@@ -2,6 +2,23 @@
   "day": "2027-01-01",
   "models": [
     {
+      "sku": "AR60086",
+      "reference": "AR60086",
+      "ask": 168.21,
+      "shop": null,
+      "break_even": 216.53,
+      "bids": 2,
+      "supplementary": 0,
+      "affordable": 1,
+      "reason": "Near 3 bids",
+      "brand": "Armani",
+      "model": "Sea Explorer Automatic Watch Schwarz 42.5mm",
+      "search_variants": [
+        "AR 60086"
+      ],
+      "collection_query": "\"Armani\" Sea Explorer Automatic Watch Schwarz 42.5mm"
+    },
+    {
       "sku": "RA-AA0C01B39B",
       "reference": "RA-AA0C01B39B",
       "ask": 133.35,
@@ -9,7 +26,7 @@
       "break_even": 175.99,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 65,
+      "affordable": 66,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -27,7 +44,7 @@
       "break_even": 180.18,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 32,
+      "affordable": 33,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Symphony III Classic Watch",
@@ -38,22 +55,19 @@
       "collection_query": "\"Orient\" Symphony III white dial automatic"
     },
     {
-      "sku": "GM-2100LXB-1A9",
-      "reference": "GM-2100LXB-1A9",
-      "ask": 137.59,
-      "shop": null,
-      "break_even": 180.92,
-      "bids": 1,
+      "sku": "025279",
+      "reference": "025279",
+      "ask": 41.02,
+      "shop": 149.0,
+      "break_even": 68.63,
+      "bids": 0,
       "supplementary": 0,
-      "affordable": 20,
-      "reason": "Near 3 bids",
-      "brand": "Casio",
-      "model": "GM-2100LXB-1A9",
-      "search_variants": [
-        "GM2100LXB1A9",
-        "GM 2100LXB 1A9"
-      ],
-      "collection_query": "\"Casio\" GM-2100LXB-1A9"
+      "affordable": 81,
+      "reason": "Retail gap",
+      "brand": "Ice-Watch",
+      "model": "Ice Fit RT 3.0 Black 40mm",
+      "search_variants": [],
+      "collection_query": "\"Ice-Watch\" Ice Fit RT 3.0 Black 40mm"
     },
     {
       "sku": "DW00100850",
@@ -71,23 +85,6 @@
         "DW 00100850"
       ],
       "collection_query": "\"Daniel Wellington\" Quadro Mini Arch 3-Link Weiß Sunray Gold"
-    },
-    {
-      "sku": "DW00100632",
-      "reference": "DW00100632",
-      "ask": 50.26,
-      "shop": 170.05,
-      "break_even": 79.38,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 80,
-      "reason": "Retail gap",
-      "brand": "Daniel Wellington",
-      "model": "Classic Mesh Onyx Black",
-      "search_variants": [
-        "DW 00100632"
-      ],
-      "collection_query": "\"Daniel Wellington\" Classic Mesh Onyx Black"
     },
     {
       "sku": "FS6030",
@@ -114,7 +111,7 @@
       "break_even": 109.14,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 139,
+      "affordable": 138,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -142,22 +139,22 @@
       "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
     },
     {
-      "sku": "H-88875362",
-      "reference": "H-88875362",
-      "ask": 46.02,
+      "sku": "BRO-ROS-S43",
+      "reference": "BRO-ROS-S43",
+      "ask": 64.19,
       "shop": null,
-      "break_even": 74.45,
+      "break_even": 95.57,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 134,
+      "affordable": 133,
       "reason": "High volume",
-      "brand": "Esprit",
-      "model": "Ocean Vibes Uhr 44mm Grünes Zifferblatt Grünes Armband",
+      "brand": "Vincero",
+      "model": "The Chrono S2 - Roségold",
       "search_variants": [
-        "H88875362",
-        "H 88875362"
+        "BROROSS43",
+        "BRO ROS S43"
       ],
-      "collection_query": "\"Esprit\" Ocean Vibes Uhr 44mm Grünes Zifferblatt Grünes Armband"
+      "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
     },
     {
       "sku": "025891",
@@ -209,6 +206,6 @@
       "collection_query": "\"Daniel Wellington\" Quadro Pressed Sheffield Gold"
     }
   ],
-  "eligible": 827,
-  "targetLots": 883
+  "eligible": 828,
+  "targetLots": 865
 }
