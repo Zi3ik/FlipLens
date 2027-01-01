@@ -63,7 +63,7 @@
       "break_even": 91.69,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 41,
+      "affordable": 42,
       "reason": "Retail gap",
       "brand": "Daniel Wellington",
       "model": "Quadro Mini Arch 3-Link Weiß Sunray Gold",
@@ -97,7 +97,7 @@
       "break_even": 98.5,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 142,
+      "affordable": 141,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -114,7 +114,7 @@
       "break_even": 109.14,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 139,
+      "affordable": 138,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -167,7 +167,7 @@
       "break_even": 59.97,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 31,
+      "affordable": 30,
       "reason": "Daily rotation",
       "brand": "Ice-Watch",
       "model": "Smart SQ 2.0 Blau Milanese",
@@ -210,5 +210,5 @@
     }
   ],
   "eligible": 830,
-  "targetLots": 881
+  "targetLots": 879
 }
