@@ -63,7 +63,7 @@
       "break_even": 75.77,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 77,
+      "affordable": 76,
       "reason": "Retail gap",
       "brand": "Daniel Wellington",
       "model": "Classic Mesh Onyx Black",
@@ -107,6 +107,24 @@
       "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
     },
     {
+      "sku": "BRO-BLU-S45",
+      "reference": "BRO-BLU-S45",
+      "ask": 75.86,
+      "shop": null,
+      "break_even": 109.14,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 139,
+      "reason": "High volume",
+      "brand": "Vincero",
+      "model": "The Chrono S2 - Blau/Braun Uhr",
+      "search_variants": [
+        "BROBLUS45",
+        "BRO BLU S45"
+      ],
+      "collection_query": "\"Vincero\" Chrono S2 blue brown"
+    },
+    {
       "sku": "FS6032",
       "reference": "FS6032",
       "ask": 55.46,
@@ -124,24 +142,6 @@
       "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
     },
     {
-      "sku": "BRO-BLU-S45",
-      "reference": "BRO-BLU-S45",
-      "ask": 75.86,
-      "shop": null,
-      "break_even": 109.14,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 138,
-      "reason": "High volume",
-      "brand": "Vincero",
-      "model": "The Chrono S2 - Blau/Braun Uhr",
-      "search_variants": [
-        "BROBLUS45",
-        "BRO BLU S45"
-      ],
-      "collection_query": "\"Vincero\" Chrono S2 blue brown"
-    },
-    {
       "sku": "H-88875362",
       "reference": "H-88875362",
       "ask": 46.02,
@@ -149,7 +149,7 @@
       "break_even": 74.45,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 134,
+      "affordable": 135,
       "reason": "High volume",
       "brand": "Esprit",
       "model": "Ocean Vibes Uhr 44mm Grünes Zifferblatt Grünes Armband",
@@ -210,5 +210,5 @@
     }
   ],
   "eligible": 830,
-  "targetLots": 888
+  "targetLots": 889
 }

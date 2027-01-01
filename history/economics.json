@@ -1,12 +1,12 @@
 {
   "counts": {
     "afterFee": 1,
-    "budget": 31255,
+    "budget": 31258,
     "budgetMatched": 10,
     "budgetPositive": 0,
     "gross": 7,
-    "matched": 2305,
-    "observed": 66386,
+    "matched": 2308,
+    "observed": 66379,
     "positive": 0
   },
   "models": {
@@ -44,7 +44,7 @@
       "affordable": 0,
       "auction": "01a2d06d-e81b-7041-9e56-274b2c3205be",
       "ceiling": 13465,
-      "lots": 123,
+      "lots": 124,
       "low": 20103,
       "median": 17750,
       "net": -6638,
@@ -54,7 +54,7 @@
       "affordable": 0,
       "auction": "01a2ce00-726c-70b0-a376-ca8825b6f6a3",
       "ceiling": 16346,
-      "lots": 114,
+      "lots": 113,
       "low": 24560,
       "median": 21100,
       "net": -8214,
@@ -64,7 +64,7 @@
       "affordable": 2,
       "auction": "01a2ce32-73f3-7410-87fc-fe0a8e282155",
       "ceiling": 15830,
-      "lots": 111,
+      "lots": 112,
       "low": 17517,
       "median": 20500,
       "net": -1687,
@@ -104,7 +104,7 @@
       "affordable": 0,
       "auction": "01a2cc72-fa4f-7b93-90f7-cc655afb1fc9",
       "ceiling": 11530,
-      "lots": 115,
+      "lots": 116,
       "low": 24886,
       "median": 15500,
       "net": -13356,
@@ -154,7 +154,7 @@
       "affordable": 1,
       "auction": "01a2d125-2f52-73f1-ac94-db7c15fc62b7",
       "ceiling": 7660,
-      "lots": 125,
+      "lots": 124,
       "low": 16422,
       "median": 11000,
       "net": -8762,
@@ -164,7 +164,7 @@
       "affordable": 2,
       "auction": "01a2cdcd-95ea-7562-ab75-b16d6a5e7ac5",
       "ceiling": 10541,
-      "lots": 123,
+      "lots": 124,
       "low": 16736,
       "median": 14350,
       "net": -6195,
@@ -204,12 +204,12 @@
       "affordable": 3,
       "auction": "01a2d0a0-62db-7c60-a9ec-84b9d0fb69f8",
       "ceiling": 13680,
-      "lots": 131,
+      "lots": 132,
       "low": 17138,
       "median": 18000,
       "net": -3458,
       "time": "2027-01-01T09:50:39.084180+00:00"
     }
   },
-  "through": "2027-01-01T12:40:39.082283+00:00"
+  "through": "2027-01-01T12:45:38.235519+00:00"
 }
