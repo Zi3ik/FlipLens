@@ -2,8 +2,8 @@
   {
     "sku": "RA-AA0C01B39B",
     "reference": "RA-AA0C01B39B",
-    "auctions": 92,
-    "affordable": 64,
+    "auctions": 93,
+    "affordable": 65,
     "bids_valid_next_week": 1,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"RA-AA0C01B39B\"",
@@ -19,7 +19,7 @@
   {
     "sku": "RA-AC0F04S30B",
     "reference": "RA-AC0F04S30B",
-    "auctions": 95,
+    "auctions": 96,
     "affordable": 35,
     "bids_valid_next_week": 1,
     "paper_priority": false,
@@ -100,26 +100,10 @@
     "collection_query": "\"Certina\" DS Podium GMT Silber"
   },
   {
-    "sku": "FS6032",
-    "reference": "FS6032",
-    "auctions": 141,
-    "affordable": 141,
-    "bids_valid_next_week": 0,
-    "paper_priority": false,
-    "query": "site:catawiki.com/en/l/ \"FS6032\"",
-    "alternative": "site:catawiki.com/nl/l/ \"FS6032\"",
-    "brand": "Fossil",
-    "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
-    "search_variants": [
-      "FS 6032"
-    ],
-    "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
-  },
-  {
     "sku": "FS6030",
     "reference": "FS6030",
-    "auctions": 140,
-    "affordable": 140,
+    "auctions": 141,
+    "affordable": 141,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"FS6030\"",
@@ -130,6 +114,22 @@
       "FS 6030"
     ],
     "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
+  },
+  {
+    "sku": "FS6032",
+    "reference": "FS6032",
+    "auctions": 140,
+    "affordable": 140,
+    "bids_valid_next_week": 0,
+    "paper_priority": false,
+    "query": "site:catawiki.com/en/l/ \"FS6032\"",
+    "alternative": "site:catawiki.com/nl/l/ \"FS6032\"",
+    "brand": "Fossil",
+    "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
+    "search_variants": [
+      "FS 6032"
+    ],
+    "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
   },
   {
     "sku": "BRO-BLU-S45",
@@ -196,6 +196,39 @@
     "collection_query": "\"Michael Kors\" Micro Lexington Pavé Goldton"
   },
   {
+    "sku": "1-2117ZM",
+    "reference": "1-2117ZM",
+    "auctions": 57,
+    "affordable": 42,
+    "bids_valid_next_week": 0,
+    "paper_priority": true,
+    "query": "site:catawiki.com/en/l/ \"1-2117ZM\"",
+    "alternative": "site:catawiki.com/nl/l/ \"1-2117ZM\"",
+    "brand": "Jacques Lemans",
+    "model": "Liverpool Graues Zifferblatt Gold Zweifarbiges Gehäuse Stahl 44mm",
+    "search_variants": [
+      "12117ZM",
+      "1 2117ZM"
+    ],
+    "collection_query": "\"Jacques Lemans\" Liverpool Graues Zifferblatt Gold Zweifarbiges Gehäuse Stahl 44mm"
+  },
+  {
+    "sku": "MK4986",
+    "reference": "MK4986",
+    "auctions": 90,
+    "affordable": 90,
+    "bids_valid_next_week": 0,
+    "paper_priority": true,
+    "query": "site:catawiki.com/en/l/ \"MK4986\"",
+    "alternative": "site:catawiki.com/nl/l/ \"MK4986\"",
+    "brand": "Michael Kors",
+    "model": "Petite Lexington Green Dial",
+    "search_variants": [
+      "MK 4986"
+    ],
+    "collection_query": "\"Michael Kors\" Lexington green dial 26mm"
+  },
+  {
     "sku": "AX1720",
     "reference": "AX1720",
     "auctions": 90,
@@ -214,8 +247,8 @@
   {
     "sku": "DW00100873",
     "reference": "DW00100873",
-    "auctions": 89,
-    "affordable": 89,
+    "auctions": 90,
+    "affordable": 90,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"DW00100873\"",
@@ -244,26 +277,10 @@
     "collection_query": "\"Michael Kors\" Mini Lexington Pavé Silberton"
   },
   {
-    "sku": "MK4986",
-    "reference": "MK4986",
-    "auctions": 90,
-    "affordable": 90,
-    "bids_valid_next_week": 0,
-    "paper_priority": true,
-    "query": "site:catawiki.com/en/l/ \"MK4986\"",
-    "alternative": "site:catawiki.com/nl/l/ \"MK4986\"",
-    "brand": "Michael Kors",
-    "model": "Petite Lexington Green Dial",
-    "search_variants": [
-      "MK 4986"
-    ],
-    "collection_query": "\"Michael Kors\" Lexington green dial 26mm"
-  },
-  {
     "sku": "DZ7484",
     "reference": "DZ7484",
     "auctions": 98,
-    "affordable": 2,
+    "affordable": 3,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"DZ7484\"",
@@ -276,27 +293,10 @@
     "collection_query": "\"Diesel\" Mr. Daddy zweifarbige Edelstahl-Uhr"
   },
   {
-    "sku": "1-2218B",
-    "reference": "1-2218B",
-    "auctions": 69,
-    "affordable": 69,
-    "bids_valid_next_week": 0,
-    "paper_priority": true,
-    "query": "site:catawiki.com/en/l/ \"1-2218B\"",
-    "alternative": "site:catawiki.com/nl/l/ \"1-2218B\"",
-    "brand": "Jacques Lemans",
-    "model": "Antwerpen Blaues Zifferblatt 25x26mm",
-    "search_variants": [
-      "12218B",
-      "1 2218B"
-    ],
-    "collection_query": "\"Jacques Lemans\" Antwerpen Blaues Zifferblatt 25x26mm"
-  },
-  {
     "sku": "AX4191",
     "reference": "AX4191",
-    "auctions": 81,
-    "affordable": 73,
+    "auctions": 80,
+    "affordable": 72,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"AX4191\"",
@@ -311,8 +311,8 @@
   {
     "sku": "DW00100883",
     "reference": "DW00100883",
-    "auctions": 46,
-    "affordable": 46,
+    "auctions": 47,
+    "affordable": 47,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"DW00100883\"",
@@ -358,22 +358,6 @@
     "collection_query": "\"Esprit\" Angular Uhr 32.6x23mm Goldarmband"
   },
   {
-    "sku": "AR60092",
-    "reference": "AR60092",
-    "auctions": 127,
-    "affordable": 4,
-    "bids_valid_next_week": 4,
-    "paper_priority": false,
-    "query": "site:catawiki.com/en/l/ \"AR60092\"",
-    "alternative": "site:catawiki.com/nl/l/ \"AR60092\"",
-    "brand": "Armani",
-    "model": "Antonio Automatic Watch Silber",
-    "search_variants": [
-      "AR 60092"
-    ],
-    "collection_query": "\"Armani\" Antonio Automatic Watch Silber"
-  },
-  {
     "sku": "AI2008-70070-300-0",
     "reference": "AI2008-70070-300-0",
     "auctions": 111,
@@ -391,19 +375,36 @@
     "collection_query": "\"Maurice Lacroix\" Aikon Tide 40mm Quartz Green"
   },
   {
-    "sku": "AR60087",
-    "reference": "AR60087",
-    "auctions": 119,
-    "affordable": 2,
-    "bids_valid_next_week": 6,
+    "sku": "AR60092",
+    "reference": "AR60092",
+    "auctions": 127,
+    "affordable": 3,
+    "bids_valid_next_week": 4,
     "paper_priority": false,
-    "query": "site:catawiki.com/en/l/ \"AR60087\"",
-    "alternative": "site:catawiki.com/nl/l/ \"AR60087\"",
+    "query": "site:catawiki.com/en/l/ \"AR60092\"",
+    "alternative": "site:catawiki.com/nl/l/ \"AR60092\"",
     "brand": "Armani",
-    "model": "Sea Explorer Automatic Watch Blau 42.5mm",
+    "model": "Antonio Automatic Watch Silber",
     "search_variants": [
-      "AR 60087"
+      "AR 60092"
     ],
-    "collection_query": "\"Armani\" Sea Explorer Automatic Watch Blau 42.5mm"
+    "collection_query": "\"Armani\" Antonio Automatic Watch Silber"
+  },
+  {
+    "sku": "NJ0151-88L",
+    "reference": "NJ0151-88L",
+    "auctions": 134,
+    "affordable": 2,
+    "bids_valid_next_week": 5,
+    "paper_priority": false,
+    "query": "site:catawiki.com/en/l/ \"NJ0151-88L\"",
+    "alternative": "site:catawiki.com/nl/l/ \"NJ0151-88L\"",
+    "brand": "Citizen",
+    "model": "TSUYOSA Automatic Blaues Zifferblatt Edelstahlarmband",
+    "search_variants": [
+      "NJ015188L",
+      "NJ0151 88L"
+    ],
+    "collection_query": "\"Citizen\" TSUYOSA Automatic Blaues Zifferblatt Edelstahlarmband"
   }
 ]
