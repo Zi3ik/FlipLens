@@ -79,7 +79,7 @@
       "break_even": 91.69,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 44,
+      "affordable": 43,
       "reason": "Retail gap",
       "brand": "Daniel Wellington",
       "model": "Quadro Mini Arch 3-Link Weiß Sunray Gold",
@@ -96,7 +96,7 @@
       "break_even": 98.5,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 138,
+      "affordable": 139,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -108,9 +108,9 @@
     {
       "sku": "FS6032",
       "reference": "FS6032",
-      "ask": 71.61,
+      "ask": 69.83,
       "shop": 126.5,
-      "break_even": 104.2,
+      "break_even": 102.13,
       "bids": 0,
       "supplementary": 0,
       "affordable": 135,
@@ -121,24 +121,6 @@
         "FS 6032"
       ],
       "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
-    },
-    {
-      "sku": "BRO-ROS-S43",
-      "reference": "BRO-ROS-S43",
-      "ask": 64.19,
-      "shop": null,
-      "break_even": 95.57,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 134,
-      "reason": "High volume",
-      "brand": "Vincero",
-      "model": "The Chrono S2 - Roségold",
-      "search_variants": [
-        "BROROSS43",
-        "BRO ROS S43"
-      ],
-      "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
     },
     {
       "sku": "BRO-BLU-S45",
@@ -157,6 +139,24 @@
         "BRO BLU S45"
       ],
       "collection_query": "\"Vincero\" Chrono S2 blue brown"
+    },
+    {
+      "sku": "BRO-ROS-S43",
+      "reference": "BRO-ROS-S43",
+      "ask": 64.19,
+      "shop": null,
+      "break_even": 95.57,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 133,
+      "reason": "High volume",
+      "brand": "Vincero",
+      "model": "The Chrono S2 - Roségold",
+      "search_variants": [
+        "BROROSS43",
+        "BRO ROS S43"
+      ],
+      "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
     },
     {
       "sku": "025891",
@@ -209,5 +209,5 @@
     }
   ],
   "eligible": 828,
-  "targetLots": 877
+  "targetLots": 876
 }
