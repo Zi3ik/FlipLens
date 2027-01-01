@@ -19,7 +19,7 @@
   {
     "sku": "RA-AC0F04S30B",
     "reference": "RA-AC0F04S30B",
-    "auctions": 95,
+    "auctions": 96,
     "affordable": 44,
     "bids_valid_next_week": 1,
     "paper_priority": false,
@@ -68,8 +68,8 @@
   {
     "sku": "FS6032",
     "reference": "FS6032",
-    "auctions": 144,
-    "affordable": 144,
+    "auctions": 143,
+    "affordable": 143,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"FS6032\"",
@@ -84,8 +84,8 @@
   {
     "sku": "FS6030",
     "reference": "FS6030",
-    "auctions": 139,
-    "affordable": 139,
+    "auctions": 138,
+    "affordable": 138,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"FS6030\"",
@@ -100,8 +100,8 @@
   {
     "sku": "BRO-BLU-S45",
     "reference": "BRO-BLU-S45",
-    "auctions": 135,
-    "affordable": 135,
+    "auctions": 136,
+    "affordable": 136,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"BRO-BLU-S45\"",
@@ -134,8 +134,8 @@
   {
     "sku": "FS5453",
     "reference": "FS5453",
-    "auctions": 131,
-    "affordable": 131,
+    "auctions": 132,
+    "affordable": 132,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"FS5453\"",
@@ -148,20 +148,21 @@
     "collection_query": "\"Fossil\" Neutra Chronograph Brown Leather Watch"
   },
   {
-    "sku": "FS6101",
-    "reference": "FS6101",
-    "auctions": 129,
-    "affordable": 129,
+    "sku": "H-89040507",
+    "reference": "H-89040507",
+    "auctions": 130,
+    "affordable": 130,
     "bids_valid_next_week": 0,
     "paper_priority": false,
-    "query": "site:catawiki.com/en/l/ \"FS6101\"",
-    "alternative": "site:catawiki.com/nl/l/ \"FS6101\"",
-    "brand": "Fossil",
-    "model": "Machine 44-mm Chronograph Braunes Lederarmband",
+    "query": "site:catawiki.com/en/l/ \"H-89040507\"",
+    "alternative": "site:catawiki.com/nl/l/ \"H-89040507\"",
+    "brand": "Esprit",
+    "model": "Ocean Vibes Uhr 44mm Grünes Zifferblatt Schwarzes Armband",
     "search_variants": [
-      "FS 6101"
+      "H89040507",
+      "H 89040507"
     ],
-    "collection_query": "\"Fossil\" Machine 44-mm Chronograph Braunes Lederarmband"
+    "collection_query": "\"Esprit\" Ocean Vibes Uhr 44mm Grünes Zifferblatt Schwarzes Armband"
   },
   {
     "sku": "1514118",
@@ -180,8 +181,8 @@
   {
     "sku": "MK4980",
     "reference": "MK4980",
-    "auctions": 47,
-    "affordable": 13,
+    "auctions": 46,
+    "affordable": 12,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"MK4980\"",
@@ -192,6 +193,23 @@
       "MK 4980"
     ],
     "collection_query": "\"Michael Kors\" Micro Lexington Pavé Goldton"
+  },
+  {
+    "sku": "1-2218B",
+    "reference": "1-2218B",
+    "auctions": 72,
+    "affordable": 72,
+    "bids_valid_next_week": 0,
+    "paper_priority": true,
+    "query": "site:catawiki.com/en/l/ \"1-2218B\"",
+    "alternative": "site:catawiki.com/nl/l/ \"1-2218B\"",
+    "brand": "Jacques Lemans",
+    "model": "Antwerpen Blaues Zifferblatt 25x26mm",
+    "search_variants": [
+      "12218B",
+      "1 2218B"
+    ],
+    "collection_query": "\"Jacques Lemans\" Antwerpen Blaues Zifferblatt 25x26mm"
   },
   {
     "sku": "AX1720",
@@ -244,8 +262,8 @@
   {
     "sku": "MK4986",
     "reference": "MK4986",
-    "auctions": 84,
-    "affordable": 84,
+    "auctions": 83,
+    "affordable": 83,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"MK4986\"",
@@ -260,7 +278,7 @@
   {
     "sku": "DZ7484",
     "reference": "DZ7484",
-    "auctions": 90,
+    "auctions": 91,
     "affordable": 1,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -274,27 +292,10 @@
     "collection_query": "\"Diesel\" Mr. Daddy zweifarbige Edelstahl-Uhr"
   },
   {
-    "sku": "1-2218B",
-    "reference": "1-2218B",
-    "auctions": 72,
-    "affordable": 72,
-    "bids_valid_next_week": 0,
-    "paper_priority": true,
-    "query": "site:catawiki.com/en/l/ \"1-2218B\"",
-    "alternative": "site:catawiki.com/nl/l/ \"1-2218B\"",
-    "brand": "Jacques Lemans",
-    "model": "Antwerpen Blaues Zifferblatt 25x26mm",
-    "search_variants": [
-      "12218B",
-      "1 2218B"
-    ],
-    "collection_query": "\"Jacques Lemans\" Antwerpen Blaues Zifferblatt 25x26mm"
-  },
-  {
     "sku": "AX4191",
     "reference": "AX4191",
-    "auctions": 73,
-    "affordable": 66,
+    "auctions": 74,
+    "affordable": 67,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"AX4191\"",
@@ -309,8 +310,8 @@
   {
     "sku": "DW00100883",
     "reference": "DW00100883",
-    "auctions": 44,
-    "affordable": 44,
+    "auctions": 45,
+    "affordable": 45,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"DW00100883\"",
@@ -358,7 +359,7 @@
   {
     "sku": "AR60092",
     "reference": "AR60092",
-    "auctions": 127,
+    "auctions": 128,
     "affordable": 8,
     "bids_valid_next_week": 4,
     "paper_priority": false,
@@ -374,7 +375,7 @@
   {
     "sku": "AI2008-70070-300-0",
     "reference": "AI2008-70070-300-0",
-    "auctions": 107,
+    "auctions": 106,
     "affordable": 3,
     "bids_valid_next_week": 15,
     "paper_priority": false,
