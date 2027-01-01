@@ -2,8 +2,8 @@
   {
     "sku": "RA-AA0C01B39B",
     "reference": "RA-AA0C01B39B",
-    "auctions": 92,
-    "affordable": 65,
+    "auctions": 91,
+    "affordable": 64,
     "bids_valid_next_week": 1,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"RA-AA0C01B39B\"",
@@ -19,8 +19,8 @@
   {
     "sku": "RA-AC0F04S30B",
     "reference": "RA-AC0F04S30B",
-    "auctions": 94,
-    "affordable": 38,
+    "auctions": 95,
+    "affordable": 39,
     "bids_valid_next_week": 1,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"RA-AC0F04S30B\"",
@@ -32,6 +32,23 @@
       "RA AC0F04S30B"
     ],
     "collection_query": "\"Orient\" Symphony III white dial automatic"
+  },
+  {
+    "sku": "GM-2100LXB-1A9",
+    "reference": "GM-2100LXB-1A9",
+    "auctions": 24,
+    "affordable": 24,
+    "bids_valid_next_week": 1,
+    "paper_priority": false,
+    "query": "site:catawiki.com/en/l/ \"GM-2100LXB-1A9\"",
+    "alternative": "site:catawiki.com/nl/l/ \"GM-2100LXB-1A9\"",
+    "brand": "Casio",
+    "model": "GM-2100LXB-1A9",
+    "search_variants": [
+      "GM2100LXB1A9",
+      "GM 2100LXB 1A9"
+    ],
+    "collection_query": "\"Casio\" GM-2100LXB-1A9"
   },
   {
     "sku": "GM-2100LXB-1A",
@@ -51,26 +68,9 @@
     "collection_query": "\"Casio\" GM-2100LXB-1A"
   },
   {
-    "sku": "GM-2100LXB-1A9",
-    "reference": "GM-2100LXB-1A9",
-    "auctions": 23,
-    "affordable": 23,
-    "bids_valid_next_week": 1,
-    "paper_priority": false,
-    "query": "site:catawiki.com/en/l/ \"GM-2100LXB-1A9\"",
-    "alternative": "site:catawiki.com/nl/l/ \"GM-2100LXB-1A9\"",
-    "brand": "Casio",
-    "model": "GM-2100LXB-1A9",
-    "search_variants": [
-      "GM2100LXB1A9",
-      "GM 2100LXB 1A9"
-    ],
-    "collection_query": "\"Casio\" GM-2100LXB-1A9"
-  },
-  {
     "sku": "1514117",
     "reference": "1514117",
-    "auctions": 101,
+    "auctions": 100,
     "affordable": 16,
     "bids_valid_next_week": 1,
     "paper_priority": true,
@@ -134,8 +134,8 @@
   {
     "sku": "BRO-BLU-S45",
     "reference": "BRO-BLU-S45",
-    "auctions": 134,
-    "affordable": 134,
+    "auctions": 135,
+    "affordable": 135,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"BRO-BLU-S45\"",
@@ -168,7 +168,7 @@
   {
     "sku": "1514118",
     "reference": "1514118",
-    "auctions": 113,
+    "auctions": 112,
     "affordable": 9,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -262,7 +262,7 @@
   {
     "sku": "DZ7484",
     "reference": "DZ7484",
-    "auctions": 95,
+    "auctions": 94,
     "affordable": 2,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -295,8 +295,8 @@
   {
     "sku": "AX4191",
     "reference": "AX4191",
-    "auctions": 75,
-    "affordable": 66,
+    "auctions": 76,
+    "affordable": 67,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"AX4191\"",
@@ -327,8 +327,8 @@
   {
     "sku": "AR11708",
     "reference": "AR11708",
-    "auctions": 68,
-    "affordable": 59,
+    "auctions": 67,
+    "affordable": 58,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"AR11708\"",
@@ -360,7 +360,7 @@
   {
     "sku": "AR60092",
     "reference": "AR60092",
-    "auctions": 126,
+    "auctions": 125,
     "affordable": 4,
     "bids_valid_next_week": 4,
     "paper_priority": false,
@@ -376,7 +376,7 @@
   {
     "sku": "AI2008-70070-300-0",
     "reference": "AI2008-70070-300-0",
-    "auctions": 111,
+    "auctions": 110,
     "affordable": 3,
     "bids_valid_next_week": 15,
     "paper_priority": false,
