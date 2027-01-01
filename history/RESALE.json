@@ -88,23 +88,6 @@
       "collection_query": "\"Ice-Watch\" Smart TKS 2.0 Silver Taupe Grain"
     },
     {
-      "sku": "FS6032",
-      "reference": "FS6032",
-      "ask": 55.46,
-      "shop": 126.5,
-      "break_even": 85.42,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 141,
-      "reason": "High volume",
-      "brand": "Fossil",
-      "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
-      "search_variants": [
-        "FS 6032"
-      ],
-      "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
-    },
-    {
       "sku": "FS6030",
       "reference": "FS6030",
       "ask": 66.71,
@@ -122,6 +105,23 @@
       "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
     },
     {
+      "sku": "FS6032",
+      "reference": "FS6032",
+      "ask": 55.46,
+      "shop": 126.5,
+      "break_even": 85.42,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 140,
+      "reason": "High volume",
+      "brand": "Fossil",
+      "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
+      "search_variants": [
+        "FS 6032"
+      ],
+      "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
+    },
+    {
       "sku": "BRO-BLU-S45",
       "reference": "BRO-BLU-S45",
       "ask": 75.86,
@@ -129,7 +129,7 @@
       "break_even": 109.14,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 139,
+      "affordable": 138,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -147,7 +147,7 @@
       "break_even": 74.45,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 135,
+      "affordable": 134,
       "reason": "High volume",
       "brand": "Esprit",
       "model": "Ocean Vibes Uhr 44mm Grünes Zifferblatt Grünes Armband",
@@ -180,7 +180,7 @@
       "break_even": 113.11,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 19,
+      "affordable": 20,
       "reason": "Daily rotation",
       "brand": "Fossil",
       "model": "Gilmore 28mm Three-Hand zweifarbiges Edelstahl",
@@ -197,7 +197,7 @@
       "break_even": 79.23,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 45,
+      "affordable": 46,
       "reason": "Daily rotation",
       "brand": "Daniel Wellington",
       "model": "Quadro Pressed Sheffield Gold",
@@ -208,5 +208,5 @@
     }
   ],
   "eligible": 829,
-  "targetLots": 840
+  "targetLots": 839
 }
