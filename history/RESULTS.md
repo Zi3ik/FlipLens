@@ -31,7 +31,7 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 | AR60007 | 8 | 96.50 | 350.22 | 264.94 | -199.95 |
 | AR60086 | 2 | — | — | 184.37 | — |
 | AR60087 | 6 | 110.00 | 449.00 | 168.29 | -91.69 |
-| AR60088 | 3 | 109.00 | 350.22 | 208.45 | -132.71 |
+| AR60088 | 3 | 109.00 | 350.22 | 198.02 | -122.28 |
 | AR60090 | 3 | 110.00 | — | 187.60 | -111.00 |
 | AR60092 | 4 | 143.50 | — | 167.36 | -61.95 |
 | C034-455-16-087-01 | 1 | — | — | 174.13 | — |
@@ -51,7 +51,7 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 
 Of 2311 matched auction IDs across 20 references, 7 had a positive spread before costs, 1 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
 
-Of 31196 asks at or below €182, 9 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
+Of 31201 asks at or below €182, 9 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
 
 [Per-reference figures in cents](economics.json)
 
@@ -69,9 +69,9 @@ Research only. No pooling with direct bids. Prices in EUR, before seller costs. 
 | AR60007 | 350.22 | 264.94 | 329.00 | [eBay](https://www.ebay.com/itm/236509693896) | 2026-08-28 | 171.78 | New without box or papers |
 | AR60087 | 449.00 | 168.29 | 216.62 | [Tempus Europa](https://www.catawiki.com/en/l/109669644) | ≈ 2026-12-31 | 136.00 |  |
 | AR60087 | 449.00 | 168.29 | 216.62 | [eBay](https://www.ebay.co.uk/itm/227413241350) | 2026-07-25 | 237.74 (∗) | New with box and papers |
-| AR60088 | 350.22 | 208.45 | 263.32 | [Tempus Europa](https://www.catawiki.com/en/l/109641644) | 2026-12-29 | 100.00 |  |
-| AR60088 | 350.22 | 208.45 | 263.32 | [Tempus Europa](https://www.catawiki.com/en/l/109290205) | 2026-12-20 | 114.00 |  |
-| AR60088 | 350.22 | 208.45 | 263.32 | [Tempus Europa](https://www.catawiki.com/en/l/109293003) | 2026-12-19 | 113.00 |  |
+| AR60088 | 350.22 | 198.02 | 251.19 | [Tempus Europa](https://www.catawiki.com/en/l/109641644) | 2026-12-29 | 100.00 |  |
+| AR60088 | 350.22 | 198.02 | 251.19 | [Tempus Europa](https://www.catawiki.com/en/l/109290205) | 2026-12-20 | 114.00 |  |
+| AR60088 | 350.22 | 198.02 | 251.19 | [Tempus Europa](https://www.catawiki.com/en/l/109293003) | 2026-12-19 | 113.00 |  |
 | ES4319 | 118.62 | 77.53 | 111.09 | [eBay](https://www.ebay.com/itm/326915501391) | 2026-09-11 | 75.04 | New with box and papers |
 | ES5221 | 117.83 | 83.62 | 118.17 | [eBay](https://www.ebay.com/itm/137375716202) | 2026-11-03 | 137.81 | New with box and papers |
 | ES5388 | 134.95 | 61.86 | 92.87 | [eBay](https://www.ebay.co.uk/itm/147391373314) | 2026-08-14 | 46.81 | Pre-owned |
