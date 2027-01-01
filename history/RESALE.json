@@ -22,12 +22,12 @@
     {
       "sku": "RA-AC0F04S30B",
       "reference": "RA-AC0F04S30B",
-      "ask": 136.68,
+      "ask": 136.95,
       "shop": null,
-      "break_even": 179.87,
+      "break_even": 180.18,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 42,
+      "affordable": 41,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Symphony III Classic Watch",
@@ -38,22 +38,22 @@
       "collection_query": "\"Orient\" Symphony III white dial automatic"
     },
     {
-      "sku": "GM-2100LXB-1A9",
-      "reference": "GM-2100LXB-1A9",
-      "ask": 131.44,
+      "sku": "GM-2100LXB-1A",
+      "reference": "GM-2100LXB-1A",
+      "ask": 131.21,
       "shop": null,
-      "break_even": 173.77,
+      "break_even": 173.5,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 24,
+      "affordable": 23,
       "reason": "Near 3 bids",
       "brand": "Casio",
-      "model": "GM-2100LXB-1A9",
+      "model": "GM-2100LXB-1A",
       "search_variants": [
-        "GM2100LXB1A9",
-        "GM 2100LXB 1A9"
+        "GM2100LXB1A",
+        "GM 2100LXB 1A"
       ],
-      "collection_query": "\"Casio\" GM-2100LXB-1A9"
+      "collection_query": "\"Casio\" GM-2100LXB-1A"
     },
     {
       "sku": "DW00100632",
@@ -80,7 +80,7 @@
       "break_even": 114.88,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 84,
+      "affordable": 85,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -149,7 +149,7 @@
       "break_even": 110.78,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 134,
+      "affordable": 135,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -167,7 +167,7 @@
       "break_even": 59.97,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 28,
+      "affordable": 27,
       "reason": "Daily rotation",
       "brand": "Ice-Watch",
       "model": "Smart SQ 2.0 Blau Milanese",
@@ -210,5 +210,5 @@
     }
   ],
   "eligible": 831,
-  "targetLots": 945
+  "targetLots": 944
 }
