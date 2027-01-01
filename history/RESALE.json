@@ -9,7 +9,7 @@
       "break_even": 180.87,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 67,
+      "affordable": 68,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -124,24 +124,6 @@
       "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
     },
     {
-      "sku": "BRO-BLU-S45",
-      "reference": "BRO-BLU-S45",
-      "ask": 77.27,
-      "shop": null,
-      "break_even": 110.78,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 135,
-      "reason": "High volume",
-      "brand": "Vincero",
-      "model": "The Chrono S2 - Blau/Braun Uhr",
-      "search_variants": [
-        "BROBLUS45",
-        "BRO BLU S45"
-      ],
-      "collection_query": "\"Vincero\" Chrono S2 blue brown"
-    },
-    {
       "sku": "BRO-ROS-S43",
       "reference": "BRO-ROS-S43",
       "ask": 57.5,
@@ -160,6 +142,24 @@
       "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
     },
     {
+      "sku": "BRO-BLU-S45",
+      "reference": "BRO-BLU-S45",
+      "ask": 77.27,
+      "shop": null,
+      "break_even": 110.78,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 134,
+      "reason": "High volume",
+      "brand": "Vincero",
+      "model": "The Chrono S2 - Blau/Braun Uhr",
+      "search_variants": [
+        "BROBLUS45",
+        "BRO BLU S45"
+      ],
+      "collection_query": "\"Vincero\" Chrono S2 blue brown"
+    },
+    {
       "sku": "025891",
       "reference": "025891",
       "ask": 33.57,
@@ -167,7 +167,7 @@
       "break_even": 59.97,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 29,
+      "affordable": 28,
       "reason": "Daily rotation",
       "brand": "Ice-Watch",
       "model": "Smart SQ 2.0 Blau Milanese",
@@ -199,7 +199,7 @@
       "break_even": 74.66,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 50,
+      "affordable": 49,
       "reason": "Daily rotation",
       "brand": "Daniel Wellington",
       "model": "Quadro Pressed Sheffield Gold",
@@ -210,5 +210,5 @@
     }
   ],
   "eligible": 832,
-  "targetLots": 945
+  "targetLots": 943
 }
