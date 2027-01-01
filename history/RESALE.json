@@ -9,7 +9,7 @@
       "break_even": 175.99,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 66,
+      "affordable": 67,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -45,7 +45,7 @@
       "break_even": 173.77,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 24,
+      "affordable": 23,
       "reason": "Near 3 bids",
       "brand": "Casio",
       "model": "GM-2100LXB-1A9",
@@ -88,23 +88,6 @@
       "collection_query": "\"Ice-Watch\" Smart TKS 2.0 Silver Taupe Grain"
     },
     {
-      "sku": "FS6032",
-      "reference": "FS6032",
-      "ask": 55.46,
-      "shop": 126.5,
-      "break_even": 85.42,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 141,
-      "reason": "High volume",
-      "brand": "Fossil",
-      "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
-      "search_variants": [
-        "FS 6032"
-      ],
-      "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
-    },
-    {
       "sku": "FS6030",
       "reference": "FS6030",
       "ask": 66.71,
@@ -120,6 +103,23 @@
         "FS 6030"
       ],
       "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
+    },
+    {
+      "sku": "FS6032",
+      "reference": "FS6032",
+      "ask": 55.46,
+      "shop": 126.5,
+      "break_even": 85.42,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 140,
+      "reason": "High volume",
+      "brand": "Fossil",
+      "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
+      "search_variants": [
+        "FS 6032"
+      ],
+      "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
     },
     {
       "sku": "BRO-BLU-S45",
@@ -180,7 +180,7 @@
       "break_even": 113.11,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 18,
+      "affordable": 17,
       "reason": "Daily rotation",
       "brand": "Fossil",
       "model": "Gilmore 28mm Three-Hand zweifarbiges Edelstahl",
@@ -208,5 +208,5 @@
     }
   ],
   "eligible": 830,
-  "targetLots": 879
+  "targetLots": 877
 }
