@@ -148,7 +148,7 @@
       "break_even": 109.14,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 134,
+      "affordable": 133,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -181,7 +181,7 @@
       "break_even": 107.49,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 20,
+      "affordable": 19,
       "reason": "Daily rotation",
       "brand": "Fossil",
       "model": "Gilmore 28mm Three-Hand zweifarbiges Edelstahl",
@@ -209,5 +209,5 @@
     }
   ],
   "eligible": 829,
-  "targetLots": 878
+  "targetLots": 876
 }
