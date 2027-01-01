@@ -2,7 +2,7 @@
   {
     "sku": "AR60086",
     "reference": "AR60086",
-    "auctions": 119,
+    "auctions": 118,
     "affordable": 1,
     "bids_valid_next_week": 2,
     "paper_priority": false,
@@ -52,8 +52,8 @@
   {
     "sku": "GM-2100LXB-1A9",
     "reference": "GM-2100LXB-1A9",
-    "auctions": 17,
-    "affordable": 17,
+    "auctions": 16,
+    "affordable": 16,
     "bids_valid_next_week": 1,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"GM-2100LXB-1A9\"",
@@ -69,8 +69,8 @@
   {
     "sku": "GM-2100LXB-1A",
     "reference": "GM-2100LXB-1A",
-    "auctions": 12,
-    "affordable": 12,
+    "auctions": 13,
+    "affordable": 13,
     "bids_valid_next_week": 1,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"GM-2100LXB-1A\"",
@@ -100,7 +100,7 @@
   {
     "sku": "C034-455-16-087-01",
     "reference": "C034.455.16.087.01",
-    "auctions": 100,
+    "auctions": 101,
     "affordable": 2,
     "bids_valid_next_week": 1,
     "paper_priority": false,
@@ -165,9 +165,41 @@
     "collection_query": "\"Vincero\" Chrono S2 blue brown"
   },
   {
+    "sku": "MK4986",
+    "reference": "MK4986",
+    "auctions": 95,
+    "affordable": 95,
+    "bids_valid_next_week": 0,
+    "paper_priority": true,
+    "query": "site:catawiki.com/en/l/ \"MK4986\"",
+    "alternative": "site:catawiki.com/nl/l/ \"MK4986\"",
+    "brand": "Michael Kors",
+    "model": "Petite Lexington Green Dial",
+    "search_variants": [
+      "MK 4986"
+    ],
+    "collection_query": "\"Michael Kors\" Lexington green dial 26mm"
+  },
+  {
+    "sku": "AX1720",
+    "reference": "AX1720",
+    "auctions": 109,
+    "affordable": 82,
+    "bids_valid_next_week": 0,
+    "paper_priority": true,
+    "query": "site:catawiki.com/en/l/ \"AX1720\"",
+    "alternative": "site:catawiki.com/nl/l/ \"AX1720\"",
+    "brand": "Armani",
+    "model": "Banks Chronograph Uhr Silber",
+    "search_variants": [
+      "AX 1720"
+    ],
+    "collection_query": "\"Armani\" Banks Chronograph Uhr Silber"
+  },
+  {
     "sku": "1514118",
     "reference": "1514118",
-    "auctions": 107,
+    "auctions": 106,
     "affordable": 10,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -195,20 +227,21 @@
     "collection_query": "\"Michael Kors\" Micro Lexington Pavé Goldton"
   },
   {
-    "sku": "AX1720",
-    "reference": "AX1720",
-    "auctions": 109,
-    "affordable": 82,
+    "sku": "1-2117ZM",
+    "reference": "1-2117ZM",
+    "auctions": 55,
+    "affordable": 40,
     "bids_valid_next_week": 0,
     "paper_priority": true,
-    "query": "site:catawiki.com/en/l/ \"AX1720\"",
-    "alternative": "site:catawiki.com/nl/l/ \"AX1720\"",
-    "brand": "Armani",
-    "model": "Banks Chronograph Uhr Silber",
+    "query": "site:catawiki.com/en/l/ \"1-2117ZM\"",
+    "alternative": "site:catawiki.com/nl/l/ \"1-2117ZM\"",
+    "brand": "Jacques Lemans",
+    "model": "Liverpool Graues Zifferblatt Gold Zweifarbiges Gehäuse Stahl 44mm",
     "search_variants": [
-      "AX 1720"
+      "12117ZM",
+      "1 2117ZM"
     ],
-    "collection_query": "\"Armani\" Banks Chronograph Uhr Silber"
+    "collection_query": "\"Jacques Lemans\" Liverpool Graues Zifferblatt Gold Zweifarbiges Gehäuse Stahl 44mm"
   },
   {
     "sku": "DW00100873",
@@ -243,22 +276,6 @@
     "collection_query": "\"Michael Kors\" Mini Lexington Pavé Silberton"
   },
   {
-    "sku": "MK4986",
-    "reference": "MK4986",
-    "auctions": 96,
-    "affordable": 96,
-    "bids_valid_next_week": 0,
-    "paper_priority": true,
-    "query": "site:catawiki.com/en/l/ \"MK4986\"",
-    "alternative": "site:catawiki.com/nl/l/ \"MK4986\"",
-    "brand": "Michael Kors",
-    "model": "Petite Lexington Green Dial",
-    "search_variants": [
-      "MK 4986"
-    ],
-    "collection_query": "\"Michael Kors\" Lexington green dial 26mm"
-  },
-  {
     "sku": "DZ7484",
     "reference": "DZ7484",
     "auctions": 92,
@@ -273,23 +290,6 @@
       "DZ 7484"
     ],
     "collection_query": "\"Diesel\" Mr. Daddy zweifarbige Edelstahl-Uhr"
-  },
-  {
-    "sku": "1-2218B",
-    "reference": "1-2218B",
-    "auctions": 62,
-    "affordable": 62,
-    "bids_valid_next_week": 0,
-    "paper_priority": true,
-    "query": "site:catawiki.com/en/l/ \"1-2218B\"",
-    "alternative": "site:catawiki.com/nl/l/ \"1-2218B\"",
-    "brand": "Jacques Lemans",
-    "model": "Antwerpen Blaues Zifferblatt 25x26mm",
-    "search_variants": [
-      "12218B",
-      "1 2218B"
-    ],
-    "collection_query": "\"Jacques Lemans\" Antwerpen Blaues Zifferblatt 25x26mm"
   },
   {
     "sku": "AX4191",
@@ -310,8 +310,8 @@
   {
     "sku": "DW00100883",
     "reference": "DW00100883",
-    "auctions": 50,
-    "affordable": 50,
+    "auctions": 49,
+    "affordable": 49,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"DW00100883\"",
@@ -326,8 +326,8 @@
   {
     "sku": "AR11708",
     "reference": "AR11708",
-    "auctions": 76,
-    "affordable": 64,
+    "auctions": 75,
+    "affordable": 63,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"AR11708\"",
@@ -359,7 +359,7 @@
   {
     "sku": "NJ0151-88L",
     "reference": "NJ0151-88L",
-    "auctions": 132,
+    "auctions": 131,
     "affordable": 4,
     "bids_valid_next_week": 5,
     "paper_priority": false,
@@ -376,7 +376,7 @@
   {
     "sku": "AR60087",
     "reference": "AR60087",
-    "auctions": 123,
+    "auctions": 124,
     "affordable": 3,
     "bids_valid_next_week": 6,
     "paper_priority": false,
@@ -390,20 +390,19 @@
     "collection_query": "\"Armani\" Sea Explorer Automatic Watch Blau 42.5mm"
   },
   {
-    "sku": "AI2008-70070-300-0",
-    "reference": "AI2008-70070-300-0",
-    "auctions": 113,
-    "affordable": 1,
-    "bids_valid_next_week": 15,
+    "sku": "AR60090",
+    "reference": "AR60090",
+    "auctions": 111,
+    "affordable": 2,
+    "bids_valid_next_week": 3,
     "paper_priority": false,
-    "query": "site:catawiki.com/en/l/ \"AI2008-70070-300-0\"",
-    "alternative": "site:catawiki.com/nl/l/ \"AI2008-70070-300-0\"",
-    "brand": "Maurice Lacroix",
-    "model": "Aikon Tide 40mm Quartz Green",
+    "query": "site:catawiki.com/en/l/ \"AR60090\"",
+    "alternative": "site:catawiki.com/nl/l/ \"AR60090\"",
+    "brand": "Armani",
+    "model": "Sea Explorer Automatic Watch Blau 42mm",
     "search_variants": [
-      "AI2008700703000",
-      "AI2008 70070 300 0"
+      "AR 60090"
     ],
-    "collection_query": "\"Maurice Lacroix\" Aikon Tide 40mm Quartz Green"
+    "collection_query": "\"Armani\" Sea Explorer Automatic Watch Blau 42mm"
   }
 ]
