@@ -104,6 +104,23 @@
       "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
     },
     {
+      "sku": "FS6032",
+      "reference": "FS6032",
+      "ask": 55.46,
+      "shop": 126.5,
+      "break_even": 85.42,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 137,
+      "reason": "High volume",
+      "brand": "Fossil",
+      "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
+      "search_variants": [
+        "FS 6032"
+      ],
+      "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
+    },
+    {
       "sku": "BRO-ROS-S43",
       "reference": "BRO-ROS-S43",
       "ask": 64.19,
@@ -120,23 +137,6 @@
         "BRO ROS S43"
       ],
       "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
-    },
-    {
-      "sku": "FS6032",
-      "reference": "FS6032",
-      "ask": 55.46,
-      "shop": 126.5,
-      "break_even": 85.42,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 136,
-      "reason": "High volume",
-      "brand": "Fossil",
-      "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
-      "search_variants": [
-        "FS 6032"
-      ],
-      "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
     },
     {
       "sku": "BRO-BLU-S45",
@@ -196,7 +196,7 @@
       "break_even": 76.55,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 47,
+      "affordable": 46,
       "reason": "Daily rotation",
       "brand": "Daniel Wellington",
       "model": "Quadro Pressed Sheffield Gold",
