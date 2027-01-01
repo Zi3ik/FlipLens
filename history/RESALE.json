@@ -27,7 +27,7 @@
       "break_even": 180.18,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 35,
+      "affordable": 34,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Symphony III Classic Watch",
@@ -56,23 +56,6 @@
       "collection_query": "\"Casio\" GM-2100LXB-1A9"
     },
     {
-      "sku": "DW00100632",
-      "reference": "DW00100632",
-      "ask": 47.16,
-      "shop": 170.05,
-      "break_even": 75.77,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 76,
-      "reason": "Retail gap",
-      "brand": "Daniel Wellington",
-      "model": "Classic Mesh Onyx Black",
-      "search_variants": [
-        "DW 00100632"
-      ],
-      "collection_query": "\"Daniel Wellington\" Classic Mesh Onyx Black"
-    },
-    {
       "sku": "DW00100850",
       "reference": "DW00100850",
       "ask": 60.85,
@@ -90,6 +73,21 @@
       "collection_query": "\"Daniel Wellington\" Quadro Mini Arch 3-Link Weiß Sunray Gold"
     },
     {
+      "sku": "025622",
+      "reference": "025622",
+      "ask": 51.04,
+      "shop": 169.0,
+      "break_even": 80.28,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 31,
+      "reason": "Retail gap",
+      "brand": "Ice-Watch",
+      "model": "Smart TKS 2.0 Silver Taupe Grain",
+      "search_variants": [],
+      "collection_query": "\"Ice-Watch\" Smart TKS 2.0 Silver Taupe Grain"
+    },
+    {
       "sku": "FS6032",
       "reference": "FS6032",
       "ask": 55.46,
@@ -97,7 +95,7 @@
       "break_even": 85.42,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 141,
+      "affordable": 142,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -114,7 +112,7 @@
       "break_even": 98.5,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 141,
+      "affordable": 142,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -131,7 +129,7 @@
       "break_even": 109.14,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 139,
+      "affordable": 138,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -149,7 +147,7 @@
       "break_even": 74.45,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 136,
+      "affordable": 137,
       "reason": "High volume",
       "brand": "Esprit",
       "model": "Ocean Vibes Uhr 44mm Grünes Zifferblatt Grünes Armband",
@@ -210,5 +208,5 @@
     }
   ],
   "eligible": 830,
-  "targetLots": 892
+  "targetLots": 848
 }
