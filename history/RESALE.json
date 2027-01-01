@@ -90,23 +90,6 @@
       "collection_query": "\"Daniel Wellington\" Ophelia Mini Rose Gold"
     },
     {
-      "sku": "FS6032",
-      "reference": "FS6032",
-      "ask": 55.46,
-      "shop": 126.5,
-      "break_even": 85.42,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 141,
-      "reason": "High volume",
-      "brand": "Fossil",
-      "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
-      "search_variants": [
-        "FS 6032"
-      ],
-      "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
-    },
-    {
       "sku": "FS6030",
       "reference": "FS6030",
       "ask": 66.71,
@@ -122,6 +105,23 @@
         "FS 6030"
       ],
       "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
+    },
+    {
+      "sku": "FS6032",
+      "reference": "FS6032",
+      "ask": 55.46,
+      "shop": 126.5,
+      "break_even": 85.42,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 140,
+      "reason": "High volume",
+      "brand": "Fossil",
+      "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
+      "search_variants": [
+        "FS 6032"
+      ],
+      "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
     },
     {
       "sku": "BRO-BLU-S45",
@@ -149,7 +149,7 @@
       "break_even": 100.35,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 133,
+      "affordable": 132,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Roségold",
@@ -210,5 +210,5 @@
     }
   ],
   "eligible": 829,
-  "targetLots": 926
+  "targetLots": 924
 }
