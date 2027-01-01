@@ -9,7 +9,7 @@
       "break_even": 180.87,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 70,
+      "affordable": 71,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -60,7 +60,7 @@
       "break_even": 75.77,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 81,
+      "affordable": 82,
       "reason": "Retail gap",
       "brand": "Daniel Wellington",
       "model": "Classic Mesh Onyx Black",
@@ -128,7 +128,7 @@
       "break_even": 110.78,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 137,
+      "affordable": 136,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -146,7 +146,7 @@
       "break_even": 87.8,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 135,
+      "affordable": 134,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Roségold",
@@ -189,24 +189,23 @@
       "collection_query": "\"Fossil\" Gilmore 28mm Three-Hand zweifarbiges Edelstahl"
     },
     {
-      "sku": "D1-SQBJ07",
-      "reference": "D1-SQBJ07",
-      "ask": 101.39,
+      "sku": "DW00100559",
+      "reference": "DW00100559",
+      "ask": 46.2,
       "shop": null,
-      "break_even": 138.83,
+      "break_even": 74.66,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 1,
+      "affordable": 50,
       "reason": "Daily rotation",
-      "brand": "D1 Milano",
-      "model": "Square Armband Blau",
+      "brand": "Daniel Wellington",
+      "model": "Quadro Pressed Sheffield Gold",
       "search_variants": [
-        "D1SQBJ07",
-        "D1 SQBJ07"
+        "DW 00100559"
       ],
-      "collection_query": "\"D1 Milano\" Square Armband Blau"
+      "collection_query": "\"Daniel Wellington\" Quadro Pressed Sheffield Gold"
     }
   ],
-  "eligible": 832,
-  "targetLots": 889
+  "eligible": 830,
+  "targetLots": 938
 }
