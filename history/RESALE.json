@@ -9,7 +9,7 @@
       "break_even": 175.99,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 66,
+      "affordable": 67,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -45,7 +45,7 @@
       "break_even": 180.92,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 19,
+      "affordable": 18,
       "reason": "Near 3 bids",
       "brand": "Casio",
       "model": "GM-2100LXB-1A9",
@@ -90,23 +90,6 @@
       "collection_query": "\"Daniel Wellington\" Quadro Mini Arch 3-Link Weiß Sunray Gold"
     },
     {
-      "sku": "FS6030",
-      "reference": "FS6030",
-      "ask": 66.71,
-      "shop": 146.2,
-      "break_even": 98.5,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 142,
-      "reason": "High volume",
-      "brand": "Fossil",
-      "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
-      "search_variants": [
-        "FS 6030"
-      ],
-      "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
-    },
-    {
       "sku": "FS6032",
       "reference": "FS6032",
       "ask": 55.46,
@@ -124,6 +107,23 @@
       "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
     },
     {
+      "sku": "FS6030",
+      "reference": "FS6030",
+      "ask": 66.71,
+      "shop": 146.2,
+      "break_even": 98.5,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 141,
+      "reason": "High volume",
+      "brand": "Fossil",
+      "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
+      "search_variants": [
+        "FS 6030"
+      ],
+      "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
+    },
+    {
       "sku": "BRO-BLU-S45",
       "reference": "BRO-BLU-S45",
       "ask": 75.86,
@@ -131,7 +131,7 @@
       "break_even": 109.14,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 139,
+      "affordable": 138,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -149,7 +149,7 @@
       "break_even": 74.45,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 136,
+      "affordable": 137,
       "reason": "High volume",
       "brand": "Esprit",
       "model": "Ocean Vibes Uhr 44mm Grünes Zifferblatt Grünes Armband",
@@ -167,7 +167,7 @@
       "break_even": 59.97,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 29,
+      "affordable": 30,
       "reason": "Daily rotation",
       "brand": "Ice-Watch",
       "model": "Smart SQ 2.0 Blau Milanese",
