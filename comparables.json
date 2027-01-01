@@ -745,6 +745,20 @@
         "eur": 850,
         "checked": "2026-12-31"
       }
+    ],
+    "GM-2100LXB-1A9": [
+      {
+        "url": "https://www.catawiki.com/fr/l/106944293-casio-g-shock-classic-new-2026-sans-prix-de-reserve-gm-2100lxb-1a9-unisexe-2026",
+        "eur": 125,
+        "checked": "2027-01-01"
+      }
+    ],
+    "GM-2100LXB-1A": [
+      {
+        "url": "https://www.catawiki.com/en/l/106944199-casio-g-shock-classic-new-2026-no-reserve-price-gm-2100lxb-1a-unisex-2026",
+        "eur": 170,
+        "checked": "2027-01-01"
+      }
     ]
   },
   "research": [
@@ -1069,6 +1083,16 @@
       "date": "2026-03-01",
       "condition": "Tried on once",
       "kit": "Original packaging"
+    },
+    {
+      "sku": "C034-654-36-057-00",
+      "url": "https://www.ricardo.ch/de/a/certina-ds-podium-chronograph-gmt-1245777946/",
+      "currency": "CHF",
+      "amount": 24500,
+      "date": "2023-12-15",
+      "checked": "2027-01-01",
+      "condition": "Used, small scratch inside strap",
+      "kit": "Unknown"
     }
   ],
   "cards": [
@@ -1179,6 +1203,18 @@
       "url": "https://www.catawiki.com/de/l/108777227-emporio-armani-sea-explorer-ohne-mindestpreis-ar60090-herren-2020-2025",
       "eur": 112,
       "checked": "2026-12-31"
+    },
+    {
+      "sku": "85303-357GN-NGN",
+      "url": "https://www.catawiki.com/en/l/107220641",
+      "eur": 586,
+      "checked": "2027-01-01"
+    },
+    {
+      "sku": "EM1160-58E",
+      "url": "https://www.catawiki.com/en/l/109441045-citizen-em1160-58e-eco-drive-ceci-silber-schwarz-solaruhr-no-reserve-price-women-2025",
+      "eur": 110,
+      "checked": "2027-01-01"
     }
   ],
   "mercari": [

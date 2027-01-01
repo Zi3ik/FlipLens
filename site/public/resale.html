@@ -4,7 +4,7 @@
 <style>
 *{box-sizing:border-box}body{margin:0 auto;padding:24px 18px 70px;max-width:980px;background:#090a0d;color:#fafafa;font:15px/1.5 system-ui,sans-serif;color-scheme:dark}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}nav,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}nav{margin-bottom:40px}nav a:first-child{font-size:19px;font-weight:700}em{color:#ff6969;font-style:normal}h1{font-size:clamp(34px,6vw,54px);line-height:1.1;letter-spacing:-.05em;margin:10px 0}h2{font-size:18px;margin:0;overflow-wrap:anywhere}p,small,summary,nav a:last-child{color:#b0b4bf}small{font-size:13px}p{margin:6px 0 16px}.box,article{background:#141519;border:1px solid #292b32;border-radius:20px;padding:20px;margin-top:12px}.box{display:grid;grid-template-columns:1.3fr 1fr 1fr;align-items:end;gap:16px;margin:24px 0 10px}label,.tag{font-size:13px;color:#c0c3cc;display:block}input,select,button{font:inherit;background:#0b0c10;border:1px solid #363840;border-radius:10px;color:white;padding:11px;width:100%;margin-top:5px;font-size:16px}button{width:auto;cursor:pointer}output{color:#90e8c1;font-size:24px;display:block;line-height:48px;font-weight:600}.price{font:600 16px ui-monospace,monospace}.tag{margin:12px 0 4px}summary{cursor:pointer;padding:12px 0 0}.lot{border-top:1px solid #292b32;margin-top:10px;padding-top:10px}.lot a{color:#ff9595}.good{color:#90e8c1}.loss{color:#ff8585}#status{margin-top:24px}#status:empty{display:none}#list{font-variant-numeric:tabular-nums} @media(max-width:600px){.box{grid-template-columns:1fr 1fr;padding:16px}.box label:first-child{grid-column:span 2}article{padding:16px}nav{margin-bottom:28px}.row{gap:6px}}
 .box2{border:1px solid #34383f;background:#111418;margin-top:18px;border-radius:16px;padding:15px}.box2 summary{color:#a7e8cd;font-weight:600;padding:0}.box2 small{display:block;margin-top:10px}.box2 a{overflow-wrap:anywhere}
-</style></head>
+#book{overflow-wrap:anywhere}#book label{flex:1;min-width:0}#book button{max-width:100%;white-space:normal}#book button:disabled{opacity:.35}#book .lot button{color:#a7e8cd;padding:6px 10px}#book h2{margin:0}#book .good{margin-top:5px}@media(max-width:600px){#book label{flex-basis:100%}}</style></head>
 <body><nav><a href="./">← FlipLens<em>.</em></a><a href="https://github.com/Zi3ik/FlipLens/blob/main/history/RESULTS.md">Catawiki report ↗</a></nav>
 <h1>Resale prices<em>.</em></h1>
 <p>Compare final bids with individual sold listings. Each source stays separate.</p>
@@ -13,6 +13,14 @@
 <div><small>Break-even</small><output id="target"></output></div></div>
 <small>Assumes a 14% selling fee and €18 in costs. Before tax and labour. Change €130 to your own purchase price.</small>
 <div class="row"><label>Source<select id="source"><option value="">All sources</option><option>Catawiki</option><option>Catawiki Sold</option><option>eBay</option><option>Tempus Europa</option><option>Ricardo</option><option>Mercari JP</option></select></label><button id="refresh">Refresh ↻</button></div>
+<section id="book" class="box2" hidden>
+<div class="row"><h2>All watch prices</h2><b id="totals"></b></div>
+<small id="dates"></small>
+<p>Sweetspot shows the lowest observed ask per auction and the median of those lows. A low ask or a shop offer cannot confirm resale value. Each sold listing or final bid stays with its source.</p>
+<div class="row"><label>Price evidence<select id="tier"><option value="">All watches</option><option value="bids">3+ final bids</option><option value="records">Any auction result or sold listing</option><option value="missing">No resale record</option><option value="shop">Shop quote available</option></select></label><label>Sort by<select id="order"><option value="brand">Brand and reference</option><option value="low">Lowest ask first</option><option value="n">Most auctions first</option></select></label></div>
+<div id="bookrows"></div>
+<div class="row"><button id="prev">← Back</button><small id="page"></small><button id="next">Next →</button></div>
+</section>
 <section class="box2" id="audit" hidden></section>
 <details class="box2" id="discovery" hidden><summary id="coverage"></summary><div id="priorities"></div></details>
 <details id="tracking" class="box2"><summary id="summary">Auction tracking</summary><div id="auctions"></div></details>
@@ -111,11 +119,57 @@ function matchesRef(sku,q){
  if(norm(sku).includes(norm(q)))return true
  return words.every(w=>[sku,...fields].some(f=>norm(f).includes(norm(w))))
 }
+let offset=0,previousFilter=''
+function renderBook(q,source){
+ const book=data.book,box=by('book'),area=by('bookrows')
+ box.hidden=!book
+ if(!book)return
+ const models=book.models,tier=by('tier').value,order=by('order').value
+ const filter=JSON.stringify([q,source,tier,order])
+ if(filter!==previousFilter){offset=0;previousFilter=filter}
+ const records=new Map(rows),keys=Object.keys(models)
+ const nBids=k=>data.evidence[k]?.length||0
+ const brand=k=>data.catalog[k]?.[0]||''
+ by('totals').textContent=keys.length+' references · '+keys.filter(k=>records.has(k)).length+' with resale records'
+ by('dates').textContent=keys.filter(k=>nBids(k)>=3).length+' with 3+ final bids · '+keys.filter(k=>models[k].shop).length+' shop quotes · '+new Date(book.time).toLocaleString('en-GB',{timeZone:'Europe/Vienna'})+' Vienna'
+ const found=keys.filter(k=>matchesRef(k,q)&&(!source||records.get(k)?.some(x=>x.source===source))&&
+ (!tier||({bids:nBids(k)>=3,records:records.has(k),missing:!records.has(k),shop:!!models[k].shop})[tier]))
+ found.sort((a,b)=>(order==='low'?((models[a].low??Infinity)-(models[b].low??Infinity)):order==='n'?(models[b].n||0)-(models[a].n||0):0)||brand(a).localeCompare(brand(b))||a.localeCompare(b))
+ area.replaceChildren()
+ const limit=8
+ if(offset>=found.length)offset=0
+ for(const k of found.slice(offset,offset+limit)){
+  const rec=models[k],div=el(area,'div','','lot'),header=el(div,'div','','row')
+  const go=el(header,'button',k)
+  go.onclick=()=>{by('query').value=k;draw();by('book').scrollIntoView()}
+  el(header,'b',brand(k))
+  el(div,'small',data.catalog[k]?.[1]||'')
+  const prices=(records.get(k)||[]).filter(x=>!source||x.source===source)
+  if(!prices.length)el(div,'small','Resale value unknown · no exact result','tag')
+  for(const name of new Set(prices.map(x=>x.source))){
+   const vals=prices.filter(x=>x.source===name).map(x=>x.yen??x.cents).sort((a,b)=>a-b),n=vals.length
+   const middle=(vals[Math.floor(n/2)]+vals[Math.floor((n-1)/2)])/2
+   const label=name==='Catawiki'?'Catawiki final bid':name
+   el(div,'div',label+' · '+(n>1?'median of '+n+' · ':'')+money(name,middle)+(n<3?' · limited data':''),'good')
+  }
+  if(rec.shop){
+   const shop=el(div,rec.url?'a':'div','Shop offer '+euro(rec.shop)+' · '+rec.asof.slice(0,10))
+   if(rec.url){shop.href=rec.url;shop.rel='noopener noreferrer';shop.target='_blank'}
+  }
+  el(div,'small',rec.n?'Sweetspot · '+(rec.hours===24?'24h':'30d')+' · '+rec.n+' auctions · low '+euro(rec.low)+' · median low '+euro(rec.mid):'No recent auction low')
+ }
+ by('page').textContent=found.length?(offset+1)+'–'+Math.min(offset+limit,found.length)+' of '+found.length:'No matches'
+ by('prev').disabled=!offset
+ by('next').disabled=offset+limit>=found.length
+}
+for(const id of ['order','tier'])by(id).onchange=draw
+for(const [id,delta] of [['prev',-8],['next',8]])by(id).onclick=()=>{offset=Math.max(0,offset+delta);draw();by('book').scrollIntoView()}
 function draw(){
  const cost=by('cost'),n=cost.validity.valid&&cost.value!==''?Math.round(cost.valueAsNumber*100):null
  by('target').textContent=n==null?'—':euro(Math.ceil((n+1800)*100/86))
  if(!data)return
  const q=by('query').value.trim().toUpperCase(),source=by('source').value,list=by('list')
+ renderBook(q,source)
  const open=new Set([...list.querySelectorAll('details[open]')].map(e=>e.parentNode.dataset.sku))
  list.replaceChildren()
  let count=0,total=0
@@ -157,8 +211,8 @@ function draw(){
    el(line,'small',[x.date?(x.dateInferred?'Approx. ':'Sold ')+x.date:(['Ricardo','Mercari JP'].includes(x.source)?'Sale date unknown · ':'')+'Checked '+x.checked,x.condition||'Condition unknown',x.kit&&x.kit!=='Unknown'?x.kit:(/box|paper|packaging/i.test(x.condition||'')?'':'Box and papers unknown'),x.buyerFee===null?'Includes unknown buyer fee':''].filter(Boolean).join(' · '))
   }
  }
- by('status').textContent=count?count+' references · '+total+' records':'No matching sales. Try another reference or source.'
- if(q&&!source&&data.catalog){
+ by('status').textContent=count?count+' references · '+total+' records':'No matching sales. Check available asking prices above.'
+ if(q&&!source&&data.catalog&&!data.book){
   const sold=new Set(rows.map(([k])=>k))
   const found=Object.keys(data.catalog).filter(k=>!sold.has(k)&&matchesRef(k,q))
   if(found.length){

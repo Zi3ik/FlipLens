@@ -9,6 +9,7 @@ import paper
 import replay
 import results
 import catalogues
+import pricebook
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 import html
@@ -255,9 +256,15 @@ def retail_price(page, sku):
             if not isinstance(product, dict) or product.get("@type") != "Product":
                 continue
             name = str(product.get("name", "")).upper()
-            if not re.search(r"(?<![A-Z0-9])" + re.escape(sku) + r"(?![A-Z0-9]|[-/][A-Z0-9])", name):
+            # Accept a matching manufacturer's reference when the title omits it.
+            key=catalogues.model_key(sku)
+            title_match=re.search(r"(?<![A-Z0-9])"+re.escape(key)+r"(?![A-Z0-9]|[-/][A-Z0-9])",catalogues.model_key(name))
+            mpn=catalogues.model_key(str(product.get('mpn') or '').strip())
+            if not title_match and (key.isdigit() or mpn!=key):
                 continue
-            if re.search(r"ERSATZBAND|ERSATZARMBAND|WATCH STRAP|PROTECTOR", name):
+            if not title_match and re.search(r"(?<![A-Z0-9])(?:[A-Z]{1,5}[-.]?)?\d{4,}[A-Z0-9./-]*",name):
+                continue
+            if re.search(r"ERSATZBAND|ERSATZARMBAND|WATCH STRAP|PROTECTOR|BRACELET ONLY|WATCH BAND|REPLACEMENT BAND", name):
                 continue
             offers = product.get("offers", {})
             for offer in offers if isinstance(offers, list) else [offers]:
@@ -528,6 +535,10 @@ def collect():
     except (ValueError,TypeError,KeyError,OSError) as exc:
         print("Auction analysis skipped",type(exc).__name__)
         md[5:5] = ["","Auction pattern update unavailable."]
+    try:
+        pricebook.publish(HISTORY,now,{**{k:v[2] for k,v in cached.items()},**links})
+    except (ValueError,TypeError,KeyError,OSError) as exc:
+        print("Price book unavailable",type(exc).__name__)
     try:
         paper.publish(HISTORY, datetime.now(timezone.utc), rows, candidates, shops, bid_medians, closed, scanned=now,evidence=evidence,
                       research=results.research(now))
