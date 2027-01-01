@@ -27,7 +27,7 @@
       "break_even": 178.92,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 44,
+      "affordable": 43,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Symphony III Classic Watch",
@@ -38,19 +38,22 @@
       "collection_query": "\"Orient\" Symphony III white dial automatic"
     },
     {
-      "sku": "1514117",
-      "reference": "1514117",
-      "ask": 147.73,
-      "shop": 319.2,
-      "break_even": 192.71,
+      "sku": "GM-2100LXB-1A9",
+      "reference": "GM-2100LXB-1A9",
+      "ask": 131.44,
+      "shop": null,
+      "break_even": 173.77,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 14,
+      "affordable": 24,
       "reason": "Near 3 bids",
-      "brand": "Hugo Boss",
-      "model": "Candor Automatic Herrenuhr Edelstahl",
-      "search_variants": [],
-      "collection_query": "\"Hugo Boss\" Candor automatic 41mm"
+      "brand": "Casio",
+      "model": "GM-2100LXB-1A9",
+      "search_variants": [
+        "GM2100LXB1A9",
+        "GM 2100LXB 1A9"
+      ],
+      "collection_query": "\"Casio\" GM-2100LXB-1A9"
     },
     {
       "sku": "DW00100632",
@@ -94,7 +97,7 @@
       "break_even": 85.42,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 144,
+      "affordable": 143,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -111,7 +114,7 @@
       "break_even": 94.35,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 140,
+      "affordable": 139,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -128,7 +131,7 @@
       "break_even": 110.78,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 136,
+      "affordable": 135,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -207,5 +210,5 @@
     }
   ],
   "eligible": 833,
-  "targetLots": 943
+  "targetLots": 949
 }

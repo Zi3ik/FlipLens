@@ -1,6 +1,6 @@
 # Auction results · Catawiki
 
-128 reported final bids · 34 exact references · Last review 2026-12-31 UTC
+130 reported final bids · 36 exact references · Last review 2026-12-31 UTC
 
 The linked lots were marked sold. Dates of sale, condition, box, papers and delivery were not standardized. The check date is when this sample was reviewed. It is not a sale date. Bids exclude buyer fees and do not establish settlement or seller payout.
 
@@ -35,6 +35,8 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 | AR60090 | 3 | 110.00 | — | 188.91 | -112.31 |
 | AR60092 | 4 | 143.50 | — | 158.14 | -52.73 |
 | C034-455-16-087-01 | 1 | — | — | 174.13 | — |
+| GM-2100LXB-1A | 1 | — | — | 131.21 | — |
+| GM-2100LXB-1A9 | 1 | — | — | 131.44 | — |
 | M001-431-11-031-92 | 3 | 380.00 | — | 457.37 | -148.57 |
 | M001-431-22-031-92 | 2 | — | — | 416.79 | — |
 | M001-431-22-036-92 | 3 | 431.00 | — | 510.90 | -158.24 |
@@ -47,9 +49,9 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 
 ## Where the spread disappears
 
-Of 2328 matched auction IDs across 20 references, 5 had a positive spread before costs, 1 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
+Of 2325 matched auction IDs across 20 references, 5 had a positive spread before costs, 1 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
 
-Of 31225 asks at or below €182, 14 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
+Of 31239 asks at or below €182, 14 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
 
 [Per-reference figures in cents](economics.json)
 
@@ -112,6 +114,8 @@ Condition and accessories are seller descriptions where available. Missing detai
 - **AR60090** · [€100](https://www.catawiki.com/en/l/106020934-emporio-armani-sea-explorer-no-reserve-price-ar60090-men-2020-2025) (Seller rated 9/10) · [€110](https://www.catawiki.com/de/l/106313198-emporio-armani-sea-explorer-ohne-mindestpreis-ar60090-herren-2020-2025) (Seller rated 9/10) · [€150](https://www.catawiki.com/en/l/107635435-emporio-armani-sea-explorer-no-reserve-price-ar60090-men-2020-2025)
 - **AR60092** · [€90](https://www.catawiki.com/it/l/106313187-emporio-armani-two-tone-stainless-steel-watch-senza-prezzo-di-riserva-ar60092-uomo-2020-2025) (Seller rated 9/10) · [€102](https://www.catawiki.com/en/l/104722347-emporio-armani-two-tone-stainless-steel-watch-no-reserve-price-ar60092-men-2020) · [€185](https://www.catawiki.com/it/l/105882999-emporio-armani-meccanico-ar60092-automatic-skeleton-senza-prezzo-di-riserva-uomo-2010-2020) (New) · [€212](https://www.catawiki.com/en/l/107872438-emporio-armani-two-tone-stainless-steel-watch-no-reserve-price-ar60092-men-2020-2025)
 - **C034-455-16-087-01** · [€316](https://www.catawiki.com/en/l/103839452-certina-ds-podium-brown-gmt-date-c034-455-16-087-01-men-2020)
+- **GM-2100LXB-1A** · [€170](https://www.catawiki.com/en/l/106944199-casio-g-shock-classic-new-2026-no-reserve-price-gm-2100lxb-1a-unisex-2026)
+- **GM-2100LXB-1A9** · [€125](https://www.catawiki.com/fr/l/106944293-casio-g-shock-classic-new-2026-sans-prix-de-reserve-gm-2100lxb-1a9-unisexe-2026)
 - **M001-431-11-031-92** · [€324](https://www.catawiki.com/en/l/104796744-mido-belluna-chronometer-automatic-no-reserve-price-m001-431-11-031-92-men-2020) (Unworn display) · [€380](https://www.catawiki.com/en/l/106081076) (Unworn display) · [€401](https://www.catawiki.com/it/l/106148836) (Unworn display)
 - **M001-431-22-031-92** · [€355](https://www.catawiki.com/en/l/104796351-mido-belluna-chronometer-cosc-automatic-no-reserve-price-m001-431-22-031-92-men-2020) (Unworn display) · [€400](https://www.catawiki.com/en/l/106117788-mido-belluna-chronometer-cosc-automatic-no-reserve-price-m001-431-22-031-92-men) (Unworn display)
 - **M001-431-22-036-92** · [€341](https://www.catawiki.com/ja/l/104549295-mido-belluna-chronometer-diamonds-automatic-no-reserve-price-m001-431-22-036-92-men-2020) (Unworn display) · [€431](https://www.catawiki.com/en/l/105998333-mido-belluna-chronometer-diamonds-automatic-no-reserve-price-m001-431-22-036-92-men) (Unworn display) · [€500](https://www.catawiki.com/de/l/106848442-mido-belluna-chronometer-diamonds-automatic-m001-431-22-036-92-herren-2020-2025) (Unworn display)
