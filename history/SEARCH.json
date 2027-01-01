@@ -84,7 +84,7 @@
   {
     "sku": "C034-455-16-087-01",
     "reference": "C034.455.16.087.01",
-    "auctions": 98,
+    "auctions": 99,
     "affordable": 3,
     "bids_valid_next_week": 1,
     "paper_priority": false,
@@ -118,8 +118,8 @@
   {
     "sku": "FS6032",
     "reference": "FS6032",
-    "auctions": 140,
-    "affordable": 140,
+    "auctions": 139,
+    "affordable": 139,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"FS6032\"",
@@ -134,8 +134,8 @@
   {
     "sku": "BRO-BLU-S45",
     "reference": "BRO-BLU-S45",
-    "auctions": 137,
-    "affordable": 137,
+    "auctions": 138,
+    "affordable": 138,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"BRO-BLU-S45\"",
@@ -151,8 +151,8 @@
   {
     "sku": "H-88875362",
     "reference": "H-88875362",
-    "auctions": 133,
-    "affordable": 133,
+    "auctions": 134,
+    "affordable": 134,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"H-88875362\"",
@@ -214,8 +214,8 @@
   {
     "sku": "DW00100873",
     "reference": "DW00100873",
-    "auctions": 90,
-    "affordable": 90,
+    "auctions": 91,
+    "affordable": 91,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"DW00100873\"",
@@ -230,8 +230,8 @@
   {
     "sku": "MK4979",
     "reference": "MK4979",
-    "auctions": 48,
-    "affordable": 22,
+    "auctions": 47,
+    "affordable": 21,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"MK4979\"",
@@ -358,22 +358,6 @@
     "collection_query": "\"Esprit\" Angular Uhr 32.6x23mm Goldarmband"
   },
   {
-    "sku": "AR60092",
-    "reference": "AR60092",
-    "auctions": 127,
-    "affordable": 3,
-    "bids_valid_next_week": 4,
-    "paper_priority": false,
-    "query": "site:catawiki.com/en/l/ \"AR60092\"",
-    "alternative": "site:catawiki.com/nl/l/ \"AR60092\"",
-    "brand": "Armani",
-    "model": "Antonio Automatic Watch Silber",
-    "search_variants": [
-      "AR 60092"
-    ],
-    "collection_query": "\"Armani\" Antonio Automatic Watch Silber"
-  },
-  {
     "sku": "NJ0151-88L",
     "reference": "NJ0151-88L",
     "auctions": 132,
@@ -405,5 +389,21 @@
       "AR 60087"
     ],
     "collection_query": "\"Armani\" Sea Explorer Automatic Watch Blau 42.5mm"
+  },
+  {
+    "sku": "AR60092",
+    "reference": "AR60092",
+    "auctions": 127,
+    "affordable": 2,
+    "bids_valid_next_week": 4,
+    "paper_priority": false,
+    "query": "site:catawiki.com/en/l/ \"AR60092\"",
+    "alternative": "site:catawiki.com/nl/l/ \"AR60092\"",
+    "brand": "Armani",
+    "model": "Antonio Automatic Watch Silber",
+    "search_variants": [
+      "AR 60092"
+    ],
+    "collection_query": "\"Armani\" Antonio Automatic Watch Silber"
   }
 ]
