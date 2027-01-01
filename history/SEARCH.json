@@ -2,7 +2,7 @@
   {
     "sku": "AR60086",
     "reference": "AR60086",
-    "auctions": 122,
+    "auctions": 121,
     "affordable": 1,
     "bids_valid_next_week": 2,
     "paper_priority": false,
@@ -18,8 +18,8 @@
   {
     "sku": "RA-AA0C01B39B",
     "reference": "RA-AA0C01B39B",
-    "auctions": 87,
-    "affordable": 64,
+    "auctions": 86,
+    "affordable": 63,
     "bids_valid_next_week": 1,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"RA-AA0C01B39B\"",
@@ -35,7 +35,7 @@
   {
     "sku": "RA-AC0F04S30B",
     "reference": "RA-AC0F04S30B",
-    "auctions": 83,
+    "auctions": 82,
     "affordable": 33,
     "bids_valid_next_week": 1,
     "paper_priority": false,
@@ -52,8 +52,8 @@
   {
     "sku": "GM-2100LXB-1A9",
     "reference": "GM-2100LXB-1A9",
-    "auctions": 20,
-    "affordable": 20,
+    "auctions": 21,
+    "affordable": 21,
     "bids_valid_next_week": 1,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"GM-2100LXB-1A9\"",
@@ -100,7 +100,7 @@
   {
     "sku": "C034-455-16-087-01",
     "reference": "C034.455.16.087.01",
-    "auctions": 97,
+    "auctions": 96,
     "affordable": 3,
     "bids_valid_next_week": 1,
     "paper_priority": false,
@@ -118,8 +118,8 @@
   {
     "sku": "FS6030",
     "reference": "FS6030",
-    "auctions": 141,
-    "affordable": 141,
+    "auctions": 140,
+    "affordable": 140,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"FS6030\"",
@@ -130,22 +130,6 @@
       "FS 6030"
     ],
     "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
-  },
-  {
-    "sku": "FS6032",
-    "reference": "FS6032",
-    "auctions": 137,
-    "affordable": 137,
-    "bids_valid_next_week": 0,
-    "paper_priority": false,
-    "query": "site:catawiki.com/en/l/ \"FS6032\"",
-    "alternative": "site:catawiki.com/nl/l/ \"FS6032\"",
-    "brand": "Fossil",
-    "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
-    "search_variants": [
-      "FS 6032"
-    ],
-    "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
   },
   {
     "sku": "BRO-BLU-S45",
@@ -163,6 +147,39 @@
       "BRO BLU S45"
     ],
     "collection_query": "\"Vincero\" Chrono S2 blue brown"
+  },
+  {
+    "sku": "BRO-ROS-S43",
+    "reference": "BRO-ROS-S43",
+    "auctions": 136,
+    "affordable": 136,
+    "bids_valid_next_week": 0,
+    "paper_priority": false,
+    "query": "site:catawiki.com/en/l/ \"BRO-ROS-S43\"",
+    "alternative": "site:catawiki.com/nl/l/ \"BRO-ROS-S43\"",
+    "brand": "Vincero",
+    "model": "The Chrono S2 - Roségold",
+    "search_variants": [
+      "BROROSS43",
+      "BRO ROS S43"
+    ],
+    "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
+  },
+  {
+    "sku": "MK4986",
+    "reference": "MK4986",
+    "auctions": 95,
+    "affordable": 95,
+    "bids_valid_next_week": 0,
+    "paper_priority": true,
+    "query": "site:catawiki.com/en/l/ \"MK4986\"",
+    "alternative": "site:catawiki.com/nl/l/ \"MK4986\"",
+    "brand": "Michael Kors",
+    "model": "Petite Lexington Green Dial",
+    "search_variants": [
+      "MK 4986"
+    ],
+    "collection_query": "\"Michael Kors\" Lexington green dial 26mm"
   },
   {
     "sku": "1514118",
@@ -197,7 +214,7 @@
   {
     "sku": "AX1720",
     "reference": "AX1720",
-    "auctions": 110,
+    "auctions": 111,
     "affordable": 80,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -243,25 +260,9 @@
     "collection_query": "\"Michael Kors\" Mini Lexington Pavé Silberton"
   },
   {
-    "sku": "MK4986",
-    "reference": "MK4986",
-    "auctions": 95,
-    "affordable": 95,
-    "bids_valid_next_week": 0,
-    "paper_priority": true,
-    "query": "site:catawiki.com/en/l/ \"MK4986\"",
-    "alternative": "site:catawiki.com/nl/l/ \"MK4986\"",
-    "brand": "Michael Kors",
-    "model": "Petite Lexington Green Dial",
-    "search_variants": [
-      "MK 4986"
-    ],
-    "collection_query": "\"Michael Kors\" Lexington green dial 26mm"
-  },
-  {
     "sku": "DZ7484",
     "reference": "DZ7484",
-    "auctions": 89,
+    "auctions": 90,
     "affordable": 3,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -294,8 +295,8 @@
   {
     "sku": "AX4191",
     "reference": "AX4191",
-    "auctions": 89,
-    "affordable": 82,
+    "auctions": 88,
+    "affordable": 81,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"AX4191\"",
@@ -359,7 +360,7 @@
   {
     "sku": "NJ0151-88L",
     "reference": "NJ0151-88L",
-    "auctions": 134,
+    "auctions": 133,
     "affordable": 5,
     "bids_valid_next_week": 5,
     "paper_priority": false,
@@ -372,22 +373,6 @@
       "NJ0151 88L"
     ],
     "collection_query": "\"Citizen\" TSUYOSA Automatic Blaues Zifferblatt Edelstahlarmband"
-  },
-  {
-    "sku": "AR60092",
-    "reference": "AR60092",
-    "auctions": 121,
-    "affordable": 2,
-    "bids_valid_next_week": 4,
-    "paper_priority": false,
-    "query": "site:catawiki.com/en/l/ \"AR60092\"",
-    "alternative": "site:catawiki.com/nl/l/ \"AR60092\"",
-    "brand": "Armani",
-    "model": "Antonio Automatic Watch Silber",
-    "search_variants": [
-      "AR 60092"
-    ],
-    "collection_query": "\"Armani\" Antonio Automatic Watch Silber"
   },
   {
     "sku": "AR60087",
@@ -404,5 +389,21 @@
       "AR 60087"
     ],
     "collection_query": "\"Armani\" Sea Explorer Automatic Watch Blau 42.5mm"
+  },
+  {
+    "sku": "AR60092",
+    "reference": "AR60092",
+    "auctions": 120,
+    "affordable": 2,
+    "bids_valid_next_week": 4,
+    "paper_priority": false,
+    "query": "site:catawiki.com/en/l/ \"AR60092\"",
+    "alternative": "site:catawiki.com/nl/l/ \"AR60092\"",
+    "brand": "Armani",
+    "model": "Antonio Automatic Watch Silber",
+    "search_variants": [
+      "AR 60092"
+    ],
+    "collection_query": "\"Armani\" Antonio Automatic Watch Silber"
   }
 ]
