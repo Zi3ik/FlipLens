@@ -26,7 +26,7 @@
       "break_even": 163.09,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 61,
+      "affordable": 62,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -123,6 +123,24 @@
       "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
     },
     {
+      "sku": "BRO-BLU-S45",
+      "reference": "BRO-BLU-S45",
+      "ask": 75.86,
+      "shop": null,
+      "break_even": 109.14,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 134,
+      "reason": "High volume",
+      "brand": "Vincero",
+      "model": "The Chrono S2 - Blau/Braun Uhr",
+      "search_variants": [
+        "BROBLUS45",
+        "BRO BLU S45"
+      ],
+      "collection_query": "\"Vincero\" Chrono S2 blue brown"
+    },
+    {
       "sku": "BRO-ROS-S43",
       "reference": "BRO-ROS-S43",
       "ask": 64.19,
@@ -139,24 +157,6 @@
         "BRO ROS S43"
       ],
       "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
-    },
-    {
-      "sku": "BRO-BLU-S45",
-      "reference": "BRO-BLU-S45",
-      "ask": 75.86,
-      "shop": null,
-      "break_even": 109.14,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 133,
-      "reason": "High volume",
-      "brand": "Vincero",
-      "model": "The Chrono S2 - Blau/Braun Uhr",
-      "search_variants": [
-        "BROBLUS45",
-        "BRO BLU S45"
-      ],
-      "collection_query": "\"Vincero\" Chrono S2 blue brown"
     },
     {
       "sku": "025891",
@@ -181,7 +181,7 @@
       "break_even": 107.49,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 20,
+      "affordable": 19,
       "reason": "Daily rotation",
       "brand": "Fossil",
       "model": "Gilmore 28mm Three-Hand zweifarbiges Edelstahl",
@@ -209,5 +209,5 @@
     }
   ],
   "eligible": 828,
-  "targetLots": 872
+  "targetLots": 873
 }
