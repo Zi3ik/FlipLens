@@ -1,12 +1,12 @@
 {
   "counts": {
     "afterFee": 1,
-    "budget": 31260,
+    "budget": 31246,
     "budgetMatched": 10,
     "budgetPositive": 0,
     "gross": 7,
-    "matched": 2308,
-    "observed": 66390,
+    "matched": 2306,
+    "observed": 66347,
     "positive": 0
   },
   "models": {
@@ -54,7 +54,7 @@
       "affordable": 0,
       "auction": "01a2ce00-726c-70b0-a376-ca8825b6f6a3",
       "ceiling": 16346,
-      "lots": 108,
+      "lots": 109,
       "low": 24560,
       "median": 21100,
       "net": -8214,
@@ -64,7 +64,7 @@
       "affordable": 2,
       "auction": "01a2ce32-73f3-7410-87fc-fe0a8e282155",
       "ceiling": 15830,
-      "lots": 116,
+      "lots": 117,
       "low": 17517,
       "median": 20500,
       "net": -1687,
@@ -84,7 +84,7 @@
       "affordable": 0,
       "auction": "01a2ce3d-8ffe-75a1-bbe7-851dd8cc1bcf",
       "ceiling": 13938,
-      "lots": 125,
+      "lots": 124,
       "low": 23169,
       "median": 18300,
       "net": -9231,
@@ -104,7 +104,7 @@
       "affordable": 0,
       "auction": "01a2ce06-db17-7be3-aa12-f6037bb6fca3",
       "ceiling": 11530,
-      "lots": 113,
+      "lots": 114,
       "low": 27443,
       "median": 15500,
       "net": -15913,
@@ -154,7 +154,7 @@
       "affordable": 1,
       "auction": "01a2d125-2f52-73f1-ac94-db7c15fc62b7",
       "ceiling": 7660,
-      "lots": 122,
+      "lots": 121,
       "low": 16422,
       "median": 11000,
       "net": -8762,
@@ -164,7 +164,7 @@
       "affordable": 2,
       "auction": "01a2cdcd-95ea-7562-ab75-b16d6a5e7ac5",
       "ceiling": 10541,
-      "lots": 125,
+      "lots": 124,
       "low": 16736,
       "median": 14350,
       "net": -6195,
@@ -174,7 +174,7 @@
       "affordable": 0,
       "auction": "01a2d1a9-4d2e-7b20-a130-13d409f0d4ac",
       "ceiling": 30880,
-      "lots": 105,
+      "lots": 104,
       "low": 44093,
       "median": 38000,
       "net": -13213,
@@ -184,7 +184,7 @@
       "affordable": 0,
       "auction": "01a2d011-9683-7972-bc16-b3db2d1b2108",
       "ceiling": 35266,
-      "lots": 104,
+      "lots": 103,
       "low": 44489,
       "median": 43100,
       "net": -9223,
@@ -211,5 +211,5 @@
       "time": "2027-01-01T09:50:39.084180+00:00"
     }
   },
-  "through": "2027-01-01T15:45:40.045503+00:00"
+  "through": "2027-01-01T15:50:38.430325+00:00"
 }
