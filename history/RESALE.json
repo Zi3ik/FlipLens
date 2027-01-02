@@ -143,21 +143,22 @@
       "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
     },
     {
-      "sku": "FS6030",
-      "reference": "FS6030",
-      "ask": 67.79,
-      "shop": 161.25,
-      "break_even": 99.76,
+      "sku": "H-89040507",
+      "reference": "H-89040507",
+      "ask": 37.31,
+      "shop": null,
+      "break_even": 64.32,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 137,
+      "affordable": 136,
       "reason": "High volume",
-      "brand": "Fossil",
-      "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
+      "brand": "Esprit",
+      "model": "Ocean Vibes Uhr 44mm Grünes Zifferblatt Schwarzes Armband",
       "search_variants": [
-        "FS 6030"
+        "H89040507",
+        "H 89040507"
       ],
-      "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
+      "collection_query": "\"Esprit\" Ocean Vibes Uhr 44mm Grünes Zifferblatt Schwarzes Armband"
     },
     {
       "sku": "SO27E103",
@@ -210,6 +211,6 @@
       "collection_query": "\"Briston\" Clubmaster Sport Chrono Grün"
     }
   ],
-  "eligible": 823,
-  "targetLots": 854
+  "eligible": 822,
+  "targetLots": 853
 }
