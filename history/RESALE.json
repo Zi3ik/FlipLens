@@ -26,7 +26,7 @@
       "break_even": 163.09,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 62,
+      "affordable": 63,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -81,7 +81,7 @@
       "break_even": 113.39,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 94,
+      "affordable": 93,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -93,12 +93,12 @@
     {
       "sku": "FS6030",
       "reference": "FS6030",
-      "ask": 66.71,
+      "ask": 72.48,
       "shop": 153.55,
-      "break_even": 98.5,
+      "break_even": 105.21,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 144,
+      "affordable": 143,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -132,7 +132,7 @@
       "break_even": 108.99,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 135,
+      "affordable": 134,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Gunmetall/Walnuss",
@@ -150,7 +150,7 @@
       "break_even": 112.59,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 134,
+      "affordable": 133,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -212,5 +212,5 @@
     }
   ],
   "eligible": 828,
-  "targetLots": 840
+  "targetLots": 837
 }
