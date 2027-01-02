@@ -81,7 +81,7 @@
       "break_even": 113.34,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 87,
+      "affordable": 86,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -98,7 +98,7 @@
       "break_even": 95.89,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 147,
+      "affordable": 148,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -125,6 +125,23 @@
       "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
     },
     {
+      "sku": "FS6108",
+      "reference": "FS6108",
+      "ask": 68.01,
+      "shop": 189.0,
+      "break_even": 100.02,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 138,
+      "reason": "High volume",
+      "brand": "Fossil",
+      "model": "Everett 44mm Chronograph Braunes Leder",
+      "search_variants": [
+        "FS 6108"
+      ],
+      "collection_query": "\"Fossil\" Everett 44mm Chronograph Braunes Leder"
+    },
+    {
       "sku": "BRO-ROS-S43",
       "reference": "BRO-ROS-S43",
       "ask": 66.77,
@@ -132,7 +149,7 @@
       "break_even": 98.57,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 137,
+      "affordable": 136,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Roségold",
@@ -141,23 +158,6 @@
         "BRO ROS S43"
       ],
       "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
-    },
-    {
-      "sku": "FS6108",
-      "reference": "FS6108",
-      "ask": 68.01,
-      "shop": 189.0,
-      "break_even": 100.02,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 137,
-      "reason": "High volume",
-      "brand": "Fossil",
-      "model": "Everett 44mm Chronograph Braunes Leder",
-      "search_variants": [
-        "FS 6108"
-      ],
-      "collection_query": "\"Fossil\" Everett 44mm Chronograph Braunes Leder"
     },
     {
       "sku": "SO27E103",
