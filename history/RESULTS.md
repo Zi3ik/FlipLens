@@ -49,9 +49,9 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 
 ## Where the spread disappears
 
-Of 2271 matched auction IDs across 20 references, 9 had a positive spread before costs, 1 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
+Of 2268 matched auction IDs across 20 references, 9 had a positive spread before costs, 1 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
 
-Of 31219 asks at or below €182, 14 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
+Of 31203 asks at or below €182, 14 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
 
 [Per-reference figures in cents](economics.json)
 
@@ -76,7 +76,7 @@ Research only. No pooling with direct bids. Prices in EUR, before seller costs. 
 | ES5221 | 117.83 | 70.56 | 102.98 | [eBay](https://www.ebay.com/itm/137375716202) | 2026-11-03 | 137.81 | New with box and papers |
 | ES5388 | 114.80 | 57.32 | 87.59 | [eBay](https://www.ebay.co.uk/itm/147391373314) | 2026-08-14 | 46.81 | Pre-owned |
 | FS5380 | 150.85 | 64.60 | 96.05 | [eBay](https://www.ebay.com/itm/800552458373) | 2026-09-17 | 47.91 | Pre-owned |
-| MK4741 | 163.63 | 117.45 | 157.50 | [eBay](https://www.ebay.com/itm/117226132379) | 2026-07-13 | 109.42 | New with box and papers |
+| MK4741 | 163.63 | 117.38 | 157.42 | [eBay](https://www.ebay.com/itm/117226132379) | 2026-07-13 | 109.42 | New with box and papers |
 | MK4742 | 199.17 | 125.59 | 166.97 | [eBay](https://www.ebay.de/itm/188778541428) | 2026-12-14 | 130.14 | New with box and papers |
 | MK4742 | 199.17 | 125.59 | 166.97 | [eBay](https://www.ebay.com/itm/117146703861) | 2026-06-22 | 122.21 | New with box and papers |
 | MK4826 | 186.60 | 140.36 | 184.14 | [eBay](https://www.ebay.de/itm/298153060069) | 2026-10-23 | 114.99 | New with box and papers |
