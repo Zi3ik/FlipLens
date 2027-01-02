@@ -81,7 +81,7 @@
       "break_even": 113.34,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 95,
+      "affordable": 94,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -98,7 +98,7 @@
       "break_even": 105.21,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 140,
+      "affordable": 141,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -125,6 +125,24 @@
       "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
     },
     {
+      "sku": "GRA-BRO-S21",
+      "reference": "GRA-BRO-S21",
+      "ask": 64.61,
+      "shop": null,
+      "break_even": 96.06,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 136,
+      "reason": "High volume",
+      "brand": "Vincero",
+      "model": "The Chrono S2 - Gunmetall/Walnuss",
+      "search_variants": [
+        "GRABROS21",
+        "GRA BRO S21"
+      ],
+      "collection_query": "\"Vincero\" The Chrono S2 - Gunmetall/Walnuss"
+    },
+    {
       "sku": "BRO-ROS-S43",
       "reference": "BRO-ROS-S43",
       "ask": 64.19,
@@ -132,7 +150,7 @@
       "break_even": 95.57,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 136,
+      "affordable": 135,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Roségold",
@@ -143,24 +161,6 @@
       "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
     },
     {
-      "sku": "BRO-BLU-S45",
-      "reference": "BRO-BLU-S45",
-      "ask": 78.82,
-      "shop": null,
-      "break_even": 112.59,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 135,
-      "reason": "High volume",
-      "brand": "Vincero",
-      "model": "The Chrono S2 - Blau/Braun Uhr",
-      "search_variants": [
-        "BROBLUS45",
-        "BRO BLU S45"
-      ],
-      "collection_query": "\"Vincero\" Chrono S2 blue brown"
-    },
-    {
       "sku": "SO27E103",
       "reference": "SO27E103",
       "ask": 78.62,
@@ -168,7 +168,7 @@
       "break_even": 112.35,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 58,
+      "affordable": 57,
       "reason": "Daily rotation",
       "brand": "Swatch",
       "model": "YellowInJelly",
@@ -212,5 +212,5 @@
     }
   ],
   "eligible": 824,
-  "targetLots": 844
+  "targetLots": 843
 }
