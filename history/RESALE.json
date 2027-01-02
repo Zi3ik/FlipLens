@@ -26,7 +26,7 @@
       "break_even": 163.09,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 57,
+      "affordable": 58,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -81,7 +81,7 @@
       "break_even": 113.34,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 93,
+      "affordable": 94,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -89,6 +89,23 @@
         "MK 4986"
       ],
       "collection_query": "\"Michael Kors\" Lexington green dial 26mm"
+    },
+    {
+      "sku": "FS6030",
+      "reference": "FS6030",
+      "ask": 72.48,
+      "shop": 153.55,
+      "break_even": 105.21,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 141,
+      "reason": "High volume",
+      "brand": "Fossil",
+      "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
+      "search_variants": [
+        "FS 6030"
+      ],
+      "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
     },
     {
       "sku": "FS6032",
@@ -106,23 +123,6 @@
         "FS 6032"
       ],
       "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
-    },
-    {
-      "sku": "FS6030",
-      "reference": "FS6030",
-      "ask": 72.48,
-      "shop": 153.55,
-      "break_even": 105.21,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 140,
-      "reason": "High volume",
-      "brand": "Fossil",
-      "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
-      "search_variants": [
-        "FS 6030"
-      ],
-      "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
     },
     {
       "sku": "BRO-ROS-S43",
@@ -150,7 +150,7 @@
       "break_even": 96.06,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 135,
+      "affordable": 136,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Gunmetall/Walnuss",
@@ -212,5 +212,5 @@
     }
   ],
   "eligible": 824,
-  "targetLots": 839
+  "targetLots": 843
 }
