@@ -132,7 +132,7 @@
       "break_even": 98.57,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 135,
+      "affordable": 136,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Roségold",
@@ -199,7 +199,7 @@
       "break_even": 166.67,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 17,
+      "affordable": 18,
       "reason": "Daily rotation",
       "brand": "Briston",
       "model": "Clubmaster Sport Chrono Grün",
@@ -211,5 +211,5 @@
     }
   ],
   "eligible": 827,
-  "targetLots": 836
+  "targetLots": 838
 }
