@@ -93,12 +93,12 @@
     {
       "sku": "FS6030",
       "reference": "FS6030",
-      "ask": 70.32,
+      "ask": 67.79,
       "shop": 153.55,
-      "break_even": 102.7,
+      "break_even": 99.76,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 141,
+      "affordable": 140,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -115,7 +115,7 @@
       "break_even": 101.3,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 141,
+      "affordable": 140,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -132,7 +132,7 @@
       "break_even": 95.57,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 136,
+      "affordable": 135,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Roségold",
@@ -150,7 +150,7 @@
       "break_even": 96.06,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 136,
+      "affordable": 135,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Gunmetall/Walnuss",
@@ -183,7 +183,7 @@
       "break_even": 189.28,
       "bids": 0,
       "supplementary": 2,
-      "affordable": 20,
+      "affordable": 19,
       "reason": "Daily rotation",
       "brand": "Michael Kors",
       "model": "Petite Emery Pavé Goldton",
@@ -211,6 +211,6 @@
       "collection_query": "\"Briston\" Clubmaster Sport Chrono Grün"
     }
   ],
-  "eligible": 825,
-  "targetLots": 840
+  "eligible": 826,
+  "targetLots": 835
 }
