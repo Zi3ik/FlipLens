@@ -26,7 +26,7 @@
       "break_even": 163.09,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 59,
+      "affordable": 58,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -81,7 +81,7 @@
       "break_even": 113.34,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 94,
+      "affordable": 95,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -98,7 +98,7 @@
       "break_even": 105.21,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 141,
+      "affordable": 140,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -115,7 +115,7 @@
       "break_even": 101.3,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 140,
+      "affordable": 139,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -125,24 +125,6 @@
       "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
     },
     {
-      "sku": "GRA-BRO-S21",
-      "reference": "GRA-BRO-S21",
-      "ask": 64.61,
-      "shop": null,
-      "break_even": 96.06,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 136,
-      "reason": "High volume",
-      "brand": "Vincero",
-      "model": "The Chrono S2 - Gunmetall/Walnuss",
-      "search_variants": [
-        "GRABROS21",
-        "GRA BRO S21"
-      ],
-      "collection_query": "\"Vincero\" The Chrono S2 - Gunmetall/Walnuss"
-    },
-    {
       "sku": "BRO-ROS-S43",
       "reference": "BRO-ROS-S43",
       "ask": 64.19,
@@ -150,7 +132,7 @@
       "break_even": 95.57,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 135,
+      "affordable": 136,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Roségold",
@@ -159,6 +141,24 @@
         "BRO ROS S43"
       ],
       "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
+    },
+    {
+      "sku": "GRA-BRO-S21",
+      "reference": "GRA-BRO-S21",
+      "ask": 64.61,
+      "shop": null,
+      "break_even": 96.06,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 135,
+      "reason": "High volume",
+      "brand": "Vincero",
+      "model": "The Chrono S2 - Gunmetall/Walnuss",
+      "search_variants": [
+        "GRABROS21",
+        "GRA BRO S21"
+      ],
+      "collection_query": "\"Vincero\" The Chrono S2 - Gunmetall/Walnuss"
     },
     {
       "sku": "SO27E103",
@@ -212,5 +212,5 @@
     }
   ],
   "eligible": 824,
-  "targetLots": 843
+  "targetLots": 841
 }
