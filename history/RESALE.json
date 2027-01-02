@@ -26,7 +26,7 @@
       "break_even": 163.09,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 61,
+      "affordable": 62,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -39,12 +39,12 @@
     {
       "sku": "RA-AC0F04S30B",
       "reference": "RA-AC0F04S30B",
-      "ask": 138.19,
+      "ask": 121.45,
       "shop": null,
-      "break_even": 181.62,
+      "break_even": 162.16,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 33,
+      "affordable": 34,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Symphony III Classic Watch",
@@ -81,7 +81,7 @@
       "break_even": 113.39,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 96,
+      "affordable": 95,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -150,7 +150,7 @@
       "break_even": 95.57,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 133,
+      "affordable": 132,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Roségold",
@@ -168,7 +168,7 @@
       "break_even": 112.35,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 56,
+      "affordable": 55,
       "reason": "Daily rotation",
       "brand": "Swatch",
       "model": "YellowInJelly",
@@ -211,6 +211,6 @@
       "collection_query": "\"Briston\" Clubmaster Sport Chrono Grün"
     }
   ],
-  "eligible": 829,
-  "targetLots": 836
+  "eligible": 830,
+  "targetLots": 835
 }
