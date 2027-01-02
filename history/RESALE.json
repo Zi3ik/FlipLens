@@ -44,7 +44,7 @@
       "break_even": 162.16,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 50,
+      "affordable": 49,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Symphony III Classic Watch",
@@ -115,7 +115,7 @@
       "break_even": 99.76,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 143,
+      "affordable": 142,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -142,22 +142,22 @@
       "collection_query": "\"Fossil\" Everett 44mm Chronograph Braunes Leder"
     },
     {
-      "sku": "BRO-ROS-S43",
-      "reference": "BRO-ROS-S43",
-      "ask": 66.77,
+      "sku": "H-89040507",
+      "reference": "H-89040507",
+      "ask": 37.31,
       "shop": null,
-      "break_even": 98.57,
+      "break_even": 64.32,
       "bids": 0,
       "supplementary": 0,
       "affordable": 136,
       "reason": "High volume",
-      "brand": "Vincero",
-      "model": "The Chrono S2 - Roségold",
+      "brand": "Esprit",
+      "model": "Ocean Vibes Uhr 44mm Grünes Zifferblatt Schwarzes Armband",
       "search_variants": [
-        "BROROSS43",
-        "BRO ROS S43"
+        "H89040507",
+        "H 89040507"
       ],
-      "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
+      "collection_query": "\"Esprit\" Ocean Vibes Uhr 44mm Grünes Zifferblatt Schwarzes Armband"
     },
     {
       "sku": "SO27E103",
@@ -199,7 +199,7 @@
       "break_even": 166.67,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 18,
+      "affordable": 17,
       "reason": "Daily rotation",
       "brand": "Briston",
       "model": "Clubmaster Sport Chrono Grün",
@@ -210,6 +210,6 @@
       "collection_query": "\"Briston\" Clubmaster Sport Chrono Grün"
     }
   ],
-  "eligible": 826,
-  "targetLots": 860
+  "eligible": 825,
+  "targetLots": 857
 }
