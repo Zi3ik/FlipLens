@@ -98,7 +98,7 @@
       "break_even": 98.5,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 144,
+      "affordable": 145,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -150,7 +150,7 @@
       "break_even": 95.57,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 132,
+      "affordable": 133,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Roségold",
@@ -168,7 +168,7 @@
       "break_even": 112.35,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 55,
+      "affordable": 54,
       "reason": "Daily rotation",
       "brand": "Swatch",
       "model": "YellowInJelly",
@@ -212,5 +212,5 @@
     }
   ],
   "eligible": 830,
-  "targetLots": 833
+  "targetLots": 834
 }
