@@ -115,7 +115,7 @@
       "break_even": 101.3,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 140,
+      "affordable": 141,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -210,6 +210,6 @@
       "collection_query": "\"Briston\" Clubmaster Sport Chrono Grün"
     }
   ],
-  "eligible": 827,
-  "targetLots": 839
+  "eligible": 829,
+  "targetLots": 840
 }
