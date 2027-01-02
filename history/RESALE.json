@@ -98,7 +98,7 @@
       "break_even": 95.89,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 146,
+      "affordable": 147,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -125,24 +125,6 @@
       "collection_query": "\"Fossil\" Everett 44mm Chronograph Braunes Leder"
     },
     {
-      "sku": "BRO-ROS-S43",
-      "reference": "BRO-ROS-S43",
-      "ask": 66.77,
-      "shop": null,
-      "break_even": 98.57,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 138,
-      "reason": "High volume",
-      "brand": "Vincero",
-      "model": "The Chrono S2 - Roségold",
-      "search_variants": [
-        "BROROSS43",
-        "BRO ROS S43"
-      ],
-      "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
-    },
-    {
       "sku": "FS6030",
       "reference": "FS6030",
       "ask": 67.79,
@@ -158,6 +140,24 @@
         "FS 6030"
       ],
       "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
+    },
+    {
+      "sku": "BRO-ROS-S43",
+      "reference": "BRO-ROS-S43",
+      "ask": 66.77,
+      "shop": null,
+      "break_even": 98.57,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 137,
+      "reason": "High volume",
+      "brand": "Vincero",
+      "model": "The Chrono S2 - Roségold",
+      "search_variants": [
+        "BROROSS43",
+        "BRO ROS S43"
+      ],
+      "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
     },
     {
       "sku": "SO27E103",
@@ -182,7 +182,7 @@
       "break_even": 184.14,
       "bids": 0,
       "supplementary": 2,
-      "affordable": 21,
+      "affordable": 22,
       "reason": "Daily rotation",
       "brand": "Michael Kors",
       "model": "Petite Emery Pavé Goldton",
@@ -211,5 +211,5 @@
     }
   ],
   "eligible": 822,
-  "targetLots": 855
+  "targetLots": 856
 }
