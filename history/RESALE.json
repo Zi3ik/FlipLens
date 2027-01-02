@@ -81,7 +81,7 @@
       "break_even": 113.34,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 93,
+      "affordable": 92,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -115,7 +115,7 @@
       "break_even": 101.3,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 139,
+      "affordable": 138,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -143,22 +143,22 @@
       "collection_query": "\"Vincero\" The Chrono S2 - Gunmetall/Walnuss"
     },
     {
-      "sku": "BRO-ROS-S43",
-      "reference": "BRO-ROS-S43",
-      "ask": 64.19,
+      "sku": "BRO-BLU-S45",
+      "reference": "BRO-BLU-S45",
+      "ask": 78.82,
       "shop": null,
-      "break_even": 95.57,
+      "break_even": 112.59,
       "bids": 0,
       "supplementary": 0,
       "affordable": 134,
       "reason": "High volume",
       "brand": "Vincero",
-      "model": "The Chrono S2 - Roségold",
+      "model": "The Chrono S2 - Blau/Braun Uhr",
       "search_variants": [
-        "BROROSS43",
-        "BRO ROS S43"
+        "BROBLUS45",
+        "BRO BLU S45"
       ],
-      "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
+      "collection_query": "\"Vincero\" Chrono S2 blue brown"
     },
     {
       "sku": "SO27E103",
@@ -183,7 +183,7 @@
       "break_even": 189.28,
       "bids": 0,
       "supplementary": 2,
-      "affordable": 22,
+      "affordable": 21,
       "reason": "Daily rotation",
       "brand": "Michael Kors",
       "model": "Petite Emery Pavé Goldton",
@@ -200,7 +200,7 @@
       "break_even": 171.24,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 17,
+      "affordable": 18,
       "reason": "Daily rotation",
       "brand": "Briston",
       "model": "Clubmaster Sport Chrono Grün",
@@ -212,5 +212,5 @@
     }
   ],
   "eligible": 827,
-  "targetLots": 839
+  "targetLots": 837
 }
