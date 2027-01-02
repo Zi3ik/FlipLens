@@ -150,7 +150,7 @@
       "break_even": 95.57,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 132,
+      "affordable": 133,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Roségold",
@@ -212,5 +212,5 @@
     }
   ],
   "eligible": 827,
-  "targetLots": 831
+  "targetLots": 832
 }
