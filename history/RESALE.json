@@ -44,7 +44,7 @@
       "break_even": 162.16,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 50,
+      "affordable": 49,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Symphony III Classic Watch",
@@ -125,23 +125,6 @@
       "collection_query": "\"Fossil\" Everett 44mm Chronograph Braunes Leder"
     },
     {
-      "sku": "FS6030",
-      "reference": "FS6030",
-      "ask": 67.79,
-      "shop": 161.25,
-      "break_even": 99.76,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 138,
-      "reason": "High volume",
-      "brand": "Fossil",
-      "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
-      "search_variants": [
-        "FS 6030"
-      ],
-      "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
-    },
-    {
       "sku": "BRO-ROS-S43",
       "reference": "BRO-ROS-S43",
       "ask": 66.77,
@@ -149,7 +132,7 @@
       "break_even": 98.57,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 137,
+      "affordable": 138,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Roségold",
@@ -160,6 +143,23 @@
       "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
     },
     {
+      "sku": "FS6030",
+      "reference": "FS6030",
+      "ask": 67.79,
+      "shop": 161.25,
+      "break_even": 99.76,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 137,
+      "reason": "High volume",
+      "brand": "Fossil",
+      "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
+      "search_variants": [
+        "FS 6030"
+      ],
+      "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
+    },
+    {
       "sku": "SO27E103",
       "reference": "SO27E103",
       "ask": 79.83,
@@ -167,7 +167,7 @@
       "break_even": 113.76,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 51,
+      "affordable": 52,
       "reason": "Daily rotation",
       "brand": "Swatch",
       "model": "YellowInJelly",
@@ -182,7 +182,7 @@
       "break_even": 184.14,
       "bids": 0,
       "supplementary": 2,
-      "affordable": 22,
+      "affordable": 21,
       "reason": "Daily rotation",
       "brand": "Michael Kors",
       "model": "Petite Emery Pavé Goldton",
@@ -199,7 +199,7 @@
       "break_even": 166.67,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 17,
+      "affordable": 16,
       "reason": "Daily rotation",
       "brand": "Briston",
       "model": "Clubmaster Sport Chrono Grün",
@@ -210,6 +210,6 @@
       "collection_query": "\"Briston\" Clubmaster Sport Chrono Grün"
     }
   ],
-  "eligible": 822,
-  "targetLots": 856
+  "eligible": 823,
+  "targetLots": 854
 }
