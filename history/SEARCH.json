@@ -2,7 +2,7 @@
   {
     "sku": "AR60086",
     "reference": "AR60086",
-    "auctions": 116,
+    "auctions": 117,
     "affordable": 1,
     "bids_valid_next_week": 2,
     "paper_priority": false,
@@ -35,8 +35,8 @@
   {
     "sku": "RA-AC0F04S30B",
     "reference": "RA-AC0F04S30B",
-    "auctions": 75,
-    "affordable": 40,
+    "auctions": 76,
+    "affordable": 41,
     "bids_valid_next_week": 1,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"RA-AC0F04S30B\"",
@@ -165,9 +165,25 @@
     "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
   },
   {
+    "sku": "MK4986",
+    "reference": "MK4986",
+    "auctions": 93,
+    "affordable": 93,
+    "bids_valid_next_week": 0,
+    "paper_priority": true,
+    "query": "site:catawiki.com/en/l/ \"MK4986\"",
+    "alternative": "site:catawiki.com/nl/l/ \"MK4986\"",
+    "brand": "Michael Kors",
+    "model": "Petite Lexington Green Dial",
+    "search_variants": [
+      "MK 4986"
+    ],
+    "collection_query": "\"Michael Kors\" Lexington green dial 26mm"
+  },
+  {
     "sku": "1514118",
     "reference": "1514118",
-    "auctions": 94,
+    "auctions": 93,
     "affordable": 9,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -181,7 +197,7 @@
   {
     "sku": "MK4980",
     "reference": "MK4980",
-    "auctions": 44,
+    "auctions": 43,
     "affordable": 14,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -197,8 +213,8 @@
   {
     "sku": "AX1720",
     "reference": "AX1720",
-    "auctions": 102,
-    "affordable": 82,
+    "auctions": 103,
+    "affordable": 83,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"AX1720\"",
@@ -213,8 +229,8 @@
   {
     "sku": "DW00100873",
     "reference": "DW00100873",
-    "auctions": 80,
-    "affordable": 79,
+    "auctions": 81,
+    "affordable": 80,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"DW00100873\"",
@@ -229,7 +245,7 @@
   {
     "sku": "MK4979",
     "reference": "MK4979",
-    "auctions": 41,
+    "auctions": 40,
     "affordable": 16,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -241,22 +257,6 @@
       "MK 4979"
     ],
     "collection_query": "\"Michael Kors\" Mini Lexington Pavé Silberton"
-  },
-  {
-    "sku": "MK4986",
-    "reference": "MK4986",
-    "auctions": 93,
-    "affordable": 93,
-    "bids_valid_next_week": 0,
-    "paper_priority": true,
-    "query": "site:catawiki.com/en/l/ \"MK4986\"",
-    "alternative": "site:catawiki.com/nl/l/ \"MK4986\"",
-    "brand": "Michael Kors",
-    "model": "Petite Lexington Green Dial",
-    "search_variants": [
-      "MK 4986"
-    ],
-    "collection_query": "\"Michael Kors\" Lexington green dial 26mm"
   },
   {
     "sku": "C035-207-16-037-01",
@@ -295,7 +295,7 @@
   {
     "sku": "AX4191",
     "reference": "AX4191",
-    "auctions": 81,
+    "auctions": 82,
     "affordable": 78,
     "bids_valid_next_week": 0,
     "paper_priority": false,
@@ -311,8 +311,8 @@
   {
     "sku": "DW00100883",
     "reference": "DW00100883",
-    "auctions": 47,
-    "affordable": 47,
+    "auctions": 48,
+    "affordable": 48,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"DW00100883\"",
@@ -327,8 +327,8 @@
   {
     "sku": "AR11708",
     "reference": "AR11708",
-    "auctions": 70,
-    "affordable": 59,
+    "auctions": 69,
+    "affordable": 58,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"AR11708\"",
@@ -360,7 +360,7 @@
   {
     "sku": "AR60087",
     "reference": "AR60087",
-    "auctions": 125,
+    "auctions": 124,
     "affordable": 4,
     "bids_valid_next_week": 6,
     "paper_priority": false,
