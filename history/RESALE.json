@@ -81,7 +81,7 @@
       "break_even": 113.34,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 87,
+      "affordable": 86,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -98,7 +98,7 @@
       "break_even": 99.76,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 142,
+      "affordable": 141,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -115,7 +115,7 @@
       "break_even": 101.3,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 142,
+      "affordable": 141,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -132,7 +132,7 @@
       "break_even": 98.57,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 137,
+      "affordable": 136,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Roségold",
@@ -211,5 +211,5 @@
     }
   ],
   "eligible": 828,
-  "targetLots": 844
+  "targetLots": 840
 }
