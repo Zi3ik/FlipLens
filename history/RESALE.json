@@ -149,7 +149,7 @@
       "break_even": 67.71,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 137,
+      "affordable": 136,
       "reason": "High volume",
       "brand": "Esprit",
       "model": "Ocean Vibes Uhr 44mm Grünes Zifferblatt Schwarzes Armband",
@@ -211,5 +211,5 @@
     }
   ],
   "eligible": 831,
-  "targetLots": 855
+  "targetLots": 854
 }
