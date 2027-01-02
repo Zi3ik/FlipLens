@@ -98,7 +98,7 @@
       "break_even": 105.21,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 142,
+      "affordable": 141,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -143,22 +143,22 @@
       "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
     },
     {
-      "sku": "BRO-BLU-S45",
-      "reference": "BRO-BLU-S45",
-      "ask": 78.82,
+      "sku": "GRA-BRO-S21",
+      "reference": "GRA-BRO-S21",
+      "ask": 73.99,
       "shop": null,
-      "break_even": 112.59,
+      "break_even": 106.97,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 134,
+      "affordable": 135,
       "reason": "High volume",
       "brand": "Vincero",
-      "model": "The Chrono S2 - Blau/Braun Uhr",
+      "model": "The Chrono S2 - Gunmetall/Walnuss",
       "search_variants": [
-        "BROBLUS45",
-        "BRO BLU S45"
+        "GRABROS21",
+        "GRA BRO S21"
       ],
-      "collection_query": "\"Vincero\" Chrono S2 blue brown"
+      "collection_query": "\"Vincero\" The Chrono S2 - Gunmetall/Walnuss"
     },
     {
       "sku": "SO27E103",
@@ -168,7 +168,7 @@
       "break_even": 112.35,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 54,
+      "affordable": 55,
       "reason": "Daily rotation",
       "brand": "Swatch",
       "model": "YellowInJelly",
@@ -183,7 +183,7 @@
       "break_even": 189.28,
       "bids": 0,
       "supplementary": 2,
-      "affordable": 20,
+      "affordable": 19,
       "reason": "Daily rotation",
       "brand": "Michael Kors",
       "model": "Petite Emery Pavé Goldton",
