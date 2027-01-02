@@ -98,7 +98,7 @@
       "break_even": 98.5,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 144,
+      "affordable": 143,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -108,23 +108,6 @@
       "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
     },
     {
-      "sku": "FS6032",
-      "reference": "FS6032",
-      "ask": 69.83,
-      "shop": 126.5,
-      "break_even": 102.13,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 135,
-      "reason": "High volume",
-      "brand": "Fossil",
-      "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
-      "search_variants": [
-        "FS 6032"
-      ],
-      "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
-    },
-    {
       "sku": "BRO-BLU-S45",
       "reference": "BRO-BLU-S45",
       "ask": 75.86,
@@ -132,7 +115,7 @@
       "break_even": 109.14,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 134,
+      "affordable": 135,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -143,6 +126,23 @@
       "collection_query": "\"Vincero\" Chrono S2 blue brown"
     },
     {
+      "sku": "FS6032",
+      "reference": "FS6032",
+      "ask": 69.83,
+      "shop": 126.5,
+      "break_even": 102.13,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 134,
+      "reason": "High volume",
+      "brand": "Fossil",
+      "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
+      "search_variants": [
+        "FS 6032"
+      ],
+      "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
+    },
+    {
       "sku": "BRO-ROS-S43",
       "reference": "BRO-ROS-S43",
       "ask": 64.19,
@@ -150,7 +150,7 @@
       "break_even": 95.57,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 132,
+      "affordable": 133,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Roségold",
@@ -168,7 +168,7 @@
       "break_even": 112.35,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 53,
+      "affordable": 54,
       "reason": "Daily rotation",
       "brand": "Swatch",
       "model": "YellowInJelly",
@@ -212,5 +212,5 @@
     }
   ],
   "eligible": 828,
-  "targetLots": 830
+  "targetLots": 831
 }
