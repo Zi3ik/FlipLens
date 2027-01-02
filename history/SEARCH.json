@@ -18,7 +18,7 @@
   {
     "sku": "RA-AA0C01B39B",
     "reference": "RA-AA0C01B39B",
-    "auctions": 85,
+    "auctions": 86,
     "affordable": 60,
     "bids_valid_next_week": 1,
     "paper_priority": false,
@@ -150,8 +150,8 @@
   {
     "sku": "BRO-ROS-S43",
     "reference": "BRO-ROS-S43",
-    "auctions": 135,
-    "affordable": 135,
+    "auctions": 136,
+    "affordable": 136,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"BRO-ROS-S43\"",
@@ -163,22 +163,6 @@
       "BRO ROS S43"
     ],
     "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
-  },
-  {
-    "sku": "DW00100873",
-    "reference": "DW00100873",
-    "auctions": 80,
-    "affordable": 79,
-    "bids_valid_next_week": 0,
-    "paper_priority": true,
-    "query": "site:catawiki.com/en/l/ \"DW00100873\"",
-    "alternative": "site:catawiki.com/nl/l/ \"DW00100873\"",
-    "brand": "Daniel Wellington",
-    "model": "Iconic 42 Chronograph Arch 5-Link Onyx Panda Silber",
-    "search_variants": [
-      "DW 00100873"
-    ],
-    "collection_query": "\"Daniel Wellington\" Iconic 42 Chronograph Arch 5-Link Onyx Panda Silber"
   },
   {
     "sku": "1514118",
@@ -211,10 +195,27 @@
     "collection_query": "\"Michael Kors\" Micro Lexington Pavé Goldton"
   },
   {
+    "sku": "1-2218B",
+    "reference": "1-2218B",
+    "auctions": 67,
+    "affordable": 67,
+    "bids_valid_next_week": 0,
+    "paper_priority": true,
+    "query": "site:catawiki.com/en/l/ \"1-2218B\"",
+    "alternative": "site:catawiki.com/nl/l/ \"1-2218B\"",
+    "brand": "Jacques Lemans",
+    "model": "Antwerpen Blaues Zifferblatt 25x26mm",
+    "search_variants": [
+      "12218B",
+      "1 2218B"
+    ],
+    "collection_query": "\"Jacques Lemans\" Antwerpen Blaues Zifferblatt 25x26mm"
+  },
+  {
     "sku": "AX1720",
     "reference": "AX1720",
-    "auctions": 103,
-    "affordable": 83,
+    "auctions": 104,
+    "affordable": 84,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"AX1720\"",
@@ -225,6 +226,22 @@
       "AX 1720"
     ],
     "collection_query": "\"Armani\" Banks Chronograph Uhr Silber"
+  },
+  {
+    "sku": "DW00100873",
+    "reference": "DW00100873",
+    "auctions": 80,
+    "affordable": 79,
+    "bids_valid_next_week": 0,
+    "paper_priority": true,
+    "query": "site:catawiki.com/en/l/ \"DW00100873\"",
+    "alternative": "site:catawiki.com/nl/l/ \"DW00100873\"",
+    "brand": "Daniel Wellington",
+    "model": "Iconic 42 Chronograph Arch 5-Link Onyx Panda Silber",
+    "search_variants": [
+      "DW 00100873"
+    ],
+    "collection_query": "\"Daniel Wellington\" Iconic 42 Chronograph Arch 5-Link Onyx Panda Silber"
   },
   {
     "sku": "MK4979",
@@ -245,8 +262,8 @@
   {
     "sku": "MK4986",
     "reference": "MK4986",
-    "auctions": 94,
-    "affordable": 94,
+    "auctions": 93,
+    "affordable": 93,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"MK4986\"",
@@ -261,7 +278,7 @@
   {
     "sku": "C035-207-16-037-01",
     "reference": "C035.207.16.037.01",
-    "auctions": 68,
+    "auctions": 69,
     "affordable": 1,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -277,26 +294,10 @@
     "collection_query": "\"Certina\" DS Caimano Lady Powermatic 80 Silver"
   },
   {
-    "sku": "DZ7484",
-    "reference": "DZ7484",
-    "auctions": 88,
-    "affordable": 3,
-    "bids_valid_next_week": 0,
-    "paper_priority": true,
-    "query": "site:catawiki.com/en/l/ \"DZ7484\"",
-    "alternative": "site:catawiki.com/nl/l/ \"DZ7484\"",
-    "brand": "Diesel",
-    "model": "Mr. Daddy zweifarbige Edelstahl-Uhr",
-    "search_variants": [
-      "DZ 7484"
-    ],
-    "collection_query": "\"Diesel\" Mr. Daddy zweifarbige Edelstahl-Uhr"
-  },
-  {
     "sku": "AX4191",
     "reference": "AX4191",
-    "auctions": 82,
-    "affordable": 78,
+    "auctions": 81,
+    "affordable": 77,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"AX4191\"",
@@ -311,8 +312,8 @@
   {
     "sku": "DW00100883",
     "reference": "DW00100883",
-    "auctions": 48,
-    "affordable": 48,
+    "auctions": 47,
+    "affordable": 47,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"DW00100883\"",
@@ -374,25 +375,9 @@
     "collection_query": "\"Armani\" Sea Explorer Automatic Watch Blau 42.5mm"
   },
   {
-    "sku": "AR60092",
-    "reference": "AR60092",
-    "auctions": 118,
-    "affordable": 3,
-    "bids_valid_next_week": 4,
-    "paper_priority": false,
-    "query": "site:catawiki.com/en/l/ \"AR60092\"",
-    "alternative": "site:catawiki.com/nl/l/ \"AR60092\"",
-    "brand": "Armani",
-    "model": "Antonio Automatic Watch Silber",
-    "search_variants": [
-      "AR 60092"
-    ],
-    "collection_query": "\"Armani\" Antonio Automatic Watch Silber"
-  },
-  {
     "sku": "NJ0151-88L",
     "reference": "NJ0151-88L",
-    "auctions": 135,
+    "auctions": 136,
     "affordable": 3,
     "bids_valid_next_week": 5,
     "paper_priority": false,
@@ -405,5 +390,21 @@
       "NJ0151 88L"
     ],
     "collection_query": "\"Citizen\" TSUYOSA Automatic Blaues Zifferblatt Edelstahlarmband"
+  },
+  {
+    "sku": "AR60092",
+    "reference": "AR60092",
+    "auctions": 117,
+    "affordable": 3,
+    "bids_valid_next_week": 4,
+    "paper_priority": false,
+    "query": "site:catawiki.com/en/l/ \"AR60092\"",
+    "alternative": "site:catawiki.com/nl/l/ \"AR60092\"",
+    "brand": "Armani",
+    "model": "Antonio Automatic Watch Silber",
+    "search_variants": [
+      "AR 60092"
+    ],
+    "collection_query": "\"Armani\" Antonio Automatic Watch Silber"
   }
 ]
