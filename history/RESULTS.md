@@ -26,7 +26,7 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 | AI2008-CCCC1-3A0-0 | 6 | 183.00 | 720.00 | 227.96 | -88.58 |
 | AI2008-EEEE1-3A0-0 | 6 | 186.50 | 720.00 | 223.17 | -80.78 |
 | AI2008-FFFF1-3A0-0 | 6 | 155.00 | 720.00 | 260.52 | -145.22 |
-| AI6057-SSL20-330-2 | 3 | 1100.00 | — | 1068.48 | -140.48 |
+| AI6057-SSL20-330-2 | 3 | 1100.00 | — | 1033.37 | -105.37 |
 | AI6057-SSL50-630-5 | 2 | — | — | 1038.22 | — |
 | AR60007 | 8 | 96.50 | 350.22 | 298.56 | -233.57 |
 | AR60086 | 2 | — | — | 168.21 | — |
@@ -49,9 +49,9 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 
 ## Where the spread disappears
 
-Of 2290 matched auction IDs across 20 references, 7 had a positive spread before costs, 0 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
+Of 2291 matched auction IDs across 20 references, 7 had a positive spread before costs, 0 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
 
-Of 31168 asks at or below €182, 10 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
+Of 31191 asks at or below €182, 10 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
 
 [Per-reference figures in cents](economics.json)
 
