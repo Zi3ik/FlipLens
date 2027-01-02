@@ -2,7 +2,7 @@
   {
     "sku": "AR60086",
     "reference": "AR60086",
-    "auctions": 117,
+    "auctions": 116,
     "affordable": 1,
     "bids_valid_next_week": 2,
     "paper_priority": false,
@@ -35,8 +35,8 @@
   {
     "sku": "RA-AC0F04S30B",
     "reference": "RA-AC0F04S30B",
-    "auctions": 77,
-    "affordable": 40,
+    "auctions": 78,
+    "affordable": 41,
     "bids_valid_next_week": 1,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"RA-AC0F04S30B\"",
@@ -86,7 +86,7 @@
   {
     "sku": "1514117",
     "reference": "1514117",
-    "auctions": 90,
+    "auctions": 89,
     "affordable": 6,
     "bids_valid_next_week": 1,
     "paper_priority": true,
@@ -100,7 +100,7 @@
   {
     "sku": "C034-455-16-087-01",
     "reference": "C034.455.16.087.01",
-    "auctions": 99,
+    "auctions": 100,
     "affordable": 4,
     "bids_valid_next_week": 1,
     "paper_priority": false,
@@ -148,26 +148,26 @@
     "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
   },
   {
-    "sku": "GRA-BRO-S21",
-    "reference": "GRA-BRO-S21",
+    "sku": "BRO-ROS-S43",
+    "reference": "BRO-ROS-S43",
     "auctions": 135,
     "affordable": 135,
     "bids_valid_next_week": 0,
     "paper_priority": false,
-    "query": "site:catawiki.com/en/l/ \"GRA-BRO-S21\"",
-    "alternative": "site:catawiki.com/nl/l/ \"GRA-BRO-S21\"",
+    "query": "site:catawiki.com/en/l/ \"BRO-ROS-S43\"",
+    "alternative": "site:catawiki.com/nl/l/ \"BRO-ROS-S43\"",
     "brand": "Vincero",
-    "model": "The Chrono S2 - Gunmetall/Walnuss",
+    "model": "The Chrono S2 - Roségold",
     "search_variants": [
-      "GRABROS21",
-      "GRA BRO S21"
+      "BROROSS43",
+      "BRO ROS S43"
     ],
-    "collection_query": "\"Vincero\" The Chrono S2 - Gunmetall/Walnuss"
+    "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
   },
   {
     "sku": "1514118",
     "reference": "1514118",
-    "auctions": 92,
+    "auctions": 93,
     "affordable": 9,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -197,7 +197,7 @@
   {
     "sku": "AX1720",
     "reference": "AX1720",
-    "auctions": 104,
+    "auctions": 103,
     "affordable": 84,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -261,7 +261,7 @@
   {
     "sku": "C035-207-16-037-01",
     "reference": "C035.207.16.037.01",
-    "auctions": 70,
+    "auctions": 69,
     "affordable": 1,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -279,7 +279,7 @@
   {
     "sku": "DZ7484",
     "reference": "DZ7484",
-    "auctions": 86,
+    "auctions": 87,
     "affordable": 2,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -295,8 +295,8 @@
   {
     "sku": "AX4191",
     "reference": "AX4191",
-    "auctions": 84,
-    "affordable": 81,
+    "auctions": 83,
+    "affordable": 80,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"AX4191\"",
@@ -327,8 +327,8 @@
   {
     "sku": "AR11708",
     "reference": "AR11708",
-    "auctions": 71,
-    "affordable": 59,
+    "auctions": 70,
+    "affordable": 58,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"AR11708\"",
@@ -343,8 +343,8 @@
   {
     "sku": "H-88769384",
     "reference": "H-88769384",
-    "auctions": 18,
-    "affordable": 18,
+    "auctions": 17,
+    "affordable": 17,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"H-88769384\"",
