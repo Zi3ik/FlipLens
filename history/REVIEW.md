@@ -1,10 +1,10 @@
 # FlipLens · 24-hour price review
 
-Through 02 Jan 2027 15:45 UTC · [Current report](../MARKET.md)
+Through 02 Jan 2027 15:50 UTC · [Current report](../MARKET.md)
 
-**66219 unique auctions** · 43341 seen only by Google · 13598 with a retail reference
+**66218 unique auctions** · 43344 seen only by Google · 13578 with a retail reference
 
-[Catawiki results](RESULTS.md) · 130 historical final bids · 20 models with 3+ usable results · 0 positive scenarios among 2277 comparable auctions
+[Catawiki results](RESULTS.md) · 130 historical final bids · 20 models with 3+ usable results · 0 positive scenarios among 2272 comparable auctions
 
 Each auction is counted once at its lowest observed ask. Prices may have changed before checkout. These are hypothetical results using the latest available shop quotes, including cached offers up to seven days old. The quote may postdate the auction. There is no evidence here of a purchase or resale.
 
@@ -12,13 +12,13 @@ The scenarios deduct a 14% selling fee and €18 total costs. They exclude taxes
 
 | Resale price as % of shop | Positive scenarios | Median surplus € | Best surplus € |
 |---|---:|---:|---:|
-| 70% | 916 of 13598 | -45.71 | 245.07 |
-| 80% | 2362 of 13598 | -31.09 | 315.59 |
-| 90% | 4500 of 13598 | -16.80 | 386.11 |
+| 70% | 912 of 13578 | -45.75 | 245.07 |
+| 80% | 2358 of 13578 | -31.11 | 315.59 |
+| 90% | 4494 of 13578 | -16.82 | 386.11 |
 
 ## Lower-price check
 
-**1895 of 13598** remain positive at 80% of the lowest retail quote observed in the last seven days. Median surplus **€-36.76**.
+**1892 of 13578** remain positive at 80% of the lowest retail quote observed in the last seven days. Median surplus **€-36.80**.
 
 This sensitivity check includes older offers and the dated [German reference snapshot](../reference.json) while in range. Those prices may no longer be available. A single observed price gives no independent confirmation.
 
