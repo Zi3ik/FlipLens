@@ -81,7 +81,7 @@
       "break_even": 113.34,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 94,
+      "affordable": 93,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -91,23 +91,6 @@
       "collection_query": "\"Michael Kors\" Lexington green dial 26mm"
     },
     {
-      "sku": "FS6030",
-      "reference": "FS6030",
-      "ask": 72.48,
-      "shop": 153.55,
-      "break_even": 105.21,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 141,
-      "reason": "High volume",
-      "brand": "Fossil",
-      "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
-      "search_variants": [
-        "FS 6030"
-      ],
-      "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
-    },
-    {
       "sku": "FS6032",
       "reference": "FS6032",
       "ask": 69.11,
@@ -115,7 +98,7 @@
       "break_even": 101.3,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 140,
+      "affordable": 141,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -125,22 +108,21 @@
       "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
     },
     {
-      "sku": "GRA-BRO-S21",
-      "reference": "GRA-BRO-S21",
-      "ask": 64.61,
-      "shop": null,
-      "break_even": 96.06,
+      "sku": "FS6030",
+      "reference": "FS6030",
+      "ask": 72.48,
+      "shop": 153.55,
+      "break_even": 105.21,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 136,
+      "affordable": 140,
       "reason": "High volume",
-      "brand": "Vincero",
-      "model": "The Chrono S2 - Gunmetall/Walnuss",
+      "brand": "Fossil",
+      "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
       "search_variants": [
-        "GRABROS21",
-        "GRA BRO S21"
+        "FS 6030"
       ],
-      "collection_query": "\"Vincero\" The Chrono S2 - Gunmetall/Walnuss"
+      "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
     },
     {
       "sku": "BRO-ROS-S43",
@@ -150,7 +132,7 @@
       "break_even": 95.57,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 135,
+      "affordable": 136,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Roségold",
@@ -161,6 +143,24 @@
       "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
     },
     {
+      "sku": "GRA-BRO-S21",
+      "reference": "GRA-BRO-S21",
+      "ask": 64.61,
+      "shop": null,
+      "break_even": 96.06,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 135,
+      "reason": "High volume",
+      "brand": "Vincero",
+      "model": "The Chrono S2 - Gunmetall/Walnuss",
+      "search_variants": [
+        "GRABROS21",
+        "GRA BRO S21"
+      ],
+      "collection_query": "\"Vincero\" The Chrono S2 - Gunmetall/Walnuss"
+    },
+    {
       "sku": "SO27E103",
       "reference": "SO27E103",
       "ask": 78.62,
@@ -168,7 +168,7 @@
       "break_even": 112.35,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 57,
+      "affordable": 56,
       "reason": "Daily rotation",
       "brand": "Swatch",
       "model": "YellowInJelly",
@@ -212,5 +212,5 @@
     }
   ],
   "eligible": 824,
-  "targetLots": 841
+  "targetLots": 839
 }
