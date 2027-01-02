@@ -132,7 +132,7 @@
       "break_even": 100.02,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 137,
+      "affordable": 138,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Everett 44mm Chronograph Braunes Leder",
@@ -142,22 +142,22 @@
       "collection_query": "\"Fossil\" Everett 44mm Chronograph Braunes Leder"
     },
     {
-      "sku": "BRO-ROS-S43",
-      "reference": "BRO-ROS-S43",
-      "ask": 66.77,
+      "sku": "H-89040507",
+      "reference": "H-89040507",
+      "ask": 40.17,
       "shop": null,
-      "break_even": 98.57,
+      "break_even": 67.64,
       "bids": 0,
       "supplementary": 0,
       "affordable": 136,
       "reason": "High volume",
-      "brand": "Vincero",
-      "model": "The Chrono S2 - Roségold",
+      "brand": "Esprit",
+      "model": "Ocean Vibes Uhr 44mm Grünes Zifferblatt Schwarzes Armband",
       "search_variants": [
-        "BROROSS43",
-        "BRO ROS S43"
+        "H89040507",
+        "H 89040507"
       ],
-      "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
+      "collection_query": "\"Esprit\" Ocean Vibes Uhr 44mm Grünes Zifferblatt Schwarzes Armband"
     },
     {
       "sku": "SO27E103",
@@ -167,7 +167,7 @@
       "break_even": 113.76,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 57,
+      "affordable": 56,
       "reason": "Daily rotation",
       "brand": "Swatch",
       "model": "YellowInJelly",
