@@ -132,7 +132,7 @@
       "break_even": 98.57,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 137,
+      "affordable": 136,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Roségold",
@@ -167,7 +167,7 @@
       "break_even": 112.35,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 58,
+      "affordable": 57,
       "reason": "Daily rotation",
       "brand": "Swatch",
       "model": "YellowInJelly",
@@ -211,5 +211,5 @@
     }
   ],
   "eligible": 831,
-  "targetLots": 856
+  "targetLots": 854
 }

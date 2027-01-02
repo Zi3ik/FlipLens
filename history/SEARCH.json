@@ -86,7 +86,7 @@
   {
     "sku": "1514117",
     "reference": "1514117",
-    "auctions": 90,
+    "auctions": 89,
     "affordable": 6,
     "bids_valid_next_week": 1,
     "paper_priority": true,
@@ -150,8 +150,8 @@
   {
     "sku": "BRO-ROS-S43",
     "reference": "BRO-ROS-S43",
-    "auctions": 137,
-    "affordable": 137,
+    "auctions": 136,
+    "affordable": 136,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"BRO-ROS-S43\"",
@@ -167,7 +167,7 @@
   {
     "sku": "1514118",
     "reference": "1514118",
-    "auctions": 99,
+    "auctions": 100,
     "affordable": 8,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -181,7 +181,7 @@
   {
     "sku": "MK4980",
     "reference": "MK4980",
-    "auctions": 44,
+    "auctions": 45,
     "affordable": 13,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -195,10 +195,26 @@
     "collection_query": "\"Michael Kors\" Micro Lexington Pavé Goldton"
   },
   {
+    "sku": "MK4986",
+    "reference": "MK4986",
+    "auctions": 86,
+    "affordable": 86,
+    "bids_valid_next_week": 0,
+    "paper_priority": true,
+    "query": "site:catawiki.com/en/l/ \"MK4986\"",
+    "alternative": "site:catawiki.com/nl/l/ \"MK4986\"",
+    "brand": "Michael Kors",
+    "model": "Petite Lexington Green Dial",
+    "search_variants": [
+      "MK 4986"
+    ],
+    "collection_query": "\"Michael Kors\" Lexington green dial 26mm"
+  },
+  {
     "sku": "AX1720",
     "reference": "AX1720",
-    "auctions": 101,
-    "affordable": 80,
+    "auctions": 100,
+    "affordable": 79,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"AX1720\"",
@@ -229,7 +245,7 @@
   {
     "sku": "MK4979",
     "reference": "MK4979",
-    "auctions": 44,
+    "auctions": 45,
     "affordable": 14,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -241,22 +257,6 @@
       "MK 4979"
     ],
     "collection_query": "\"Michael Kors\" Mini Lexington Pavé Silberton"
-  },
-  {
-    "sku": "MK4986",
-    "reference": "MK4986",
-    "auctions": 86,
-    "affordable": 86,
-    "bids_valid_next_week": 0,
-    "paper_priority": true,
-    "query": "site:catawiki.com/en/l/ \"MK4986\"",
-    "alternative": "site:catawiki.com/nl/l/ \"MK4986\"",
-    "brand": "Michael Kors",
-    "model": "Petite Lexington Green Dial",
-    "search_variants": [
-      "MK 4986"
-    ],
-    "collection_query": "\"Michael Kors\" Lexington green dial 26mm"
   },
   {
     "sku": "C035-207-16-037-01",
@@ -279,7 +279,7 @@
   {
     "sku": "DZ7484",
     "reference": "DZ7484",
-    "auctions": 72,
+    "auctions": 71,
     "affordable": 2,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -327,8 +327,8 @@
   {
     "sku": "AR11708",
     "reference": "AR11708",
-    "auctions": 70,
-    "affordable": 65,
+    "auctions": 69,
+    "affordable": 64,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"AR11708\"",
@@ -360,7 +360,7 @@
   {
     "sku": "AR60087",
     "reference": "AR60087",
-    "auctions": 128,
+    "auctions": 129,
     "affordable": 4,
     "bids_valid_next_week": 6,
     "paper_priority": false,
@@ -372,6 +372,22 @@
       "AR 60087"
     ],
     "collection_query": "\"Armani\" Sea Explorer Automatic Watch Blau 42.5mm"
+  },
+  {
+    "sku": "AR60092",
+    "reference": "AR60092",
+    "auctions": 123,
+    "affordable": 3,
+    "bids_valid_next_week": 4,
+    "paper_priority": false,
+    "query": "site:catawiki.com/en/l/ \"AR60092\"",
+    "alternative": "site:catawiki.com/nl/l/ \"AR60092\"",
+    "brand": "Armani",
+    "model": "Antonio Automatic Watch Silber",
+    "search_variants": [
+      "AR 60092"
+    ],
+    "collection_query": "\"Armani\" Antonio Automatic Watch Silber"
   },
   {
     "sku": "NJ0151-88L",
@@ -389,21 +405,5 @@
       "NJ0151 88L"
     ],
     "collection_query": "\"Citizen\" TSUYOSA Automatic Blaues Zifferblatt Edelstahlarmband"
-  },
-  {
-    "sku": "AR60092",
-    "reference": "AR60092",
-    "auctions": 122,
-    "affordable": 3,
-    "bids_valid_next_week": 4,
-    "paper_priority": false,
-    "query": "site:catawiki.com/en/l/ \"AR60092\"",
-    "alternative": "site:catawiki.com/nl/l/ \"AR60092\"",
-    "brand": "Armani",
-    "model": "Antonio Automatic Watch Silber",
-    "search_variants": [
-      "AR 60092"
-    ],
-    "collection_query": "\"Armani\" Antonio Automatic Watch Silber"
   }
 ]
