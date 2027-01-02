@@ -81,7 +81,7 @@
       "break_even": 113.34,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 85,
+      "affordable": 86,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -132,7 +132,7 @@
       "break_even": 98.57,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 136,
+      "affordable": 137,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Roségold",
@@ -162,9 +162,9 @@
     {
       "sku": "SO27E103",
       "reference": "SO27E103",
-      "ask": 78.62,
+      "ask": 79.83,
       "shop": null,
-      "break_even": 112.35,
+      "break_even": 113.76,
       "bids": 0,
       "supplementary": 0,
       "affordable": 55,
@@ -211,5 +211,5 @@
     }
   ],
   "eligible": 830,
-  "targetLots": 850
+  "targetLots": 852
 }
