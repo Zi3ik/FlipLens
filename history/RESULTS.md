@@ -12,7 +12,7 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 |---|---:|---:|---:|---:|---:|
 | 1514117 | 1 | — | 319.20 | 133.59 | — |
 | 80120-3NM-NIN | 1 | — | — | 571.41 | — |
-| 80128-3BUM-BUIO | 1 | — | — | 856.91 | — |
+| 80128-3BUM-BUIO | 1 | — | — | 701.11 | — |
 | A17376211L2S1 | 5 | 3000.00 | — | 3037.03 | -475.03 |
 | A17376A31L1S1 | 2 | — | — | 3075.58 | — |
 | A24315101B1A1 | 2 | — | — | 4142.20 | — |
@@ -49,9 +49,9 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 
 ## Where the spread disappears
 
-Of 2284 matched auction IDs across 20 references, 9 had a positive spread before costs, 1 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
+Of 2278 matched auction IDs across 20 references, 9 had a positive spread before costs, 1 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
 
-Of 31195 asks at or below €182, 14 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
+Of 31182 asks at or below €182, 14 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
 
 [Per-reference figures in cents](economics.json)
 
