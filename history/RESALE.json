@@ -44,7 +44,7 @@
       "break_even": 162.16,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 51,
+      "affordable": 50,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Symphony III Classic Watch",
@@ -98,7 +98,7 @@
       "break_even": 95.89,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 146,
+      "affordable": 145,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -167,7 +167,7 @@
       "break_even": 113.76,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 56,
+      "affordable": 55,
       "reason": "Daily rotation",
       "brand": "Swatch",
       "model": "YellowInJelly",
@@ -211,5 +211,5 @@
     }
   ],
   "eligible": 829,
-  "targetLots": 859
+  "targetLots": 856
 }
