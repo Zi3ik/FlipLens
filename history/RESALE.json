@@ -1,5 +1,5 @@
 {
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "models": [
     {
       "sku": "AR60086",
@@ -26,7 +26,7 @@
       "break_even": 163.09,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 62,
+      "affordable": 61,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -123,6 +123,24 @@
       "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
     },
     {
+      "sku": "BRO-BLU-S45",
+      "reference": "BRO-BLU-S45",
+      "ask": 75.86,
+      "shop": null,
+      "break_even": 109.14,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 134,
+      "reason": "High volume",
+      "brand": "Vincero",
+      "model": "The Chrono S2 - Blau/Braun Uhr",
+      "search_variants": [
+        "BROBLUS45",
+        "BRO BLU S45"
+      ],
+      "collection_query": "\"Vincero\" Chrono S2 blue brown"
+    },
+    {
       "sku": "BRO-ROS-S43",
       "reference": "BRO-ROS-S43",
       "ask": 64.19,
@@ -141,73 +159,56 @@
       "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
     },
     {
-      "sku": "BRO-BLU-S45",
-      "reference": "BRO-BLU-S45",
-      "ask": 75.86,
+      "sku": "SO27E103",
+      "reference": "SO27E103",
+      "ask": 78.62,
       "shop": null,
-      "break_even": 109.14,
+      "break_even": 112.35,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 133,
-      "reason": "High volume",
-      "brand": "Vincero",
-      "model": "The Chrono S2 - Blau/Braun Uhr",
-      "search_variants": [
-        "BROBLUS45",
-        "BRO BLU S45"
-      ],
-      "collection_query": "\"Vincero\" Chrono S2 blue brown"
-    },
-    {
-      "sku": "025891",
-      "reference": "025891",
-      "ask": 36.85,
-      "shop": null,
-      "break_even": 63.78,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 33,
+      "affordable": 49,
       "reason": "Daily rotation",
-      "brand": "Ice-Watch",
-      "model": "Smart SQ 2.0 Blau Milanese",
+      "brand": "Swatch",
+      "model": "YellowInJelly",
       "search_variants": [],
-      "collection_query": "\"Ice-Watch\" Smart SQ 2.0 Blau Milanese"
+      "collection_query": "\"Swatch\" YellowInJelly"
     },
     {
-      "sku": "ES5422",
-      "reference": "ES5422",
-      "ask": 74.44,
-      "shop": null,
-      "break_even": 107.49,
+      "sku": "MK4826",
+      "reference": "MK4826",
+      "ask": 144.78,
+      "shop": 186.6,
+      "break_even": 189.28,
       "bids": 0,
-      "supplementary": 0,
-      "affordable": 19,
+      "supplementary": 2,
+      "affordable": 24,
       "reason": "Daily rotation",
-      "brand": "Fossil",
-      "model": "Gilmore 28mm Three-Hand zweifarbiges Edelstahl",
+      "brand": "Michael Kors",
+      "model": "Petite Emery Pavé Goldton",
       "search_variants": [
-        "ES 5422"
+        "MK 4826"
       ],
-      "collection_query": "\"Fossil\" Gilmore 28mm Three-Hand zweifarbiges Edelstahl"
+      "collection_query": "\"Michael Kors\" Petite Emery Pavé Goldton"
     },
     {
-      "sku": "DW00100559",
-      "reference": "DW00100559",
-      "ask": 47.83,
+      "sku": "17142-SA-TS-10-NBG",
+      "reference": "17142-SA-TS-10-NBG",
+      "ask": 123.63,
       "shop": null,
-      "break_even": 76.55,
+      "break_even": 164.69,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 46,
+      "affordable": 18,
       "reason": "Daily rotation",
-      "brand": "Daniel Wellington",
-      "model": "Quadro Pressed Sheffield Gold",
+      "brand": "Briston",
+      "model": "Clubmaster Sport Chrono Grün",
       "search_variants": [
-        "DW 00100559"
+        "17142SATS10NBG",
+        "17142 SA TS 10 NBG"
       ],
-      "collection_query": "\"Daniel Wellington\" Quadro Pressed Sheffield Gold"
+      "collection_query": "\"Briston\" Clubmaster Sport Chrono Grün"
     }
   ],
   "eligible": 828,
-  "targetLots": 872
+  "targetLots": 865
 }
