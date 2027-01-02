@@ -19,7 +19,7 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 | AB0147101B1X1 | 2 | — | — | 3905.92 | — |
 | AI2008-04010-400-J | 6 | 229.50 | — | 234.15 | -54.78 |
 | AI2008-2992Z-000-0 | 5 | 161.00 | — | 222.83 | -102.37 |
-| AI2008-50050-300-0 | 4 | 177.50 | — | 201.03 | -66.38 |
+| AI2008-50050-300-0 | 4 | 177.50 | — | 249.11 | -114.46 |
 | AI2008-68YZ8-800-0 | 8 | 211.00 | — | 243.26 | -79.80 |
 | AI2008-70070-300-0 | 15 | 205.00 | 600.00 | 169.53 | -11.23 |
 | AI2008-AAAA1-3A0-0 | 5 | 220.00 | 720.00 | 219.81 | -48.61 |
@@ -49,9 +49,9 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 
 ## Where the spread disappears
 
-Of 2273 matched auction IDs across 20 references, 9 had a positive spread before costs, 1 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
+Of 2279 matched auction IDs across 20 references, 9 had a positive spread before costs, 1 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
 
-Of 31234 asks at or below €182, 13 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
+Of 31258 asks at or below €182, 13 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
 
 [Per-reference figures in cents](economics.json)
 
@@ -63,7 +63,7 @@ Research only. No pooling with direct bids. Prices in EUR, before seller costs. 
 |---|---:|---:|---:|---|---|---:|---|
 | 1514118 | 319.20 | 125.84 | 167.26 | [eBay](https://www.ebay.co.uk/itm/188699178903) | 2026-08-04 | 105.08 | New with box and papers |
 | 5722364 | 430.00 | 240.75 | 300.88 | [eBay](https://www.ebay.com/itm/277804691483) | 2026-06-12 | 337.16 | New in box |
-| AI2008-50050-300-0 | — | 201.03 | 254.69 | [Tempus Europa](https://www.catawiki.com/en/l/109331050) | ≈ 2026-12-25 | 191.00 |  |
+| AI2008-50050-300-0 | — | 249.11 | 310.60 | [Tempus Europa](https://www.catawiki.com/en/l/109331050) | ≈ 2026-12-25 | 191.00 |  |
 | AR60007 | 350.22 | 190.41 | 242.34 | [Tempus Europa](https://www.catawiki.com/en/l/109396732) | 2026-12-21 | 78.00 |  |
 | AR60007 | 350.22 | 190.41 | 242.34 | [Tempus Europa](https://www.catawiki.com/en/l/109356931) | 2026-12-19 | 45.00 |  |
 | AR60007 | 350.22 | 190.41 | 242.34 | [eBay](https://www.ebay.com/itm/236509693896) | 2026-08-28 | 171.78 | New without box or papers |
