@@ -44,7 +44,7 @@
       "break_even": 162.16,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 36,
+      "affordable": 37,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Symphony III Classic Watch",
@@ -81,7 +81,7 @@
       "break_even": 113.39,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 94,
+      "affordable": 95,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -108,6 +108,24 @@
       "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
     },
     {
+      "sku": "BRO-BLU-S45",
+      "reference": "BRO-BLU-S45",
+      "ask": 78.82,
+      "shop": null,
+      "break_even": 112.59,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 135,
+      "reason": "High volume",
+      "brand": "Vincero",
+      "model": "The Chrono S2 - Blau/Braun Uhr",
+      "search_variants": [
+        "BROBLUS45",
+        "BRO BLU S45"
+      ],
+      "collection_query": "\"Vincero\" Chrono S2 blue brown"
+    },
+    {
       "sku": "FS6032",
       "reference": "FS6032",
       "ask": 69.11,
@@ -125,40 +143,22 @@
       "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
     },
     {
-      "sku": "BRO-BLU-S45",
-      "reference": "BRO-BLU-S45",
-      "ask": 78.82,
+      "sku": "GRA-BRO-S21",
+      "reference": "GRA-BRO-S21",
+      "ask": 75.73,
       "shop": null,
-      "break_even": 112.59,
+      "break_even": 108.99,
       "bids": 0,
       "supplementary": 0,
       "affordable": 134,
       "reason": "High volume",
       "brand": "Vincero",
-      "model": "The Chrono S2 - Blau/Braun Uhr",
+      "model": "The Chrono S2 - Gunmetall/Walnuss",
       "search_variants": [
-        "BROBLUS45",
-        "BRO BLU S45"
+        "GRABROS21",
+        "GRA BRO S21"
       ],
-      "collection_query": "\"Vincero\" Chrono S2 blue brown"
-    },
-    {
-      "sku": "BRO-ROS-S43",
-      "reference": "BRO-ROS-S43",
-      "ask": 64.19,
-      "shop": null,
-      "break_even": 95.57,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 133,
-      "reason": "High volume",
-      "brand": "Vincero",
-      "model": "The Chrono S2 - Roségold",
-      "search_variants": [
-        "BROROSS43",
-        "BRO ROS S43"
-      ],
-      "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
+      "collection_query": "\"Vincero\" The Chrono S2 - Gunmetall/Walnuss"
     },
     {
       "sku": "SO27E103",
@@ -211,6 +211,6 @@
       "collection_query": "\"Briston\" Clubmaster Sport Chrono Grün"
     }
   ],
-  "eligible": 829,
-  "targetLots": 836
+  "eligible": 828,
+  "targetLots": 840
 }
