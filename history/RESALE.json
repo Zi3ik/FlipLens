@@ -81,7 +81,7 @@
       "break_even": 113.39,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 95,
+      "affordable": 94,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -115,7 +115,7 @@
       "break_even": 101.3,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 135,
+      "affordable": 136,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -123,6 +123,24 @@
         "FS 6032"
       ],
       "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
+    },
+    {
+      "sku": "GRA-BRO-S21",
+      "reference": "GRA-BRO-S21",
+      "ask": 75.73,
+      "shop": null,
+      "break_even": 108.99,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 135,
+      "reason": "High volume",
+      "brand": "Vincero",
+      "model": "The Chrono S2 - Gunmetall/Walnuss",
+      "search_variants": [
+        "GRABROS21",
+        "GRA BRO S21"
+      ],
+      "collection_query": "\"Vincero\" The Chrono S2 - Gunmetall/Walnuss"
     },
     {
       "sku": "BRO-BLU-S45",
@@ -141,24 +159,6 @@
         "BRO BLU S45"
       ],
       "collection_query": "\"Vincero\" Chrono S2 blue brown"
-    },
-    {
-      "sku": "GRA-BRO-S21",
-      "reference": "GRA-BRO-S21",
-      "ask": 75.73,
-      "shop": null,
-      "break_even": 108.99,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 134,
-      "reason": "High volume",
-      "brand": "Vincero",
-      "model": "The Chrono S2 - Gunmetall/Walnuss",
-      "search_variants": [
-        "GRABROS21",
-        "GRA BRO S21"
-      ],
-      "collection_query": "\"Vincero\" The Chrono S2 - Gunmetall/Walnuss"
     },
     {
       "sku": "SO27E103",
@@ -212,5 +212,5 @@
     }
   ],
   "eligible": 828,
-  "targetLots": 836
+  "targetLots": 837
 }
