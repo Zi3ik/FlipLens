@@ -81,7 +81,7 @@
       "break_even": 113.34,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 94,
+      "affordable": 93,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -132,7 +132,7 @@
       "break_even": 95.57,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 137,
+      "affordable": 136,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Roségold",
@@ -183,7 +183,7 @@
       "break_even": 189.28,
       "bids": 0,
       "supplementary": 2,
-      "affordable": 19,
+      "affordable": 20,
       "reason": "Daily rotation",
       "brand": "Michael Kors",
       "model": "Petite Emery Pavé Goldton",
@@ -212,5 +212,5 @@
     }
   ],
   "eligible": 824,
-  "targetLots": 841
+  "targetLots": 840
 }

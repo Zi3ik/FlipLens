@@ -35,7 +35,7 @@
   {
     "sku": "RA-AC0F04S30B",
     "reference": "RA-AC0F04S30B",
-    "auctions": 75,
+    "auctions": 76,
     "affordable": 41,
     "bids_valid_next_week": 1,
     "paper_priority": false,
@@ -86,7 +86,7 @@
   {
     "sku": "1514117",
     "reference": "1514117",
-    "auctions": 89,
+    "auctions": 88,
     "affordable": 6,
     "bids_valid_next_week": 1,
     "paper_priority": true,
@@ -150,8 +150,8 @@
   {
     "sku": "BRO-ROS-S43",
     "reference": "BRO-ROS-S43",
-    "auctions": 137,
-    "affordable": 137,
+    "auctions": 136,
+    "affordable": 136,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"BRO-ROS-S43\"",
@@ -167,8 +167,8 @@
   {
     "sku": "1514118",
     "reference": "1514118",
-    "auctions": 92,
-    "affordable": 9,
+    "auctions": 93,
+    "affordable": 10,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"1514118\"",
@@ -197,7 +197,7 @@
   {
     "sku": "AX1720",
     "reference": "AX1720",
-    "auctions": 104,
+    "auctions": 105,
     "affordable": 83,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -213,8 +213,8 @@
   {
     "sku": "DW00100873",
     "reference": "DW00100873",
-    "auctions": 82,
-    "affordable": 81,
+    "auctions": 83,
+    "affordable": 82,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"DW00100873\"",
@@ -245,8 +245,8 @@
   {
     "sku": "MK4986",
     "reference": "MK4986",
-    "auctions": 94,
-    "affordable": 94,
+    "auctions": 93,
+    "affordable": 93,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"MK4986\"",
@@ -279,7 +279,7 @@
   {
     "sku": "DZ7484",
     "reference": "DZ7484",
-    "auctions": 86,
+    "auctions": 87,
     "affordable": 2,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -295,8 +295,8 @@
   {
     "sku": "AX4191",
     "reference": "AX4191",
-    "auctions": 82,
-    "affordable": 78,
+    "auctions": 81,
+    "affordable": 77,
     "bids_valid_next_week": 0,
     "paper_priority": false,
     "query": "site:catawiki.com/en/l/ \"AX4191\"",
@@ -327,7 +327,7 @@
   {
     "sku": "AR11708",
     "reference": "AR11708",
-    "auctions": 70,
+    "auctions": 71,
     "affordable": 59,
     "bids_valid_next_week": 0,
     "paper_priority": false,
@@ -374,6 +374,22 @@
     "collection_query": "\"Armani\" Sea Explorer Automatic Watch Blau 42.5mm"
   },
   {
+    "sku": "AR60092",
+    "reference": "AR60092",
+    "auctions": 117,
+    "affordable": 3,
+    "bids_valid_next_week": 4,
+    "paper_priority": false,
+    "query": "site:catawiki.com/en/l/ \"AR60092\"",
+    "alternative": "site:catawiki.com/nl/l/ \"AR60092\"",
+    "brand": "Armani",
+    "model": "Antonio Automatic Watch Silber",
+    "search_variants": [
+      "AR 60092"
+    ],
+    "collection_query": "\"Armani\" Antonio Automatic Watch Silber"
+  },
+  {
     "sku": "NJ0151-88L",
     "reference": "NJ0151-88L",
     "auctions": 136,
@@ -389,21 +405,5 @@
       "NJ0151 88L"
     ],
     "collection_query": "\"Citizen\" TSUYOSA Automatic Blaues Zifferblatt Edelstahlarmband"
-  },
-  {
-    "sku": "AR60092",
-    "reference": "AR60092",
-    "auctions": 118,
-    "affordable": 3,
-    "bids_valid_next_week": 4,
-    "paper_priority": false,
-    "query": "site:catawiki.com/en/l/ \"AR60092\"",
-    "alternative": "site:catawiki.com/nl/l/ \"AR60092\"",
-    "brand": "Armani",
-    "model": "Antonio Automatic Watch Silber",
-    "search_variants": [
-      "AR 60092"
-    ],
-    "collection_query": "\"Armani\" Antonio Automatic Watch Silber"
   }
 ]
