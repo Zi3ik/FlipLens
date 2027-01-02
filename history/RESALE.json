@@ -113,7 +113,7 @@
       "break_even": 102.13,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 135,
+      "affordable": 134,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -198,7 +198,7 @@
       "break_even": 164.69,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 18,
+      "affordable": 17,
       "reason": "Daily rotation",
       "brand": "Briston",
       "model": "Clubmaster Sport Chrono Grün",
@@ -210,5 +210,5 @@
     }
   ],
   "eligible": 828,
-  "targetLots": 867
+  "targetLots": 865
 }
