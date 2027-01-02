@@ -2,7 +2,7 @@
   {
     "sku": "AR60086",
     "reference": "AR60086",
-    "auctions": 119,
+    "auctions": 120,
     "affordable": 1,
     "bids_valid_next_week": 2,
     "paper_priority": false,
@@ -86,7 +86,7 @@
   {
     "sku": "1514117",
     "reference": "1514117",
-    "auctions": 93,
+    "auctions": 94,
     "affordable": 5,
     "bids_valid_next_week": 1,
     "paper_priority": true,
@@ -134,8 +134,8 @@
   {
     "sku": "FS6030",
     "reference": "FS6030",
-    "auctions": 142,
-    "affordable": 142,
+    "auctions": 143,
+    "affordable": 143,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"FS6030\"",
@@ -166,7 +166,7 @@
   {
     "sku": "1514118",
     "reference": "1514118",
-    "auctions": 96,
+    "auctions": 95,
     "affordable": 8,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -180,7 +180,7 @@
   {
     "sku": "MK4980",
     "reference": "MK4980",
-    "auctions": 46,
+    "auctions": 45,
     "affordable": 15,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -194,10 +194,26 @@
     "collection_query": "\"Michael Kors\" Micro Lexington Pavé Goldton"
   },
   {
+    "sku": "MK9207",
+    "reference": "MK9207",
+    "auctions": 85,
+    "affordable": 28,
+    "bids_valid_next_week": 0,
+    "paper_priority": true,
+    "query": "site:catawiki.com/en/l/ \"MK9207\"",
+    "alternative": "site:catawiki.com/nl/l/ \"MK9207\"",
+    "brand": "Michael Kors",
+    "model": "Oversized Lexington Zweifarbig",
+    "search_variants": [
+      "MK 9207"
+    ],
+    "collection_query": "\"Michael Kors\" Oversized Lexington Zweifarbig"
+  },
+  {
     "sku": "AX1720",
     "reference": "AX1720",
-    "auctions": 96,
-    "affordable": 76,
+    "auctions": 95,
+    "affordable": 75,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"AX1720\"",
@@ -212,8 +228,8 @@
   {
     "sku": "DW00100873",
     "reference": "DW00100873",
-    "auctions": 83,
-    "affordable": 81,
+    "auctions": 84,
+    "affordable": 82,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"DW00100873\"",
@@ -244,8 +260,8 @@
   {
     "sku": "MK4986",
     "reference": "MK4986",
-    "auctions": 87,
-    "affordable": 87,
+    "auctions": 88,
+    "affordable": 88,
     "bids_valid_next_week": 0,
     "paper_priority": true,
     "query": "site:catawiki.com/en/l/ \"MK4986\"",
@@ -260,7 +276,7 @@
   {
     "sku": "C035-207-16-037-01",
     "reference": "C035.207.16.037.01",
-    "auctions": 76,
+    "auctions": 75,
     "affordable": 1,
     "bids_valid_next_week": 0,
     "paper_priority": true,
@@ -274,22 +290,6 @@
       "C035.207.16.037.01"
     ],
     "collection_query": "\"Certina\" DS Caimano Lady Powermatic 80 Silver"
-  },
-  {
-    "sku": "DZ7484",
-    "reference": "DZ7484",
-    "auctions": 57,
-    "affordable": 2,
-    "bids_valid_next_week": 0,
-    "paper_priority": true,
-    "query": "site:catawiki.com/en/l/ \"DZ7484\"",
-    "alternative": "site:catawiki.com/nl/l/ \"DZ7484\"",
-    "brand": "Diesel",
-    "model": "Mr. Daddy zweifarbige Edelstahl-Uhr",
-    "search_variants": [
-      "DZ 7484"
-    ],
-    "collection_query": "\"Diesel\" Mr. Daddy zweifarbige Edelstahl-Uhr"
   },
   {
     "sku": "AX4191",
@@ -326,7 +326,7 @@
   {
     "sku": "AR11708",
     "reference": "AR11708",
-    "auctions": 71,
+    "auctions": 72,
     "affordable": 67,
     "bids_valid_next_week": 0,
     "paper_priority": false,
