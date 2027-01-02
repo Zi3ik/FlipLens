@@ -125,23 +125,6 @@
       "collection_query": "\"Fossil\" Everett 44mm Chronograph Braunes Leder"
     },
     {
-      "sku": "FS6030",
-      "reference": "FS6030",
-      "ask": 67.79,
-      "shop": 161.25,
-      "break_even": 99.76,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 139,
-      "reason": "High volume",
-      "brand": "Fossil",
-      "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
-      "search_variants": [
-        "FS 6030"
-      ],
-      "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
-    },
-    {
       "sku": "BRO-ROS-S43",
       "reference": "BRO-ROS-S43",
       "ask": 66.77,
@@ -149,7 +132,7 @@
       "break_even": 98.57,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 137,
+      "affordable": 138,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Roségold",
@@ -160,6 +143,23 @@
       "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
     },
     {
+      "sku": "FS6030",
+      "reference": "FS6030",
+      "ask": 67.79,
+      "shop": 161.25,
+      "break_even": 99.76,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 138,
+      "reason": "High volume",
+      "brand": "Fossil",
+      "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
+      "search_variants": [
+        "FS 6030"
+      ],
+      "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
+    },
+    {
       "sku": "SO27E103",
       "reference": "SO27E103",
       "ask": 79.83,
@@ -167,7 +167,7 @@
       "break_even": 113.76,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 52,
+      "affordable": 51,
       "reason": "Daily rotation",
       "brand": "Swatch",
       "model": "YellowInJelly",
@@ -211,5 +211,5 @@
     }
   ],
   "eligible": 822,
-  "targetLots": 856
+  "targetLots": 855
 }
