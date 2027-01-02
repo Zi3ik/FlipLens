@@ -81,7 +81,7 @@
       "break_even": 113.34,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 86,
+      "affordable": 87,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -98,7 +98,7 @@
       "break_even": 95.89,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 148,
+      "affordable": 147,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -115,7 +115,7 @@
       "break_even": 99.76,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 142,
+      "affordable": 141,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -125,23 +125,6 @@
       "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
     },
     {
-      "sku": "FS6108",
-      "reference": "FS6108",
-      "ask": 68.01,
-      "shop": 189.0,
-      "break_even": 100.02,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 138,
-      "reason": "High volume",
-      "brand": "Fossil",
-      "model": "Everett 44mm Chronograph Braunes Leder",
-      "search_variants": [
-        "FS 6108"
-      ],
-      "collection_query": "\"Fossil\" Everett 44mm Chronograph Braunes Leder"
-    },
-    {
       "sku": "BRO-ROS-S43",
       "reference": "BRO-ROS-S43",
       "ask": 66.77,
@@ -149,7 +132,7 @@
       "break_even": 98.57,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 136,
+      "affordable": 137,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Roségold",
@@ -160,6 +143,23 @@
       "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
     },
     {
+      "sku": "FS6108",
+      "reference": "FS6108",
+      "ask": 68.01,
+      "shop": 189.0,
+      "break_even": 100.02,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 137,
+      "reason": "High volume",
+      "brand": "Fossil",
+      "model": "Everett 44mm Chronograph Braunes Leder",
+      "search_variants": [
+        "FS 6108"
+      ],
+      "collection_query": "\"Fossil\" Everett 44mm Chronograph Braunes Leder"
+    },
+    {
       "sku": "SO27E103",
       "reference": "SO27E103",
       "ask": 79.83,
@@ -167,7 +167,7 @@
       "break_even": 113.76,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 54,
+      "affordable": 55,
       "reason": "Daily rotation",
       "brand": "Swatch",
       "model": "YellowInJelly",
