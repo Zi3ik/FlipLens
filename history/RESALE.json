@@ -81,7 +81,7 @@
       "break_even": 113.34,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 89,
+      "affordable": 88,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -98,7 +98,7 @@
       "break_even": 95.89,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 146,
+      "affordable": 147,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -115,7 +115,7 @@
       "break_even": 99.76,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 141,
+      "affordable": 140,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -167,7 +167,7 @@
       "break_even": 113.76,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 55,
+      "affordable": 54,
       "reason": "Daily rotation",
       "brand": "Swatch",
       "model": "YellowInJelly",
@@ -211,5 +211,5 @@
     }
   ],
   "eligible": 831,
-  "targetLots": 857
+  "targetLots": 855
 }

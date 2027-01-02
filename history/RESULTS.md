@@ -42,16 +42,16 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 | M001-431-22-036-92 | 3 | 431.00 | — | 493.84 | -141.18 |
 | M005-430-22-031-80 | 4 | 375.00 | — | 379.62 | -75.12 |
 | M016-430-16-031-80 | 1 | — | — | 297.84 | — |
-| NJ0151-88L | 5 | 180.00 | — | 180.24 | -43.44 |
+| NJ0151-88L | 5 | 180.00 | — | 179.76 | -42.96 |
 | RA-AA0C01B39B | 1 | — | — | 122.25 | — |
 | RA-AC0F04S30B | 1 | — | — | 121.45 | — |
 | T075.220.11.106.00 | 1 | — | — | 559.23 | — |
 
 ## Where the spread disappears
 
-Of 2279 matched auction IDs across 20 references, 8 had a positive spread before costs, 1 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
+Of 2283 matched auction IDs across 20 references, 9 had a positive spread before costs, 1 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
 
-Of 31186 asks at or below €182, 12 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
+Of 31176 asks at or below €182, 13 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
 
 [Per-reference figures in cents](economics.json)
 
