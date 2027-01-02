@@ -26,7 +26,7 @@
       "break_even": 163.09,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 61,
+      "affordable": 60,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -44,7 +44,7 @@
       "break_even": 162.16,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 41,
+      "affordable": 42,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Symphony III Classic Watch",
@@ -81,7 +81,7 @@
       "break_even": 113.34,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 93,
+      "affordable": 94,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -115,7 +115,7 @@
       "break_even": 101.3,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 138,
+      "affordable": 139,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -183,7 +183,7 @@
       "break_even": 189.28,
       "bids": 0,
       "supplementary": 2,
-      "affordable": 21,
+      "affordable": 20,
       "reason": "Daily rotation",
       "brand": "Michael Kors",
       "model": "Petite Emery Pavé Goldton",
@@ -212,5 +212,5 @@
     }
   ],
   "eligible": 825,
-  "targetLots": 838
+  "targetLots": 839
 }
