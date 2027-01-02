@@ -1,10 +1,10 @@
 # FlipLens · 24-hour price review
 
-Through 02 Jan 2027 09:25 UTC · [Current report](../MARKET.md)
+Through 02 Jan 2027 09:30 UTC · [Current report](../MARKET.md)
 
-**66382 unique auctions** · 43287 seen only by Google · 13547 with a retail reference
+**66347 unique auctions** · 43338 seen only by Google · 13522 with a retail reference
 
-[Catawiki results](RESULTS.md) · 130 historical final bids · 20 models with 3+ usable results · 0 positive scenarios among 2279 comparable auctions
+[Catawiki results](RESULTS.md) · 130 historical final bids · 20 models with 3+ usable results · 0 positive scenarios among 2277 comparable auctions
 
 Each auction is counted once at its lowest observed ask. Prices may have changed before checkout. These are hypothetical results using the latest available shop quotes, including cached offers up to seven days old. The quote may postdate the auction. There is no evidence here of a purchase or resale.
 
@@ -12,13 +12,13 @@ The scenarios deduct a 14% selling fee and €18 total costs. They exclude taxes
 
 | Resale price as % of shop | Positive scenarios | Median surplus € | Best surplus € |
 |---|---:|---:|---:|
-| 70% | 927 of 13547 | -45.68 | 245.07 |
-| 80% | 2329 of 13547 | -30.98 | 315.59 |
-| 90% | 4522 of 13547 | -17.27 | 386.11 |
+| 70% | 927 of 13522 | -45.70 | 245.07 |
+| 80% | 2333 of 13522 | -31.00 | 315.59 |
+| 90% | 4519 of 13522 | -17.25 | 386.11 |
 
 ## Lower-price check
 
-**1852 of 13547** remain positive at 80% of the lowest retail quote observed in the last seven days. Median surplus **€-37.65**.
+**1853 of 13522** remain positive at 80% of the lowest retail quote observed in the last seven days. Median surplus **€-37.67**.
 
 This sensitivity check includes older offers and the dated [German reference snapshot](../reference.json) while in range. Those prices may no longer be available. A single observed price gives no independent confirmation.
 
@@ -38,7 +38,6 @@ This sensitivity check includes older offers and the dated [German reference sna
 | [AI2008-AAAA1-3A0-0](https://sweetspot.auction/de/auctions/01a2d383-e4d3-7e32-9a4a-85ef034ea572) | 219.81 | 720.00 | 257.55 | 720.00 | 257.55 | 220.00 | -48.61 | 01 Jan 23:18 | Google |
 | [C034-453-36-057-02](https://sweetspot.auction/de/auctions/01a2d1cf-2cb1-7502-aa6c-329a5cf35303) | 289.11 | 820.00 | 257.05 | 820.00 | 257.05 | — | — | 01 Jan 15:21 | GitHub + Google |
 | [C035-207-16-037-01](https://sweetspot.auction/de/auctions/01a2d3e6-b831-7d43-973a-3f98a1dae9d6) | 179.46 | 655.00 | 253.18 | 655.00 | 253.18 | — | — | 02 Jan 01:07 | GitHub + Google |
-| [C034-453-36-057-02](https://sweetspot.auction/de/auctions/01a2d08a-34af-7421-9d17-d557311b683c) | 293.73 | 820.00 | 252.43 | 820.00 | 252.43 | — | — | 01 Jan 09:26 | GitHub + Google |
 | [AI2008-CCCC1-3A0-0](https://sweetspot.auction/de/auctions/01a2d214-cfda-7d90-a321-df5333bd6ba6) | 227.96 | 720.00 | 249.40 | 720.00 | 249.40 | 183.00 | -88.58 | 01 Jan 16:37 | GitHub + Google |
 | [C034-453-36-057-02](https://sweetspot.auction/de/auctions/01a2d268-25b5-7d42-8c2f-1f09813a9588) | 297.61 | 820.00 | 248.55 | 820.00 | 248.55 | — | — | 01 Jan 18:08 | Google |
 | [AI2008-EEEE1-3A0-0](https://sweetspot.auction/de/auctions/01a2d0ef-dd10-73e3-8d63-f3ecd44e2a8f) | 231.40 | 720.00 | 245.96 | 720.00 | 245.96 | 186.50 | -89.01 | 01 Jan 11:17 | Google |
@@ -76,3 +75,4 @@ This sensitivity check includes older offers and the dated [German reference sna
 | [AI2008-FFFF1-3A0-0](https://sweetspot.auction/de/auctions/01a2d56a-6410-7e61-ae0c-7ca240727b25) | 287.06 | 720.00 | 190.30 | 720.00 | 190.30 | 155.00 | -171.76 | 02 Jan 08:09 | Google |
 | [C034-654-16-087-01](https://sweetspot.auction/de/auctions/01a2d416-3d41-73f0-97c1-f6bd7af3eae5) | 297.47 | 735.00 | 190.21 | 735.00 | 190.21 | — | — | 02 Jan 01:58 | Google |
 | [C034-453-36-057-02](https://sweetspot.auction/de/auctions/01a2d3f5-1cc9-7472-983c-e55bbf1b38fc) | 356.31 | 820.00 | 189.85 | 820.00 | 189.85 | — | — | 02 Jan 01:21 | GitHub + Google |
+| [AI2008-70070-300-0](https://sweetspot.auction/de/auctions/01a2d40b-8ee7-7241-895b-abd807b9a111) | 207.17 | 600.00 | 187.63 | 600.00 | 187.63 | 205.00 | -48.87 | 02 Jan 01:46 | GitHub + Google |
