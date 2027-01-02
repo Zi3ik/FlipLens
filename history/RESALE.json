@@ -44,7 +44,7 @@
       "break_even": 162.16,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 49,
+      "affordable": 50,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Symphony III Classic Watch",
@@ -81,7 +81,7 @@
       "break_even": 113.34,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 89,
+      "affordable": 88,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -98,7 +98,7 @@
       "break_even": 95.89,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 145,
+      "affordable": 146,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -199,7 +199,7 @@
       "break_even": 166.67,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 16,
+      "affordable": 17,
       "reason": "Daily rotation",
       "brand": "Briston",
       "model": "Clubmaster Sport Chrono Grün",
@@ -210,6 +210,6 @@
       "collection_query": "\"Briston\" Clubmaster Sport Chrono Grün"
     }
   ],
-  "eligible": 823,
-  "targetLots": 854
+  "eligible": 822,
+  "targetLots": 856
 }
