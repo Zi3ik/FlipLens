@@ -1,8 +1,8 @@
 # FlipLens · 24-hour price review
 
-Through 02 Jan 2027 15:55 UTC · [Current report](../MARKET.md)
+Through 02 Jan 2027 16:00 UTC · [Current report](../MARKET.md)
 
-**66211 unique auctions** · 43352 seen only by Google · 13568 with a retail reference
+**66195 unique auctions** · 43349 seen only by Google · 13569 with a retail reference
 
 [Catawiki results](RESULTS.md) · 130 historical final bids · 20 models with 3+ usable results · 0 positive scenarios among 2276 comparable auctions
 
@@ -12,13 +12,13 @@ The scenarios deduct a 14% selling fee and €18 total costs. They exclude taxes
 
 | Resale price as % of shop | Positive scenarios | Median surplus € | Best surplus € |
 |---|---:|---:|---:|
-| 70% | 916 of 13568 | -45.67 | 245.07 |
-| 80% | 2366 of 13568 | -31.00 | 315.59 |
-| 90% | 4500 of 13568 | -16.75 | 386.11 |
+| 70% | 913 of 13569 | -45.66 | 245.07 |
+| 80% | 2366 of 13569 | -30.99 | 315.59 |
+| 90% | 4497 of 13569 | -16.73 | 386.11 |
 
 ## Lower-price check
 
-**1896 of 13568** remain positive at 80% of the lowest retail quote observed in the last seven days. Median surplus **€-36.74**.
+**1897 of 13569** remain positive at 80% of the lowest retail quote observed in the last seven days. Median surplus **€-36.74**.
 
 This sensitivity check includes older offers and the dated [German reference snapshot](../reference.json) while in range. Those prices may no longer be available. A single observed price gives no independent confirmation.
 
