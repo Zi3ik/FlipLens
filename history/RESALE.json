@@ -115,7 +115,7 @@
       "break_even": 101.3,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 137,
+      "affordable": 138,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -143,22 +143,22 @@
       "collection_query": "\"Vincero\" The Chrono S2 - Gunmetall/Walnuss"
     },
     {
-      "sku": "BRO-BLU-S45",
-      "reference": "BRO-BLU-S45",
-      "ask": 78.82,
+      "sku": "BRO-ROS-S43",
+      "reference": "BRO-ROS-S43",
+      "ask": 64.19,
       "shop": null,
-      "break_even": 112.59,
+      "break_even": 95.57,
       "bids": 0,
       "supplementary": 0,
       "affordable": 134,
       "reason": "High volume",
       "brand": "Vincero",
-      "model": "The Chrono S2 - Blau/Braun Uhr",
+      "model": "The Chrono S2 - Roségold",
       "search_variants": [
-        "BROBLUS45",
-        "BRO BLU S45"
+        "BROROSS43",
+        "BRO ROS S43"
       ],
-      "collection_query": "\"Vincero\" Chrono S2 blue brown"
+      "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
     },
     {
       "sku": "SO27E103",
@@ -168,7 +168,7 @@
       "break_even": 112.35,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 53,
+      "affordable": 52,
       "reason": "Daily rotation",
       "brand": "Swatch",
       "model": "YellowInJelly",
