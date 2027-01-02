@@ -81,7 +81,7 @@
       "break_even": 113.34,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 86,
+      "affordable": 87,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -98,7 +98,7 @@
       "break_even": 95.89,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 145,
+      "affordable": 146,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -115,7 +115,7 @@
       "break_even": 99.76,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 142,
+      "affordable": 143,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -210,6 +210,6 @@
       "collection_query": "\"Briston\" Clubmaster Sport Chrono Grün"
     }
   ],
-  "eligible": 829,
-  "targetLots": 856
+  "eligible": 828,
+  "targetLots": 859
 }
