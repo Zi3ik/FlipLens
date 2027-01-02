@@ -55,6 +55,25 @@
       "collection_query": "\"Orient\" Symphony III white dial automatic"
     },
     {
+      "sku": "C035-207-16-037-01",
+      "reference": "C035.207.16.037.01",
+      "ask": 179.46,
+      "shop": 655.0,
+      "break_even": 229.61,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 1,
+      "reason": "Retail gap",
+      "brand": "Certina",
+      "model": "DS Caimano Lady Powermatic 80 Silver",
+      "search_variants": [
+        "C0352071603701",
+        "C035 207 16 037 01",
+        "C035.207.16.037.01"
+      ],
+      "collection_query": "\"Certina\" DS Caimano Lady Powermatic 80 Silver"
+    },
+    {
       "sku": "MK4986",
       "reference": "MK4986",
       "ask": 79.51,
@@ -62,7 +81,7 @@
       "break_even": 113.39,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 94,
+      "affordable": 93,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -70,23 +89,6 @@
         "MK 4986"
       ],
       "collection_query": "\"Michael Kors\" Lexington green dial 26mm"
-    },
-    {
-      "sku": "DW00100850",
-      "reference": "DW00100850",
-      "ask": 60.85,
-      "shop": 199.0,
-      "break_even": 91.69,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 41,
-      "reason": "Retail gap",
-      "brand": "Daniel Wellington",
-      "model": "Quadro Mini Arch 3-Link Weiß Sunray Gold",
-      "search_variants": [
-        "DW 00100850"
-      ],
-      "collection_query": "\"Daniel Wellington\" Quadro Mini Arch 3-Link Weiß Sunray Gold"
     },
     {
       "sku": "FS6030",
@@ -130,7 +132,7 @@
       "break_even": 109.14,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 133,
+      "affordable": 134,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Blau/Braun Uhr",
@@ -209,6 +211,6 @@
       "collection_query": "\"Briston\" Clubmaster Sport Chrono Grün"
     }
   ],
-  "eligible": 825,
-  "targetLots": 865
+  "eligible": 827,
+  "targetLots": 825
 }
