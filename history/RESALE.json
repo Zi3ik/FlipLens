@@ -98,7 +98,7 @@
       "break_even": 105.21,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 141,
+      "affordable": 142,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -143,22 +143,22 @@
       "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
     },
     {
-      "sku": "GRA-BRO-S21",
-      "reference": "GRA-BRO-S21",
-      "ask": 73.99,
+      "sku": "BRO-BLU-S45",
+      "reference": "BRO-BLU-S45",
+      "ask": 78.82,
       "shop": null,
-      "break_even": 106.97,
+      "break_even": 112.59,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 135,
+      "affordable": 134,
       "reason": "High volume",
       "brand": "Vincero",
-      "model": "The Chrono S2 - Gunmetall/Walnuss",
+      "model": "The Chrono S2 - Blau/Braun Uhr",
       "search_variants": [
-        "GRABROS21",
-        "GRA BRO S21"
+        "BROBLUS45",
+        "BRO BLU S45"
       ],
-      "collection_query": "\"Vincero\" The Chrono S2 - Gunmetall/Walnuss"
+      "collection_query": "\"Vincero\" Chrono S2 blue brown"
     },
     {
       "sku": "SO27E103",
