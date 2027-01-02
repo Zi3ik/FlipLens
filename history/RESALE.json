@@ -26,7 +26,7 @@
       "break_even": 163.09,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 62,
+      "affordable": 61,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -81,7 +81,7 @@
       "break_even": 113.34,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 86,
+      "affordable": 85,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -132,7 +132,7 @@
       "break_even": 111.84,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 138,
+      "affordable": 139,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Everett 44mm Chronograph Braunes Leder",
@@ -149,7 +149,7 @@
       "break_even": 67.71,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 136,
+      "affordable": 137,
       "reason": "High volume",
       "brand": "Esprit",
       "model": "Ocean Vibes Uhr 44mm Grünes Zifferblatt Schwarzes Armband",
@@ -167,7 +167,7 @@
       "break_even": 113.76,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 54,
+      "affordable": 55,
       "reason": "Daily rotation",
       "brand": "Swatch",
       "model": "YellowInJelly",
@@ -211,5 +211,5 @@
     }
   ],
   "eligible": 831,
-  "targetLots": 854
+  "targetLots": 855
 }
