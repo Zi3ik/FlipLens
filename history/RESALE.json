@@ -81,7 +81,7 @@
       "break_even": 113.34,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 90,
+      "affordable": 89,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -91,23 +91,6 @@
       "collection_query": "\"Michael Kors\" Lexington green dial 26mm"
     },
     {
-      "sku": "FS6032",
-      "reference": "FS6032",
-      "ask": 69.11,
-      "shop": 126.5,
-      "break_even": 101.3,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 140,
-      "reason": "High volume",
-      "brand": "Fossil",
-      "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
-      "search_variants": [
-        "FS 6032"
-      ],
-      "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
-    },
-    {
       "sku": "FS6030",
       "reference": "FS6030",
       "ask": 67.79,
@@ -115,7 +98,7 @@
       "break_even": 99.76,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 139,
+      "affordable": 140,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -123,6 +106,23 @@
         "FS 6030"
       ],
       "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
+    },
+    {
+      "sku": "FS6032",
+      "reference": "FS6032",
+      "ask": 69.11,
+      "shop": 126.5,
+      "break_even": 101.3,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 139,
+      "reason": "High volume",
+      "brand": "Fossil",
+      "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
+      "search_variants": [
+        "FS 6032"
+      ],
+      "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
     },
     {
       "sku": "BRO-ROS-S43",
@@ -143,22 +143,21 @@
       "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
     },
     {
-      "sku": "GRA-BRO-S21",
-      "reference": "GRA-BRO-S21",
-      "ask": 64.61,
-      "shop": null,
-      "break_even": 96.06,
+      "sku": "FS6108",
+      "reference": "FS6108",
+      "ask": 68.01,
+      "shop": 189.0,
+      "break_even": 100.02,
       "bids": 0,
       "supplementary": 0,
       "affordable": 134,
       "reason": "High volume",
-      "brand": "Vincero",
-      "model": "The Chrono S2 - Gunmetall/Walnuss",
+      "brand": "Fossil",
+      "model": "Everett 44mm Chronograph Braunes Leder",
       "search_variants": [
-        "GRABROS21",
-        "GRA BRO S21"
+        "FS 6108"
       ],
-      "collection_query": "\"Vincero\" The Chrono S2 - Gunmetall/Walnuss"
+      "collection_query": "\"Fossil\" Everett 44mm Chronograph Braunes Leder"
     },
     {
       "sku": "SO27E103",
@@ -168,7 +167,7 @@
       "break_even": 112.35,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 57,
+      "affordable": 56,
       "reason": "Daily rotation",
       "brand": "Swatch",
       "model": "YellowInJelly",
@@ -212,5 +211,5 @@
     }
   ],
   "eligible": 826,
-  "targetLots": 840
+  "targetLots": 838
 }
