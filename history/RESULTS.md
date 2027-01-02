@@ -49,9 +49,9 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 
 ## Where the spread disappears
 
-Of 2280 matched auction IDs across 20 references, 8 had a positive spread before costs, 1 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
+Of 2273 matched auction IDs across 20 references, 8 had a positive spread before costs, 1 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
 
-Of 31231 asks at or below €182, 12 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
+Of 31245 asks at or below €182, 12 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
 
 [Per-reference figures in cents](economics.json)
 
@@ -61,7 +61,7 @@ Research only. No pooling with direct bids. Prices in EUR, before seller costs. 
 
 | SKU | Shop | Ask | Break-even | Source | Sale date | EUR | Condition |
 |---|---:|---:|---:|---|---|---:|---|
-| 1514118 | 319.20 | 125.84 | 167.26 | [eBay](https://www.ebay.co.uk/itm/188699178903) | 2026-08-04 | 105.08 | New with box and papers |
+| 1514118 | 319.20 | 145.14 | 189.70 | [eBay](https://www.ebay.co.uk/itm/188699178903) | 2026-08-04 | 105.08 | New with box and papers |
 | 5722364 | 430.00 | 240.75 | 300.88 | [eBay](https://www.ebay.com/itm/277804691483) | 2026-06-12 | 337.16 | New in box |
 | AI2008-50050-300-0 | — | 249.11 | 310.60 | [Tempus Europa](https://www.catawiki.com/en/l/109331050) | ≈ 2026-12-25 | 191.00 |  |
 | AR60007 | 350.22 | 190.41 | 242.34 | [Tempus Europa](https://www.catawiki.com/en/l/109396732) | 2026-12-21 | 78.00 |  |
