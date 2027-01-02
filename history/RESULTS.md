@@ -12,10 +12,10 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 |---|---:|---:|---:|---:|---:|
 | 1514117 | 1 | — | 319.20 | 138.78 | — |
 | 80120-3NM-NIN | 1 | — | — | 571.41 | — |
-| 80128-3BUM-BUIO | 1 | — | — | 901.74 | — |
+| 80128-3BUM-BUIO | 1 | — | — | 856.91 | — |
 | A17376211L2S1 | 5 | 3000.00 | — | 3056.31 | -494.31 |
 | A17376A31L1S1 | 2 | — | — | 3069.52 | — |
-| A24315101B1A1 | 2 | — | — | 4280.42 | — |
+| A24315101B1A1 | 2 | — | — | 4142.20 | — |
 | AB0147101B1X1 | 2 | — | — | 3905.92 | — |
 | AI2008-04010-400-J | 6 | 229.50 | — | 234.15 | -54.78 |
 | AI2008-2992Z-000-0 | 5 | 161.00 | — | 222.83 | -102.37 |
@@ -49,9 +49,9 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 
 ## Where the spread disappears
 
-Of 2275 matched auction IDs across 20 references, 9 had a positive spread before costs, 1 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
+Of 2270 matched auction IDs across 20 references, 9 had a positive spread before costs, 1 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
 
-Of 31179 asks at or below €182, 12 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
+Of 31184 asks at or below €182, 12 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
 
 [Per-reference figures in cents](economics.json)
 
@@ -73,7 +73,7 @@ Research only. No pooling with direct bids. Prices in EUR, before seller costs. 
 | AR60088 | 350.22 | 204.10 | 258.26 | [Tempus Europa](https://www.catawiki.com/en/l/109290205) | 2026-12-20 | 114.00 |  |
 | AR60088 | 350.22 | 204.10 | 258.26 | [Tempus Europa](https://www.catawiki.com/en/l/109293003) | 2026-12-19 | 113.00 |  |
 | ES4319 | 118.62 | 77.14 | 110.63 | [eBay](https://www.ebay.com/itm/326915501391) | 2026-09-11 | 75.04 | New with box and papers |
-| ES5221 | 117.83 | 70.56 | 102.98 | [eBay](https://www.ebay.com/itm/137375716202) | 2026-11-03 | 137.81 | New with box and papers |
+| ES5221 | 125.90 | 70.56 | 102.98 | [eBay](https://www.ebay.com/itm/137375716202) | 2026-11-03 | 137.81 | New with box and papers |
 | ES5388 | 114.80 | 57.32 | 87.59 | [eBay](https://www.ebay.co.uk/itm/147391373314) | 2026-08-14 | 46.81 | Pre-owned |
 | FS5380 | 150.85 | 64.60 | 96.05 | [eBay](https://www.ebay.com/itm/800552458373) | 2026-09-17 | 47.91 | Pre-owned |
 | MK4741 | 163.63 | 117.45 | 157.50 | [eBay](https://www.ebay.com/itm/117226132379) | 2026-07-13 | 109.42 | New with box and papers |
