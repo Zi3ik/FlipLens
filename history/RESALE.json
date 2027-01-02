@@ -108,24 +108,6 @@
       "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
     },
     {
-      "sku": "BRO-BLU-S45",
-      "reference": "BRO-BLU-S45",
-      "ask": 78.82,
-      "shop": null,
-      "break_even": 112.59,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 135,
-      "reason": "High volume",
-      "brand": "Vincero",
-      "model": "The Chrono S2 - Blau/Braun Uhr",
-      "search_variants": [
-        "BROBLUS45",
-        "BRO BLU S45"
-      ],
-      "collection_query": "\"Vincero\" Chrono S2 blue brown"
-    },
-    {
       "sku": "FS6032",
       "reference": "FS6032",
       "ask": 69.11,
@@ -141,6 +123,24 @@
         "FS 6032"
       ],
       "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
+    },
+    {
+      "sku": "BRO-BLU-S45",
+      "reference": "BRO-BLU-S45",
+      "ask": 78.82,
+      "shop": null,
+      "break_even": 112.59,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 134,
+      "reason": "High volume",
+      "brand": "Vincero",
+      "model": "The Chrono S2 - Blau/Braun Uhr",
+      "search_variants": [
+        "BROBLUS45",
+        "BRO BLU S45"
+      ],
+      "collection_query": "\"Vincero\" Chrono S2 blue brown"
     },
     {
       "sku": "GRA-BRO-S21",
@@ -212,5 +212,5 @@
     }
   ],
   "eligible": 828,
-  "targetLots": 837
+  "targetLots": 836
 }
