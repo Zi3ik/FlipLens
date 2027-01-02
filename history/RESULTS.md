@@ -12,7 +12,7 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 |---|---:|---:|---:|---:|---:|
 | 1514117 | 1 | — | 319.20 | 138.78 | — |
 | 80120-3NM-NIN | 1 | — | — | 651.67 | — |
-| 80128-3BUM-BUIO | 1 | — | — | 843.48 | — |
+| 80128-3BUM-BUIO | 1 | — | — | 850.30 | — |
 | A17376211L2S1 | 5 | 3000.00 | — | 3056.31 | -494.31 |
 | A17376A31L1S1 | 2 | — | — | 3069.52 | — |
 | A24315101B1A1 | 2 | — | — | 4280.42 | — |
@@ -33,7 +33,7 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 | AR60087 | 6 | 110.00 | 449.00 | 167.28 | -90.68 |
 | AR60088 | 3 | 109.00 | 350.22 | 198.02 | -122.28 |
 | AR60090 | 3 | 110.00 | — | 164.22 | -87.62 |
-| AR60092 | 4 | 143.50 | — | 180.25 | -74.84 |
+| AR60092 | 4 | 143.50 | — | 178.69 | -73.28 |
 | C034-455-16-087-01 | 1 | — | — | 136.82 | — |
 | GM-2100LXB-1A | 1 | — | — | 137.43 | — |
 | GM-2100LXB-1A9 | 1 | — | — | 137.59 | — |
@@ -44,14 +44,14 @@ Net scenario = median bid × 0.86 − €18 − lowest ask, before tax, SVS and 
 | M016-430-16-031-80 | 1 | — | — | 240.13 | — |
 | NJ0151-88L | 5 | 180.00 | — | 171.38 | -34.58 |
 | RA-AA0C01B39B | 1 | — | — | 122.25 | — |
-| RA-AC0F04S30B | 1 | — | — | 136.95 | — |
+| RA-AC0F04S30B | 1 | — | — | 138.19 | — |
 | T075.220.11.106.00 | 1 | — | — | 563.02 | — |
 
 ## Where the spread disappears
 
-Of 2296 matched auction IDs across 20 references, 7 had a positive spread before costs, 0 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
+Of 2294 matched auction IDs across 20 references, 7 had a positive spread before costs, 0 after a 14% fee, and 0 after another €18. Zero counts as break-even, not profit.
 
-Of 31170 asks at or below €182, 9 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
+Of 31178 asks at or below €182, 10 had a usable median and 0 cleared costs. The €200 position cap includes €18 costs.
 
 [Per-reference figures in cents](economics.json)
 

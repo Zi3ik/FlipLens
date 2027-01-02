@@ -1,12 +1,12 @@
 {
   "counts": {
     "afterFee": 0,
-    "budget": 31170,
-    "budgetMatched": 9,
+    "budget": 31178,
+    "budgetMatched": 10,
     "budgetPositive": 0,
     "gross": 7,
-    "matched": 2296,
-    "observed": 66307,
+    "matched": 2294,
+    "observed": 66324,
     "positive": 0
   },
   "models": {
@@ -84,7 +84,7 @@
       "affordable": 0,
       "auction": "01a2d214-cfda-7d90-a321-df5333bd6ba6",
       "ceiling": 13938,
-      "lots": 114,
+      "lots": 115,
       "low": 22796,
       "median": 18300,
       "net": -8858,
@@ -104,7 +104,7 @@
       "affordable": 0,
       "auction": "01a2d209-fe88-7051-b3e7-59a21130f020",
       "ceiling": 11530,
-      "lots": 118,
+      "lots": 119,
       "low": 26052,
       "median": 15500,
       "net": -14522,
@@ -114,7 +114,7 @@
       "affordable": 0,
       "auction": "01a2cf8d-0c20-7311-bf01-b5d42c30a65c",
       "ceiling": 92800,
-      "lots": 143,
+      "lots": 144,
       "low": 106848,
       "median": 110000,
       "net": -14048,
@@ -134,7 +134,7 @@
       "affordable": 2,
       "auction": "01a2d319-19f8-7c73-b7b4-5b4c9fe1d941",
       "ceiling": 7660,
-      "lots": 122,
+      "lots": 121,
       "low": 16728,
       "median": 11000,
       "net": -9068,
@@ -144,7 +144,7 @@
       "affordable": 0,
       "auction": "01a2d0d4-e0e5-7233-8c8b-7228d220a54d",
       "ceiling": 7574,
-      "lots": 126,
+      "lots": 125,
       "low": 19802,
       "median": 10900,
       "net": -12228,
@@ -161,20 +161,20 @@
       "time": "2027-01-01T12:16:19.540000+00:00"
     },
     "AR60092": {
-      "affordable": 1,
-      "auction": "01a2d071-77ce-73e1-b2b5-11a875dfac3f",
+      "affordable": 2,
+      "auction": "01a2d40c-4953-7dc2-8f72-99359a1b1392",
       "ceiling": 10541,
-      "lots": 123,
-      "low": 18025,
+      "lots": 122,
+      "low": 17869,
       "median": 14350,
-      "net": -7484,
-      "time": "2027-01-01T08:59:19.257000+00:00"
+      "net": -7328,
+      "time": "2027-01-02T01:47:18.876000+00:00"
     },
     "M001-431-11-031-92": {
       "affordable": 0,
       "auction": "01a2d1a9-4d2e-7b20-a130-13d409f0d4ac",
       "ceiling": 30880,
-      "lots": 111,
+      "lots": 110,
       "low": 44093,
       "median": 38000,
       "net": -13213,
@@ -204,12 +204,12 @@
       "affordable": 4,
       "auction": "01a2d0a0-62db-7c60-a9ec-84b9d0fb69f8",
       "ceiling": 13680,
-      "lots": 133,
+      "lots": 132,
       "low": 17138,
       "median": 18000,
       "net": -3458,
       "time": "2027-01-01T09:50:39.084180+00:00"
     }
   },
-  "through": "2027-01-02T01:45:40.725404+00:00"
+  "through": "2027-01-02T01:50:59.693889+00:00"
 }
