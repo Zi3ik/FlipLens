@@ -81,7 +81,7 @@
       "break_even": 113.34,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 89,
+      "affordable": 88,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -115,7 +115,7 @@
       "break_even": 99.76,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 141,
+      "affordable": 142,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -142,22 +142,22 @@
       "collection_query": "\"Fossil\" Everett 44mm Chronograph Braunes Leder"
     },
     {
-      "sku": "H-89040507",
-      "reference": "H-89040507",
-      "ask": 40.17,
+      "sku": "BRO-ROS-S43",
+      "reference": "BRO-ROS-S43",
+      "ask": 66.77,
       "shop": null,
-      "break_even": 67.64,
+      "break_even": 98.57,
       "bids": 0,
       "supplementary": 0,
       "affordable": 136,
       "reason": "High volume",
-      "brand": "Esprit",
-      "model": "Ocean Vibes Uhr 44mm Grünes Zifferblatt Schwarzes Armband",
+      "brand": "Vincero",
+      "model": "The Chrono S2 - Roségold",
       "search_variants": [
-        "H89040507",
-        "H 89040507"
+        "BROROSS43",
+        "BRO ROS S43"
       ],
-      "collection_query": "\"Esprit\" Ocean Vibes Uhr 44mm Grünes Zifferblatt Schwarzes Armband"
+      "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
     },
     {
       "sku": "SO27E103",

@@ -1,12 +1,12 @@
 {
   "counts": {
     "afterFee": 1,
-    "budget": 31164,
-    "budgetMatched": 12,
+    "budget": 31161,
+    "budgetMatched": 11,
     "budgetPositive": 0,
-    "gross": 9,
-    "matched": 2274,
-    "observed": 66192,
+    "gross": 8,
+    "matched": 2279,
+    "observed": 66196,
     "positive": 0
   },
   "models": {
@@ -14,7 +14,7 @@
       "affordable": 0,
       "auction": "01a2d377-3152-7613-9024-3b0a9086d0dc",
       "ceiling": 256200,
-      "lots": 124,
+      "lots": 125,
       "low": 305631,
       "median": 300000,
       "net": -49431,
@@ -84,7 +84,7 @@
       "affordable": 0,
       "auction": "01a2d256-d7e2-7e10-a68e-e2a2751786b1",
       "ceiling": 13938,
-      "lots": 117,
+      "lots": 118,
       "low": 24971,
       "median": 18300,
       "net": -11033,
@@ -94,7 +94,7 @@
       "affordable": 0,
       "auction": "01a2d468-ad5d-72a2-a889-480c087c9fcd",
       "ceiling": 14239,
-      "lots": 124,
+      "lots": 125,
       "low": 20127,
       "median": 18650,
       "net": -5888,
@@ -104,7 +104,7 @@
       "affordable": 0,
       "auction": "01a2d56a-6410-7e61-ae0c-7ca240727b25",
       "ceiling": 11530,
-      "lots": 122,
+      "lots": 123,
       "low": 28706,
       "median": 15500,
       "net": -17176,
@@ -154,7 +154,7 @@
       "affordable": 1,
       "auction": "01a2d356-8fd4-7933-b7fa-2ee3929511b9",
       "ceiling": 7660,
-      "lots": 105,
+      "lots": 106,
       "low": 17514,
       "median": 11000,
       "net": -9854,
@@ -201,15 +201,15 @@
       "time": "2027-01-02T05:27:18.931000+00:00"
     },
     "NJ0151-88L": {
-      "affordable": 3,
-      "auction": "01a2d224-4248-78a1-94ed-586108d7f049",
+      "affordable": 2,
+      "auction": "01a2d265-d1fc-7672-a832-66f74ef560cb",
       "ceiling": 13680,
       "lots": 134,
-      "low": 17139,
+      "low": 18024,
       "median": 18000,
-      "net": -3459,
-      "time": "2027-01-01T16:54:18.934000+00:00"
+      "net": -4344,
+      "time": "2027-01-01T18:05:38.580968+00:00"
     }
   },
-  "through": "2027-01-02T16:50:42.756149+00:00"
+  "through": "2027-01-02T16:55:42.416128+00:00"
 }
