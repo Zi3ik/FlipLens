@@ -26,7 +26,7 @@
       "break_even": 163.09,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 62,
+      "affordable": 63,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -44,7 +44,7 @@
       "break_even": 162.16,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 47,
+      "affordable": 48,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Symphony III Classic Watch",
@@ -91,6 +91,23 @@
       "collection_query": "\"Michael Kors\" Lexington green dial 26mm"
     },
     {
+      "sku": "FS6032",
+      "reference": "FS6032",
+      "ask": 64.46,
+      "shop": 126.5,
+      "break_even": 95.89,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 143,
+      "reason": "High volume",
+      "brand": "Fossil",
+      "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
+      "search_variants": [
+        "FS 6032"
+      ],
+      "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
+    },
+    {
       "sku": "FS6030",
       "reference": "FS6030",
       "ask": 67.79,
@@ -108,23 +125,6 @@
       "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
     },
     {
-      "sku": "FS6032",
-      "reference": "FS6032",
-      "ask": 64.46,
-      "shop": 126.5,
-      "break_even": 95.89,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 142,
-      "reason": "High volume",
-      "brand": "Fossil",
-      "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
-      "search_variants": [
-        "FS 6032"
-      ],
-      "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
-    },
-    {
       "sku": "BRO-ROS-S43",
       "reference": "BRO-ROS-S43",
       "ask": 66.77,
@@ -132,7 +132,7 @@
       "break_even": 98.57,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 136,
+      "affordable": 137,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Roségold",
@@ -199,7 +199,7 @@
       "break_even": 166.67,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 17,
+      "affordable": 18,
       "reason": "Daily rotation",
       "brand": "Briston",
       "model": "Clubmaster Sport Chrono Grün",
@@ -211,5 +211,5 @@
     }
   ],
   "eligible": 831,
-  "targetLots": 851
+  "targetLots": 856
 }
