@@ -81,7 +81,7 @@
       "break_even": 113.34,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 87,
+      "affordable": 88,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -98,7 +98,7 @@
       "break_even": 99.76,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 140,
+      "affordable": 141,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -167,7 +167,7 @@
       "break_even": 112.35,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 54,
+      "affordable": 53,
       "reason": "Daily rotation",
       "brand": "Swatch",
       "model": "YellowInJelly",
@@ -177,12 +177,12 @@
     {
       "sku": "MK4826",
       "reference": "MK4826",
-      "ask": 144.78,
+      "ask": 142.97,
       "shop": 186.6,
-      "break_even": 189.28,
+      "break_even": 187.18,
       "bids": 0,
       "supplementary": 2,
-      "affordable": 20,
+      "affordable": 21,
       "reason": "Daily rotation",
       "brand": "Michael Kors",
       "model": "Petite Emery Pavé Goldton",
@@ -211,5 +211,5 @@
     }
   ],
   "eligible": 827,
-  "targetLots": 834
+  "targetLots": 836
 }
