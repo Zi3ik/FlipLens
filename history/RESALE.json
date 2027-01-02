@@ -98,7 +98,7 @@
       "break_even": 95.89,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 145,
+      "affordable": 146,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -115,7 +115,7 @@
       "break_even": 99.76,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 142,
+      "affordable": 143,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -182,7 +182,7 @@
       "break_even": 184.14,
       "bids": 0,
       "supplementary": 2,
-      "affordable": 22,
+      "affordable": 21,
       "reason": "Daily rotation",
       "brand": "Michael Kors",
       "model": "Petite Emery Pavé Goldton",
@@ -211,5 +211,5 @@
     }
   ],
   "eligible": 826,
-  "targetLots": 862
+  "targetLots": 863
 }
