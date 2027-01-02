@@ -26,7 +26,7 @@
       "break_even": 163.09,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 61,
+      "affordable": 62,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -44,7 +44,7 @@
       "break_even": 162.16,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 50,
+      "affordable": 51,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Symphony III Classic Watch",
@@ -115,7 +115,7 @@
       "break_even": 99.76,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 141,
+      "affordable": 142,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
@@ -211,5 +211,5 @@
     }
   ],
   "eligible": 831,
-  "targetLots": 855
+  "targetLots": 858
 }
