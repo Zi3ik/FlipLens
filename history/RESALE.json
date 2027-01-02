@@ -26,7 +26,7 @@
       "break_even": 163.09,
       "bids": 1,
       "supplementary": 0,
-      "affordable": 64,
+      "affordable": 63,
       "reason": "Near 3 bids",
       "brand": "Orient",
       "model": "Sportuhr",
@@ -81,7 +81,7 @@
       "break_even": 113.34,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 93,
+      "affordable": 94,
       "reason": "Retail gap",
       "brand": "Michael Kors",
       "model": "Petite Lexington Green Dial",
@@ -115,7 +115,7 @@
       "break_even": 101.3,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 137,
+      "affordable": 138,
       "reason": "High volume",
       "brand": "Fossil",
       "model": "Blue Dive 42mm Dreizeiger-Datum Edelstahl",
@@ -125,6 +125,24 @@
       "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
     },
     {
+      "sku": "BRO-ROS-S43",
+      "reference": "BRO-ROS-S43",
+      "ask": 64.19,
+      "shop": null,
+      "break_even": 95.57,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 134,
+      "reason": "High volume",
+      "brand": "Vincero",
+      "model": "The Chrono S2 - Roségold",
+      "search_variants": [
+        "BROROSS43",
+        "BRO ROS S43"
+      ],
+      "collection_query": "\"Vincero\" Chrono S2 rose gold black dial"
+    },
+    {
       "sku": "GRA-BRO-S21",
       "reference": "GRA-BRO-S21",
       "ask": 73.99,
@@ -132,7 +150,7 @@
       "break_even": 106.97,
       "bids": 0,
       "supplementary": 0,
-      "affordable": 135,
+      "affordable": 134,
       "reason": "High volume",
       "brand": "Vincero",
       "model": "The Chrono S2 - Gunmetall/Walnuss",
@@ -141,24 +159,6 @@
         "GRA BRO S21"
       ],
       "collection_query": "\"Vincero\" The Chrono S2 - Gunmetall/Walnuss"
-    },
-    {
-      "sku": "BRO-BLU-S45",
-      "reference": "BRO-BLU-S45",
-      "ask": 78.82,
-      "shop": null,
-      "break_even": 112.59,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 134,
-      "reason": "High volume",
-      "brand": "Vincero",
-      "model": "The Chrono S2 - Blau/Braun Uhr",
-      "search_variants": [
-        "BROBLUS45",
-        "BRO BLU S45"
-      ],
-      "collection_query": "\"Vincero\" Chrono S2 blue brown"
     },
     {
       "sku": "SO27E103",
