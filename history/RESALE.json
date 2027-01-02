@@ -91,6 +91,23 @@
       "collection_query": "\"Michael Kors\" Lexington green dial 26mm"
     },
     {
+      "sku": "FS6030",
+      "reference": "FS6030",
+      "ask": 70.32,
+      "shop": 153.55,
+      "break_even": 102.7,
+      "bids": 0,
+      "supplementary": 0,
+      "affordable": 141,
+      "reason": "High volume",
+      "brand": "Fossil",
+      "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
+      "search_variants": [
+        "FS 6030"
+      ],
+      "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
+    },
+    {
       "sku": "FS6032",
       "reference": "FS6032",
       "ask": 69.11,
@@ -106,23 +123,6 @@
         "FS 6032"
       ],
       "collection_query": "\"Fossil\" Blue Dive 42mm black dial steel"
-    },
-    {
-      "sku": "FS6030",
-      "reference": "FS6030",
-      "ask": 70.32,
-      "shop": 153.55,
-      "break_even": 102.7,
-      "bids": 0,
-      "supplementary": 0,
-      "affordable": 140,
-      "reason": "High volume",
-      "brand": "Fossil",
-      "model": "Blue Dive 42mm Drei-Zeiger Datum Goldfarbenes Stainless Steel",
-      "search_variants": [
-        "FS 6030"
-      ],
-      "collection_query": "\"Fossil\" Blue Dive 42mm green dial gold tone"
     },
     {
       "sku": "BRO-ROS-S43",
@@ -212,5 +212,5 @@
     }
   ],
   "eligible": 824,
-  "targetLots": 840
+  "targetLots": 841
 }
